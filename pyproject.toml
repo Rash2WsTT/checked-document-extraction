@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Rashmika Dilshan" }]
-dependencies = ["pydantic>=2", "openpyxl>=3.1", "pypdf>=4"]
+dependencies = ["pydantic>=2", "openpyxl>=3.1", "pypdf>=4", "google-genai>=2.33"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "reportlab>=4"]
@@ -19,5 +19,5 @@ dev = ["pytest>=8", "reportlab>=4"]
 where = ["src"]
 
 [tool.pytest.ini_options]
-pythonpath = ["src"]
+pythonpath = ["src", "tests"]
 testpaths = ["tests"]

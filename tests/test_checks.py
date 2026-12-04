@@ -1,7 +1,7 @@
 from datetime import date
 from decimal import Decimal as D
 
-from checked_extraction.checks import check_numbers_printed, numbers_in_text, review, status
+from checked_extraction.checks import check_numbers_printed, printed_on_page, review, status
 from checked_extraction.schema import Adjustment, ExtractedDocument, LineItem, Section, Tax
 
 TODAY = date(2026, 12, 3)
@@ -184,17 +184,27 @@ def test_dates():
 
 
 def test_unknown_currency_and_missing_fields():
-    assert codes(invoice(currency="US$")) == ["currency_unknown"]
+    assert codes(invoice(currency="XQZ")) == ["currency_unknown"]
+    assert codes(invoice(currency="$")) == [] and codes(invoice(currency="Rs.")) == []      # printed as a symbol
     assert codes(invoice(currency="lkr")) == []
     missing = codes(invoice(document_number=None, total=None))
     assert missing.count("missing") == 2
     assert "missing" in codes(invoice(line_items=[], subtotal=None, taxes=[], total=D("10.00")))
 
 
-def test_numbers_are_read_in_both_styles():
-    found = numbers_in_text("Total 1,234.50  Netto 1.234,50  Qty 2  15.00 30.00  CHF 1'200.00")
-    for n in ("1234.50", "2", "15.00", "30.00", "1200.00"):
-        assert D(n) in found
+def test_a_number_is_found_however_the_page_writes_it():
+    page = "Total 1,234.50  Netto 1.234,50  Qty 2  15.00 30.00  CHF 1'200.00  Preis 12,5"
+    for n in ("1234.50", "2", "15.00", "30.00", "1200.00", "12.5", "-15.00"):
+        assert printed_on_page(D(n), page), n
+    assert not printed_on_page(D("1243.50"), page) and not printed_on_page(D("31.00"), page)
+
+
+def test_numbers_stuck_together_in_the_pdf_text_are_still_found():
+    # what a PDF's stored text really looked like on 5 Dec 2026: the amount 44.28 and the discount 4.92, glued
+    page = "Coffee beans, 1 kg 3 16.40 44.284.92\nSubtotal 1,299.68"
+    for n in ("44.28", "4.92", "16.40", "1299.68"):
+        assert printed_on_page(D(n), page), n
+    assert not printed_on_page(D("44.82"), page)
 
 
 def test_a_number_that_is_not_on_the_page_is_flagged():

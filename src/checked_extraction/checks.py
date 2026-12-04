@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 from datetime import date
-from decimal import Decimal, InvalidOperation
+from decimal import Decimal
 from typing import Iterable, Optional
 
 from .profiles import PROFILES, Profile
@@ -287,33 +287,41 @@ def check_dates(doc: ExtractedDocument, today: Optional[date] = None) -> list[Fl
     return flags
 
 
+# Currency printed as a symbol only. The document does not say which dollar or
+# which rupee it means, so the symbol is kept as printed and accepted.
+CURRENCY_SYMBOLS = frozenset(
+    ["$", "US$", "A$", "AU$", "C$", "CA$", "S$", "NZ$", "HK$", "\u20ac", "\u00a3", "\u00a5", "\u20b9", "RS", "RS.",
+     "RM", "R", "KR", "\u20a9", "\u20ab", "\u0e3f", "\u20b1", "\u20aa", "\u20a6", "AED", "DHS"]
+)
+
+
 def check_currency(doc: ExtractedDocument) -> list[Flag]:
     if doc.currency is None:
         return []
-    if doc.currency.strip().upper() in CURRENCIES:
+    printed = doc.currency.strip().upper()
+    if printed in CURRENCIES or printed in CURRENCY_SYMBOLS:
         return []
-    return [Flag("currency", "currency_unknown", f"'{doc.currency}' is not a currency code we recognise.")]
+    return [Flag("currency", "currency_unknown", f"'{doc.currency}' is not a currency we recognise.")]
 
 
-_NUMBER = re.compile(r"\d[\d.,'  ]*\d|\d")
+def _printed_forms(value: Decimal) -> set[str]:
+    """The ways an amount can be written on a page: 1240.50, 1,240.50, 1.240,50, 1240,50."""
+    plain = f"{abs(value):f}"
+    grouped = f"{abs(value):,f}"
+    return {plain, grouped, plain.replace(".", ","), grouped.replace(",", "\x00").replace(".", ",").replace("\x00", ".")}
 
 
-def numbers_in_text(text: str) -> set[Decimal]:
-    """Every number printed in a piece of text, read both the 1,234.50 way and the 1.234,50 way."""
-    found: set[Decimal] = set()
-    for token in _NUMBER.findall(text):
-        compact = re.sub(r"[ '\u00a0]", "", token)
-        pieces = [compact] + re.split(r"[ \u00a0]+", token.strip())   # also "15.00 30.00" as two numbers
-        variants = set()
-        for piece in pieces:
-            variants.add(piece.replace(",", ""))                     # 1,234.50
-            variants.add(piece.replace(".", "").replace(",", "."))   # 1.234,50
-        for v in variants:
-            try:
-                found.add(Decimal(v))
-            except InvalidOperation:
-                pass
-    return found
+def printed_on_page(value: Decimal, text: str) -> bool:
+    """Is this number written anywhere in the text of the page?
+
+    The text stored inside a PDF often comes out with numbers stuck together
+    ("44.284.92" for 44.28 and 4.92) or split by odd spaces. So the page text
+    is first stripped of all spaces, and the number is looked for inside it.
+    This finds every number that really is on the page; its purpose is to
+    catch a number that is nowhere on the page at all.
+    """
+    compact = re.sub(r"[\s'\u00a0]", "", text)
+    return any(form in compact for form in _printed_forms(value))
 
 
 def _amount_fields(doc: ExtractedDocument) -> Iterable[tuple[str, Decimal]]:
@@ -337,12 +345,11 @@ def _amount_fields(doc: ExtractedDocument) -> Iterable[tuple[str, Decimal]]:
 
 def check_numbers_printed(doc: ExtractedDocument, text: str) -> list[Flag]:
     """For PDFs that contain their own text: every extracted number must be printed there."""
-    printed = numbers_in_text(text)
     flags = []
     for field, value in _amount_fields(doc):
         if value == 0:
             continue
-        if value not in printed and abs(value) not in printed:
+        if not printed_on_page(value, text):
             flags.append(
                 Flag(field, "not_printed", f"{money(value)} was read but does not appear in the document's own text.")
             )
