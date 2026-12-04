@@ -13,6 +13,7 @@ from decimal import Decimal, InvalidOperation
 from typing import Iterable, Optional
 
 from .profiles import PROFILES, Profile
+from .rounding import as_printed, cents
 from .schema import ExtractedDocument
 
 CENT = Decimal("0.01")
@@ -39,8 +40,8 @@ class Flag:
 
 
 def money(value: Decimal) -> str:
-    """1240 -> '1,240.00' (for the reasons shown to people)."""
-    return f"{value:,.2f}"
+    """1240 -> '1,240.00'; 0.0125 stays '0.0125' (for the reasons shown to people)."""
+    return as_printed(value)
 
 
 def _close(a: Decimal, b: Decimal, tolerance: Decimal = CENT) -> bool:
@@ -68,7 +69,7 @@ def check_line_math(doc: ExtractedDocument) -> list[Flag]:
     for i, line in enumerate(doc.line_items, start=1):
         if line.quantity is None or line.unit_price is None or line.amount is None:
             continue
-        gross = (line.quantity * line.unit_price).quantize(CENT)
+        gross = cents(line.quantity * line.unit_price)
         expected = gross - (line.discount or Decimal("0"))
         if _close(expected, line.amount):
             continue
@@ -152,7 +153,7 @@ def _taxes_added(doc: ExtractedDocument) -> Decimal:
 
 def _tax_reason(name: str, rate: Decimal, on: Decimal, inside: bool, per_line: bool, printed: Decimal) -> str:
     pct = f"{rate.normalize():f}%"
-    expected = (on * rate / (100 + rate) if inside else on * rate / 100).quantize(CENT)
+    expected = cents(on * rate / (100 + rate) if inside else on * rate / 100)
     if per_line:
         basis = f"{'inside' if inside else 'on'} the lines taxed at that rate ({money(on)} together)"
     else:

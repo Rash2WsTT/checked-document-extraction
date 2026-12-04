@@ -57,7 +57,8 @@ def test_headers_say_what_each_number_is(tmp_path):
 
 def test_documents_sheet_colours_only_what_is_flagged(tmp_path):
     book = load_workbook(write_excel(results(), tmp_path / "out.xlsx"))
-    assert book.sheetnames == ["Documents", "Lines", "Taxes and charges"]
+    assert book.sheetnames == ["Documents", "Lines", "Taxes and charges", "Rounded values"]
+    assert "No amount was rounded" in book["Rounded values"].cell(2, 1).value
     docs = book["Documents"]
     total, state, why = column(docs, "Total ("), column(docs, "Status"), column(docs, "Reasons")
     tax_total, tax_detail = column(docs, "Tax total"), column(docs, "Tax details")
@@ -111,3 +112,65 @@ def test_a_credit_note_and_an_unchecked_document_are_shown_as_such(tmp_path):
     assert docs.cell(2, kind).value == "credit note"
     assert docs.cell(3, state).value == "Check" and colour(docs.cell(3, state)) == RED
     assert "handwritten changes to the total" in docs.cell(3, why).value
+
+
+def odd_decimals():
+    """An invoice printed with a four-decimal unit price and three-decimal amounts."""
+    doc = ExtractedDocument(
+        doc_type="invoice", supplier_name="Saltmarsh Packaging", document_number="INV-3003",
+        issue_date=date(2026, 9, 9), currency="USD",
+        line_items=[LineItem(description="Cable ties", quantity=D("1000"), unit_price=D("0.0125"), amount=D("12.50")),
+                    LineItem(description="Labels", quantity=D("3"), unit_price=D("0.415"), amount=D("1.245"))],
+        subtotal=D("13.745"), taxes=[Tax(label="GST", rate=D("10"), amount=D("1.375"))],
+        total=D("15.12"), tax_included=False,
+    )
+    return [Result("odd.pdf", doc, review(doc, today=TODAY))]
+
+
+def test_amounts_with_two_decimals_or_fewer_are_never_rounded(tmp_path):
+    book = load_workbook(write_excel(results(), tmp_path / "out.xlsx"))
+    docs = book["Documents"]
+    assert docs.cell(2, column(docs, "Total (")).value == 441.72
+    assert docs.cell(2, column(docs, "Tax total")).value == 45.72
+    assert book["Rounded values"].max_row == 2 and "No amount was rounded" in book["Rounded values"].cell(2, 1).value
+
+
+def test_more_than_two_decimals_is_shown_to_two_and_the_printed_value_is_kept(tmp_path):
+    rows = odd_decimals()
+    assert rows[0].flags == []                                   # the checks used the amounts as printed
+    book = load_workbook(write_excel(rows, tmp_path / "out.xlsx"))
+    docs, lines, kept = book["Documents"], book["Lines"], book["Rounded values"]
+    assert docs.cell(2, column(docs, "Subtotal")).value == 13.75           # 13.745, a half goes up
+    assert docs.cell(2, column(docs, "Tax total")).value == 1.38           # 1.375
+    assert docs.cell(2, column(docs, "Total (")).value == 15.12            # two decimals: untouched
+    assert docs.cell(2, column(docs, "Tax details")).value == "GST 10%: 1.38"
+    assert lines.cell(2, column(lines, "Unit price")).value == 0.0125      # unit price stays as printed
+    assert lines.cell(3, column(lines, "Amount")).value == 1.25            # 1.245
+    record = {(r[1].value, r[2].value): (r[3].value, r[4].value) for r in kept.iter_rows(min_row=2)}
+    assert record[("Documents", "Subtotal (lines, before discounts and tax)")] == ("13.745", "13.75")
+    assert record[("Lines", "Line 2: Amount")] == ("1.245", "1.25")
+    assert record[("Taxes and charges", "Tax: GST")] == ("1.375", "1.38")
+    assert ("Documents", "Total (final amount of the document)") not in record
+    assert len(record) == 4                                      # subtotal, tax total, one line, one tax row
+
+
+def test_whole_numbers_when_the_customer_asks_and_both_values_are_kept(tmp_path):
+    book = load_workbook(write_excel(results()[:1], tmp_path / "out.xlsx", decimals=0))
+    docs, kept = book["Documents"], book["Rounded values"]
+    total = docs.cell(2, column(docs, "Total ("))
+    assert total.value == 442 and total.number_format == "#,##0"           # 441.72
+    assert docs.cell(2, column(docs, "Subtotal")).value == 381             # 381.00 is already whole
+    assert docs.cell(2, column(docs, "Tax details")).value == "GST 5%: 19; PST 7%: 27"
+    record = {(r[1].value, r[2].value): (r[3].value, r[4].value) for r in kept.iter_rows(min_row=2)}
+    assert record[("Documents", "Total (final amount of the document)")] == ("441.72", "442")
+    assert record[("Taxes and charges", "Tax: PST")] == ("26.67", "27")
+    assert ("Documents", "Subtotal (lines, before discounts and tax)") not in record
+
+
+def test_csv_gets_a_second_file_only_when_something_was_rounded(tmp_path):
+    write_csv(results(), tmp_path / "plain.csv")
+    assert not (tmp_path / "plain_rounded_values.csv").exists()
+    write_csv(odd_decimals(), tmp_path / "odd.csv")
+    with (tmp_path / "odd_rounded_values.csv").open(encoding="utf-8-sig", newline="") as handle:
+        rows = list(csv.reader(handle))
+    assert rows[0][3].startswith("As printed") and len(rows) == 5

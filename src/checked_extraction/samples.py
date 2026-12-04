@@ -23,6 +23,7 @@ from decimal import Decimal
 from pathlib import Path
 from typing import Optional
 
+from .rounding import cents
 from .schema import Adjustment, ExtractedDocument, LineItem, Section, Tax
 
 CENT = Decimal("0.01")
@@ -63,7 +64,7 @@ class Sample:
 
 
 def _q(value: Decimal) -> Decimal:
-    return value.quantize(CENT)
+    return cents(value)
 
 
 def _lines(rng: random.Random, count: int) -> list[LineItem]:

@@ -6,7 +6,7 @@ Reads invoices and receipts, checks every number in code, and flags what does no
 
 - the field list read from each document (`src/checked_extraction/schema.py`): lines, sections with their own subtotals, any number of taxes, discounts, extra charges, deposit and balance due
 - the checks, in plain code, with no AI model involved (`checks.py`)
-- the Excel and CSV output (`export.py`)
+- the Excel and CSV output (`export.py`), with the rule for showing amounts (`rounding.py`): an amount is shown as printed unless it has more than two decimals; whole numbers only on request; every rounded amount is listed next to its printed value
 - a maker of sample documents for invented businesses, with and without a mistake put in on purpose (`samples.py`): one or several taxes, tax rates per line, sections, discounts, delivery charges, deposits, credit notes, two-page invoices
 - automatic tests for all of the above (`tests/`)
 

@@ -4,6 +4,8 @@ Sheet "Documents": one row per document.
 Sheet "Lines": one row per line.
 Sheet "Taxes and charges": one row per section subtotal, discount, charge and tax,
 so a document with several taxes or several sections is shown in full.
+Sheet "Rounded values": every amount that is shown differently from how it was
+printed, with both forms side by side (see rounding.py for the rule).
 Every flagged cell is coloured, and the reasons are written out in plain words.
 """
 
@@ -11,7 +13,7 @@ from __future__ import annotations
 
 import csv
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from decimal import Decimal
 from pathlib import Path
 
@@ -20,11 +22,13 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
 from .checks import Flag, status
+from .rounding import as_printed, shown
 from .schema import ExtractedDocument
 
 FLAGGED = PatternFill("solid", fgColor="FFC7CE")   # light red: look at this cell
 HEADER = PatternFill("solid", fgColor="DCE6F0")
-MONEY = "#,##0.00"
+MONEY = {2: "#,##0.00", 0: "#,##0"}
+AS_PRINTED = "#,##0.00######"                      # unit prices keep every decimal they were printed with
 
 _INDEXED = re.compile(r"(line_items|sections|discounts|charges|taxes)\[(\d+)\]\.(\w+)")
 
@@ -54,18 +58,22 @@ def tax_total(doc: ExtractedDocument) -> Decimal | None:
     return sum(((-t.amount if t.withheld else t.amount) for t in doc.taxes if t.amount is not None), Decimal("0"))
 
 
-def tax_details(doc: ExtractedDocument) -> str:
-    """Each tax as printed, for example 'GST 5%: 12.00; PST 7%: 16.80'."""
+def tax_details(doc: ExtractedDocument, decimals: int = 2) -> str:
+    """Each tax as shown, for example 'GST 5%: 12.00; PST 7%: 16.80'."""
     parts = []
     for t in doc.taxes:
         name = (t.label or "Tax") + _rate(t.rate) + (" (withheld)" if t.withheld else "")
-        parts.append(f"{name}: {t.amount:,.2f}" if t.amount is not None else name)
+        if t.amount is None:
+            parts.append(name)
+        else:
+            amount = shown(t.amount, decimals)
+            parts.append(f"{name}: {amount:,.0f}" if decimals == 0 else f"{name}: {as_printed(amount)}")
     if doc.tax_included and parts:
         parts.append("included in the prices")
     return "; ".join(parts)
 
 
-# Column title, how to get the value, which flagged fields colour the cell, is it money
+# Column title, how to get the value, which flagged fields colour the cell, is it an amount of money
 DOC_COLUMNS = [
     ("File", lambda r: r.file_name, (), False),
     ("Status", lambda r: status(r.flags), ("document",), False),
@@ -79,29 +87,44 @@ DOC_COLUMNS = [
     ("Discounts (all)", lambda r: _total_of(r.document.discounts), ("discounts",), True),
     ("Other charges (delivery, service)", lambda r: _total_of(r.document.charges), ("charges",), True),
     ("Tax total (all taxes)", lambda r: tax_total(r.document), ("taxes",), True),
-    ("Tax details (each tax as printed)", lambda r: tax_details(r.document), ("taxes",), False),
+    ("Tax details (each tax as printed)", None, ("taxes",), False),
     ("Rounding", lambda r: r.document.rounding, ("rounding",), True),
     ("Total (final amount of the document)", lambda r: r.document.total, ("total",), True),
     ("Already paid", lambda r: r.document.amount_paid, ("amount_paid",), True),
     ("Balance due", lambda r: r.document.balance_due, ("balance_due",), True),
     ("Reasons", lambda r: " | ".join(f.reason for f in r.flags), (), False),
 ]
-DOC_WIDTHS = [26, 9, 9, 28, 18, 12, 12, 9, 16, 12, 14, 12, 34, 10, 16, 12, 12, 80]
+DOC_WIDTHS = [26, 9, 11, 28, 18, 12, 12, 9, 16, 12, 14, 12, 34, 10, 16, 12, 12, 80]
 
 LINE_TITLES = ["File", "Line", "Section", "Description", "Quantity", "Unit price", "Line discount",
                "Tax rate %", "Amount", "Reasons"]
 LINE_FIELDS = [None, None, "section", "description", "quantity", "unit_price", "discount", "tax_rate", "amount", None]
+LINE_ROUNDED = {"discount": "Line discount", "amount": "Amount"}       # unit price and quantity stay as printed
 LINE_WIDTHS = [26, 6, 16, 38, 10, 12, 12, 10, 12, 80]
 
 EXTRA_TITLES = ["File", "Kind", "Name as printed", "Rate %", "Amount", "Reasons"]
 EXTRA_WIDTHS = [26, 18, 28, 9, 12, 80]
+
+ROUNDED_TITLES = ["File", "Sheet", "Which value", "As printed (the checks use this)", "Shown as"]
+ROUNDED_WIDTHS = [26, 18, 44, 22, 14]
+
+
+@dataclass
+class _Sheets:
+    """Everything that goes into the output, built once and then written as Excel or CSV."""
+
+    documents: list[list] = field(default_factory=list)
+    lines: list[list] = field(default_factory=list)
+    extras: list[list] = field(default_factory=list)
+    rounded: list[list] = field(default_factory=list)          # file, sheet, which value, as printed, shown as
+    flagged: dict[str, set[tuple[int, int]]] = field(default_factory=lambda: {"documents": set(), "lines": set(), "extras": set()})
 
 
 def _plain(value):
     if value is None:
         return None
     if isinstance(value, Decimal):
-        return float(value)          # Excel stores numbers this way; shown with 2 decimals
+        return float(value)          # Excel stores numbers this way; the cell format decides how it looks
     if hasattr(value, "isoformat"):
         return value.isoformat()
     return value
@@ -123,17 +146,84 @@ def _flag_groups(flags: list[Flag]):
     return top, items
 
 
-def document_rows(results: list[Result]) -> list[list]:
-    rows = [[title for title, *_ in DOC_COLUMNS]]
+def _reasons(by_field: dict[str, list[str]]) -> str:
+    return " | ".join(text for texts in by_field.values() for text in texts)
+
+
+def build(results: list[Result], decimals: int = 2) -> _Sheets:
+    """Work out every row of every sheet. Amounts are shown by the rule in rounding.py."""
+    out = _Sheets()
+
+    def amount(value, file_name, sheet, which):
+        """The shown form of a printed amount; the difference, if any, is written down."""
+        if value is None:
+            return None
+        display = shown(value, decimals)
+        if display != value:
+            out.rounded.append([file_name, sheet, which, as_printed(value),
+                                f"{display:,.0f}" if decimals == 0 else as_printed(display)])
+        return display
+
     for r in results:
-        rows.append([_plain(get(r)) for _, get, _, _ in DOC_COLUMNS])
-    return rows
+        doc, name = r.document, r.file_name
+        top, items = _flag_groups(r.flags)
+        row, row_number = [], len(out.documents)
+        for col, (title, get, fields, is_money) in enumerate(DOC_COLUMNS):
+            if title.startswith("Tax details"):
+                value = tax_details(doc, decimals)
+            else:
+                value = get(r)
+                if is_money:
+                    value = amount(value, name, "Documents", title)
+            row.append(_plain(value))
+            if any(f in top for f in fields) or (title == "Status" and r.flags):
+                out.flagged["documents"].add((row_number, col))
+        out.documents.append(row)
+
+        for i, line in enumerate(doc.line_items, start=1):
+            flagged = items.get(("line_items", i), {})
+            values = [name, i]
+            for f in LINE_FIELDS[2:-1]:
+                value = getattr(line, f)
+                if f in LINE_ROUNDED:
+                    value = amount(value, name, "Lines", f"Line {i}: {LINE_ROUNDED[f]}")
+                values.append(_plain(value))
+            values.append(_reasons(flagged))
+            for col, f in enumerate(LINE_FIELDS):
+                if f in flagged:
+                    out.flagged["lines"].add((len(out.lines), col))
+            out.lines.append(values)
+
+        entries = [("sections", i, "Section subtotal", s.name, None, s.subtotal, "subtotal")
+                   for i, s in enumerate(doc.sections, start=1)]
+        entries += [("discounts", i, "Discount", d.label, None, d.amount, "amount")
+                    for i, d in enumerate(doc.discounts, start=1)]
+        entries += [("charges", i, "Charge", c.label, None, c.amount, "amount")
+                    for i, c in enumerate(doc.charges, start=1)]
+        entries += [("taxes", i, "Tax withheld" if t.withheld else "Tax", t.label, t.rate, t.amount, "amount")
+                    for i, t in enumerate(doc.taxes, start=1)]
+        for group, i, kind, label, rate, value, flag_field in entries:
+            flagged = items.get((group, i), {})
+            display = amount(value, name, "Taxes and charges", f"{kind}: {label or ''}".strip())
+            if flag_field in flagged:
+                out.flagged["extras"].add((len(out.extras), 4))
+            out.extras.append([name, kind, label, _plain(rate), _plain(display), _reasons(flagged)])
+    return out
 
 
-def write_csv(results: list[Result], path: Path | str) -> Path:
+def document_rows(results: list[Result], decimals: int = 2) -> list[list]:
+    return [[title for title, *_ in DOC_COLUMNS]] + build(results, decimals).documents
+
+
+def write_csv(results: list[Result], path: Path | str, decimals: int = 2) -> Path:
+    """One row per document. If any amount was rounded, a second file next to it lists those amounts as printed."""
     path = Path(path)
+    sheets = build(results, decimals)
     with path.open("w", newline="", encoding="utf-8-sig") as handle:   # utf-8-sig: opens cleanly in Excel
-        csv.writer(handle).writerows(document_rows(results))
+        csv.writer(handle).writerows([[title for title, *_ in DOC_COLUMNS]] + sheets.documents)
+    if sheets.rounded:
+        with path.with_name(path.stem + "_rounded_values.csv").open("w", newline="", encoding="utf-8-sig") as handle:
+            csv.writer(handle).writerows([ROUNDED_TITLES] + sheets.rounded)
     return path
 
 
@@ -148,67 +238,56 @@ def _finish(sheet, widths):
     sheet.freeze_panes = "B2"
 
 
-def _reasons(by_field: dict[str, list[str]]) -> str:
-    return " | ".join(text for texts in by_field.values() for text in texts)
-
-
-def write_excel(results: list[Result], path: Path | str) -> Path:
+def write_excel(results: list[Result], path: Path | str, decimals: int = 2) -> Path:
+    """decimals=2: amounts as printed, rounded only when they have more than two decimals.
+    decimals=0: whole numbers, for a customer who asks for them."""
     path = Path(path)
+    sheets = build(results, decimals)
+    money = MONEY[decimals]
     book = Workbook()
     docs = book.active
     docs.title = "Documents"
     lines = book.create_sheet("Lines")
     extras = book.create_sheet("Taxes and charges")
+    rounded = book.create_sheet("Rounded values")
 
-    for row in document_rows(results):
+    docs.append([title for title, *_ in DOC_COLUMNS])
+    for n, row in enumerate(sheets.documents):
         docs.append(row)
-    lines.append(LINE_TITLES)
-    extras.append(EXTRA_TITLES)
-
-    line_row = extra_row = 2
-    for doc_row, r in enumerate(results, start=2):
-        top, items = _flag_groups(r.flags)
-        for col, (_, _, fields, is_money) in enumerate(DOC_COLUMNS, start=1):
-            cell = docs.cell(doc_row, col)
+        for col, (_, _, _, is_money) in enumerate(DOC_COLUMNS):
+            cell = docs.cell(n + 2, col + 1)
             if is_money:
-                cell.number_format = MONEY
-            if any(f in top for f in fields):
+                cell.number_format = money
+            if (n, col) in sheets.flagged["documents"]:
                 cell.fill = FLAGGED
-        if r.flags:
-            docs.cell(doc_row, 2).fill = FLAGGED                                  # Status
-        docs.cell(doc_row, len(DOC_COLUMNS)).alignment = Alignment(wrap_text=True, vertical="top")
+        docs.cell(n + 2, len(DOC_COLUMNS)).alignment = Alignment(wrap_text=True, vertical="top")
 
-        for i, line in enumerate(r.document.line_items, start=1):
-            flagged = items.get(("line_items", i), {})
-            values = [r.file_name, i] + [_plain(getattr(line, f)) for f in LINE_FIELDS[2:-1]] + [_reasons(flagged)]
-            lines.append(values)
-            for col, field in enumerate(LINE_FIELDS, start=1):
-                cell = lines.cell(line_row, col)
-                if field in ("unit_price", "discount", "amount"):
-                    cell.number_format = MONEY
-                if field in flagged:
-                    cell.fill = FLAGGED
-            line_row += 1
+    lines.append(LINE_TITLES)
+    for n, row in enumerate(sheets.lines):
+        lines.append(row)
+        for col, f in enumerate(LINE_FIELDS):
+            cell = lines.cell(n + 2, col + 1)
+            if f in LINE_ROUNDED:
+                cell.number_format = money
+            elif f == "unit_price":
+                cell.number_format = AS_PRINTED
+            if (n, col) in sheets.flagged["lines"]:
+                cell.fill = FLAGGED
 
-        doc = r.document
-        entries = [("sections", i, "Section subtotal", s.name, None, s.subtotal, "subtotal")
-                   for i, s in enumerate(doc.sections, start=1)]
-        entries += [("discounts", i, "Discount", d.label, None, d.amount, "amount")
-                    for i, d in enumerate(doc.discounts, start=1)]
-        entries += [("charges", i, "Charge", c.label, None, c.amount, "amount")
-                    for i, c in enumerate(doc.charges, start=1)]
-        entries += [("taxes", i, "Tax withheld" if t.withheld else "Tax", t.label, t.rate, t.amount, "amount")
-                    for i, t in enumerate(doc.taxes, start=1)]
-        for group, i, kind, name, rate, amount, field in entries:
-            flagged = items.get((group, i), {})
-            extras.append([r.file_name, kind, name, _plain(rate), _plain(amount), _reasons(flagged)])
-            extras.cell(extra_row, 5).number_format = MONEY
-            if field in flagged:
-                extras.cell(extra_row, 5).fill = FLAGGED
-            extra_row += 1
+    extras.append(EXTRA_TITLES)
+    for n, row in enumerate(sheets.extras):
+        extras.append(row)
+        extras.cell(n + 2, 5).number_format = money
+        if (n, 4) in sheets.flagged["extras"]:
+            extras.cell(n + 2, 5).fill = FLAGGED
+
+    rounded.append(ROUNDED_TITLES)
+    for row in sheets.rounded or [["No amount was rounded: every amount is shown exactly as printed."]]:
+        rounded.append(row)
 
     _finish(docs, DOC_WIDTHS)
     _finish(lines, LINE_WIDTHS)
     _finish(extras, EXTRA_WIDTHS)
+    _finish(rounded, ROUNDED_WIDTHS)
     book.save(path)
     return path
