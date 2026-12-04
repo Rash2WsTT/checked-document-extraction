@@ -1,0 +1,18 @@
+# Secrets: the API key lives in .env on your own computer and never goes to GitHub
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Test data downloaded from public collections is never stored here
+data/
+# Sample documents made by the program (they can be made again at any time)
+samples_out/
