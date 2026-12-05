@@ -109,3 +109,24 @@ def test_scans_are_pictures_with_no_text_inside_and_the_same_answers(tmp_path):
             reader = PdfReader(str(path))
             assert len(reader.pages) == 2 and len(sample.truth.line_items) > 20
             assert "".join(page.extract_text() or "" for page in reader.pages).strip() == ""
+
+
+def test_harder_levels_give_smaller_rougher_pictures_and_the_same_answers(tmp_path):
+    pytest.importorskip("pypdfium2")
+    from PIL import Image
+
+    from checked_extraction.samples import make_scans
+
+    source = tmp_path / "clean"
+    make_set(source, 6, 0, seed=9)
+    widths = []
+    for level in (1, 2, 3):
+        names = make_scans(source, tmp_path / f"level{level}", seed=9, level=level)
+        truth = json.loads((tmp_path / f"level{level}" / "truth.json").read_text())
+        assert [e["document"] for e in truth] == [e["document"] for e in json.loads((source / "truth.json").read_text())]
+        first = next(n for n in names if n.endswith(".jpg"))
+        with Image.open(tmp_path / f"level{level}" / first) as picture:
+            widths.append(picture.width)
+    assert widths[0] > widths[1] > widths[2]
+    with pytest.raises(ValueError):
+        make_scans(source, tmp_path / "level4", seed=9, level=4)

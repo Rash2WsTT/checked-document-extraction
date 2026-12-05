@@ -16,6 +16,11 @@ receipt prints "Prices include ...", so there it is filled in.
 
 make_scans turns a set of these clean PDFs into what a scanner or a phone
 camera would give: tilted, soft, grainy pictures with no text stored inside.
+It has three levels: 1 is an ordinary scan or photo, 2 is a poor one that a
+person reads with effort, 3 is too poor for a person to read with confidence.
+Level 2 shows where reading starts to go wrong. Level 3 shows what the tool
+does with a page nobody can read: the only right result there is that nothing
+wrong is marked OK.
 
 Needs the reportlab package, and pypdfium2 for the scans (only for making
 samples, not for using the tool).
@@ -396,19 +401,32 @@ def make_set(out_dir: Path | str, n_clean: int, n_planted: int, seed: int = 2026
     return samples
 
 
-def _worn(image, rng: random.Random, kind: str):
-    """One clean page picture -> the same page as a scanner ("scan") or a phone ("photo") would give it."""
+# How bad a picture is made, by level and by kind. tilt in degrees either way; blur as a
+# range of radii in dots; dots = how finely the page is turned into a picture (per inch);
+# quality = how hard the JPG file is squeezed (lower is worse); grain and light as strengths.
+WEAR = {
+    (1, "scan"):  dict(tilt=2.0,  blur=(0.5, 0.9), dots=(130, 150, 170), quality=(45, 70), grain=0.10, contrast=(0.75, 0.92)),
+    (1, "photo"): dict(tilt=5.0,  blur=(0.8, 1.3), dots=(110, 130),      quality=(45, 70), grain=0.14, contrast=(0.75, 0.92), light=70),
+    (2, "scan"):  dict(tilt=4.0,  blur=(1.1, 1.5), dots=(100, 110, 120), quality=(25, 40), grain=0.16, contrast=(0.60, 0.78)),
+    (2, "photo"): dict(tilt=9.0,  blur=(1.4, 1.9), dots=(90, 100),       quality=(20, 35), grain=0.20, contrast=(0.60, 0.78), light=110),
+    (3, "scan"):  dict(tilt=6.0,  blur=(1.7, 2.1), dots=(80, 90),        quality=(12, 22), grain=0.22, contrast=(0.50, 0.65)),
+    (3, "photo"): dict(tilt=14.0, blur=(2.0, 2.5), dots=(72, 80),        quality=(10, 18), grain=0.26, contrast=(0.50, 0.65), light=150),
+}
+
+
+def _worn(image, rng: random.Random, wear: dict):
+    """One clean page picture -> the same page as a scanner or a phone would give it."""
     from PIL import Image, ImageChops, ImageEnhance, ImageFilter
 
     page = image.convert("L")
-    tilt = rng.uniform(-2.0, 2.0) if kind == "scan" else rng.uniform(-5.0, 5.0)
-    page = page.rotate(tilt, resample=Image.BICUBIC, expand=True, fillcolor=250)
-    page = page.filter(ImageFilter.GaussianBlur(rng.uniform(0.5, 0.9) if kind == "scan" else rng.uniform(0.8, 1.3)))
-    page = ImageEnhance.Contrast(page).enhance(rng.uniform(0.75, 0.92))
+    page = page.rotate(rng.uniform(-wear["tilt"], wear["tilt"]), resample=Image.BICUBIC, expand=True, fillcolor=250)
+    page = page.filter(ImageFilter.GaussianBlur(rng.uniform(*wear["blur"])))
+    page = ImageEnhance.Contrast(page).enhance(rng.uniform(*wear["contrast"]))
     grain = Image.effect_noise(page.size, rng.uniform(10, 22))
-    page = Image.blend(page, grain, 0.10 if kind == "scan" else 0.14)
-    if kind == "photo":                                    # uneven light, and the warm tone of a phone picture
-        shade = Image.linear_gradient("L").resize(page.size).point(lambda v: 185 + v * 70 // 255)
+    page = Image.blend(page, grain, wear["grain"])
+    if "light" in wear:                                    # a phone: uneven light and a warm tone
+        dark = 255 - wear["light"]
+        shade = Image.linear_gradient("L").resize(page.size).point(lambda v: dark + v * wear["light"] // 255)
         if rng.random() < 0.5:
             shade = shade.transpose(Image.ROTATE_90).resize(page.size)
         page = ImageChops.multiply(page, shade)
@@ -416,31 +434,36 @@ def _worn(image, rng: random.Random, kind: str):
     return page.convert("RGB")
 
 
-def make_scans(source_dir: Path | str, out_dir: Path | str, seed: int = 2026) -> list[str]:
+def make_scans(source_dir: Path | str, out_dir: Path | str, seed: int = 2026, level: int = 1) -> list[str]:
     """Turn every PDF of a sample set into a scan or a phone photo. The right answers stay the same.
 
     One-page documents become JPG pictures. Longer ones become a PDF made only
     of pictures, the way an office scanner saves them: no text is stored inside.
+    level: 1 ordinary, 2 poor (readable with effort), 3 too poor for a person to read with confidence.
     """
     import pypdfium2 as pdfium
 
+    if level not in (1, 2, 3):
+        raise ValueError("level must be 1, 2 or 3")
     source_dir, out_dir = Path(source_dir), Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     rng = random.Random(seed)
     truth, made = [], []
     for i, entry in enumerate(json.loads((source_dir / "truth.json").read_text(encoding="utf-8"))):
         kind = "scan" if i % 2 == 0 else "photo"
+        wear = WEAR[(level, kind)]
         pdf = pdfium.PdfDocument(str(source_dir / entry["file"]))
-        dots = rng.choice([130, 150, 170]) if kind == "scan" else rng.choice([110, 130])
-        pages = [_worn(pdf[n].render(scale=dots / 72).to_pil(), rng, kind) for n in range(len(pdf))]
+        dots = rng.choice(wear["dots"])
+        pages = [_worn(pdf[n].render(scale=dots / 72).to_pil(), rng, wear) for n in range(len(pdf))]
         pdf.close()
         stem = Path(entry["file"]).stem
+        quality = rng.randint(*wear["quality"])
         if len(pages) == 1:
             name = f"{stem}_{kind}.jpg"
-            pages[0].save(out_dir / name, quality=rng.randint(45, 70))
+            pages[0].save(out_dir / name, quality=quality)
         else:
             name = f"{stem}_{kind}.pdf"
-            pages[0].save(out_dir / name, save_all=True, append_images=pages[1:], resolution=dots, quality=rng.randint(50, 70))
+            pages[0].save(out_dir / name, save_all=True, append_images=pages[1:], resolution=dots, quality=quality)
         truth.append({**entry, "file": name})
         made.append(name)
     (out_dir / "truth.json").write_text(json.dumps(truth, indent=1), encoding="utf-8")

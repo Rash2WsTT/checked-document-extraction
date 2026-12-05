@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 from .compare import report
-from .reader import MODEL, GeminiReader, ReadingFailed, load_key
+from .reader import FALLBACK_MODEL, MODEL, GeminiReader, ReadingFailed, load_key
 from .run import run
 
 
@@ -26,13 +26,17 @@ def main(argv=None) -> int:
     read.add_argument("--truth", type=Path,
                       help="right answers of sample documents; a truth.json in the folder is used by itself")
     read.add_argument("--model", default=MODEL)
+    read.add_argument("--second", action="store_true",
+                      help="read with the second model, into a folder named second (to compare two readings)")
     args = parser.parse_args(argv)
 
     source = args.source
     if not source.exists():
         print(f"Not found: {source}")
         return 2
-    out_dir = args.out or (source if source.is_dir() else source.parent) / "reading"
+    if args.second:
+        args.model = FALLBACK_MODEL
+    out_dir = args.out or (source if source.is_dir() else source.parent) / ("second" if args.second else "reading")
     try:
         key = load_key(Path.cwd())
     except ReadingFailed as error:

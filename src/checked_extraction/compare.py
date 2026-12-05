@@ -76,6 +76,8 @@ def report(results: list[Result], truth_path: Path | str) -> str:
     totals: dict[str, list[int]] = {}
     differences: list[Difference] = []
     fully_right = compared_docs = 0
+    marked_ok = 0
+    silent: list[str] = []                       # marked OK although a value was read wrongly
     clean = clean_flagged = planted = planted_flagged = 0
     for r in results:
         if r.file_name not in truth:
@@ -85,6 +87,10 @@ def report(results: list[Result], truth_path: Path | str) -> str:
         compared_docs += 1
         fully_right += not diffs
         differences += diffs
+        if not r.flags:
+            marked_ok += 1
+            if diffs:
+                silent.append(r.file_name)
         for name, (right, seen) in counts.items():
             tally = totals.setdefault(name, [0, 0])
             tally[0] += right
@@ -109,12 +115,14 @@ def report(results: list[Result], truth_path: Path | str) -> str:
         "What the checks did:",
         f"  Documents with a planted mistake that were marked Check: {planted_flagged} of {planted}",
         f"  Correct documents that were marked Check (false alarms): {clean_flagged} of {clean}",
+        f"  Documents marked OK although a value was read wrongly (silent mistakes): {len(silent)} of {marked_ok} marked OK",
         "",
         "By field (read correctly / compared):",
     ]
     out += [f"  {name}: {a} / {b}" for name, (a, b) in sorted(totals.items())]
     out += ["", f"Differences ({len(differences)}):  file | field | printed | read"]
     out += [f"  {d.file_name} | {d.field} | {d.printed} | {d.read}" for d in differences] or ["  none"]
+    out += ["", f"Marked OK although a value was read wrongly ({len(silent)}):"] + ([f"  {name}" for name in silent] or ["  none"])
     flagged = [r for r in results if r.flags]
     out += ["", f"Documents marked Check ({len(flagged)}) and why:"]
     for r in flagged:

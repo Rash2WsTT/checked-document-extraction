@@ -168,3 +168,19 @@ def test_command_line_reads_a_folder_and_finds_truth_by_itself(samples, tmp_path
     assert "Done: 4 documents" in shown and "Still waiting to be read: 56" in shown
     assert "READING REPORT" in shown and (tmp_path / "out" / "report.txt").exists()
     assert "not-a-real-key" not in shown
+
+
+def test_report_counts_documents_marked_ok_although_a_value_is_wrong(tmp_path):
+    from checked_extraction.checks import review
+    from checked_extraction.compare import report
+    from checked_extraction.export import Result
+    from checked_extraction.samples import make_set
+
+    samples = make_set(tmp_path, 4, 0, seed=3)
+    results = [Result(s.file_name, s.truth, review(s.truth)) for s in samples]
+    assert "(silent mistakes): 0 of 4 marked OK" in report(results, tmp_path / "truth.json")
+    wrong = samples[0].truth.model_copy(update={"supplier_name": "Somebody Else Ltd"})   # no sum can catch a wrong name
+    results[0] = Result(samples[0].file_name, wrong, review(wrong))
+    text = report(results, tmp_path / "truth.json")
+    assert "(silent mistakes): 1 of 4 marked OK" in text
+    assert "Marked OK although a value was read wrongly (1):\n  " + samples[0].file_name in text

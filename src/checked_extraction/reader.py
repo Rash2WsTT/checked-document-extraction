@@ -43,7 +43,7 @@ Rules:
 4. If the lines are grouped under headings, put the heading in each line's "section" and list each group's printed subtotal under "sections". Otherwise section is null and sections is empty.
 5. subtotal is the sum of the lines as printed, before discounts, extra charges and tax (it may be labelled Subtotal, Net amount, Net total). total is the final amount of the document (Total, Invoice total, Amount due, Grand total).
 6. Taxes: one entry for each tax line printed. label is the name as printed without the rate (GST, VAT, PST, Sales tax). rate is the percentage if printed. withheld is true only for a tax that is taken off the total (withholding tax).
-7. tax_included is true when the document says the prices already include tax, false when tax is added on top of the subtotal, null when the document does not make it clear.
+7. tax_included: true only when the document prints words saying the prices already include tax (for example "Prices include VAT", "incl. tax", "tax inclusive"). false only when it prints words saying tax is not included in the prices (for example "excl. VAT", "prices exclude tax", "plus tax"). In every other case null. Do not work it out from the numbers or from the layout.
 8. discounts: discounts on the whole document. charges: delivery, shipping, service charge, tip and similar additions. A discount on one line goes in that line's discount.
 9. amount_paid and balance_due: only if printed (deposit received, paid, balance due).
 10. Dates in the form YYYY-MM-DD. If the document does not let you tell the day from the month, give your best reading and add a note to outside_this_version.
