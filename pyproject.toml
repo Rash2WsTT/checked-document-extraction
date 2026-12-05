@@ -14,6 +14,7 @@ dependencies = ["pydantic>=2", "openpyxl>=3.1", "pypdf>=4", "google-genai>=2.33"
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "reportlab>=4", "pypdfium2>=4.30"]
+demo = ["streamlit>=1.40"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,0 +1,6 @@
+# What the demo host installs (Streamlit Community Cloud reads this file).
+pydantic>=2
+openpyxl>=3.1
+pypdf>=4
+google-genai>=2.33
+streamlit>=1.40

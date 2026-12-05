@@ -1,0 +1,57 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-2667",
+ "issue_date": "2026-01-22",
+ "due_date": "2026-02-05",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "10",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "550.00"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "8",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "54.40"
+  }
+ ],
+ "sections": [],
+ "subtotal": "604.40",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "30.22"
+  }
+ ],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "9.50"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "28.71",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "612.39",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

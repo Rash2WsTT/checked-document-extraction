@@ -1,0 +1,47 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": null,
+ "issue_date": "2026-01-09",
+ "due_date": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "1",
+   "unit_price": "479.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "479.00"
+  },
+  {
+   "section": null,
+   "description": "Plotting compass, 30 c.",
+   "quantity": "2",
+   "unit_price": "7.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "15.90"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Sales tax",
+   "rate": "8",
+   "amount": "36.71",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "494.90",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,94 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Corporate Cleaning Services",
+ "document_number": "INV-001",
+ "issue_date": "2022-05-25",
+ "due_date": "2022-06-25",
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Air Purifier - 5 units",
+   "quantity": "5",
+   "unit_price": "80.00",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "400.00"
+  },
+  {
+   "section": null,
+   "description": "Vacuum unit",
+   "quantity": "2",
+   "unit_price": "150.00",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "300.00"
+  },
+  {
+   "section": null,
+   "description": "Refill pack (small) x6",
+   "quantity": "6",
+   "unit_price": "20.00",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "120.00"
+  },
+  {
+   "section": null,
+   "description": "Refill pack - x6",
+   "quantity": "6",
+   "unit_price": "25.00",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "150.00"
+  },
+  {
+   "section": null,
+   "description": "Industrial handle unit x2",
+   "quantity": "2",
+   "unit_price": "100.00",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "200.00"
+  },
+  {
+   "section": null,
+   "description": "Replacement unit x10",
+   "quantity": "10",
+   "unit_price": "50.00",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "500.00"
+  },
+  {
+   "section": null,
+   "description": "Delivery cost",
+   "quantity": "1",
+   "unit_price": "50.00",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "50.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1720.00",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Tax",
+   "rate": "10",
+   "amount": "172.00",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1892.00",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "The image is blurry and rotated, making some text difficult to read with absolute certainty."
+ ]
+}

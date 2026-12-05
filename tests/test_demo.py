@@ -1,0 +1,80 @@
+"""The demo: examples from saved readings, limits on uploads, the daily allowance."""
+
+import datetime
+from pathlib import Path
+
+import pytest
+
+from checked_extraction import demo
+
+EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
+
+
+class Stand_in:
+    def __init__(self, answers):
+        self.answers, self.asked = answers, []
+
+    def read(self, path):
+        self.asked.append(path.name)
+        return self.answers[path.name]
+
+
+def test_examples_show_every_kind_of_result_without_asking_a_model(tmp_path):
+    results, out = demo.example_results(EXAMPLES, tmp_path)
+    by = {r.file_name: r for r in results}
+    assert len(by) == 6
+    assert not by["1_invoice_clean.pdf"].flags and by["1_invoice_clean.pdf"].agreement is None
+    assert by["2_invoice_wrong_total.pdf"].flags and not by["2_invoice_wrong_total.pdf"].turned_away
+    assert not by["3_credit_note_scan.jpg"].flags and by["3_credit_note_scan.jpg"].agreement == 100
+    poor = by["4_invoice_poor_photo.jpg"]
+    assert [f.code for f in poor.flags] == ["readers_differ"] and 90 <= poor.agreement < 100
+    assert by["5_receipt_poor_photo.jpg"].turned_away and by["6_invoice_unreadable_photo.jpg"].turned_away
+    assert (out / "result.xlsx").exists() and (out / "result.csv").exists()
+    assert demo.summary(results) == "6 documents: 2 OK, 2 to check, 2 need a better picture."
+    titles, rows = demo.table(results)
+    assert titles[1] == "Status" and [row[1] for row in rows] == ["OK", "Check", "OK", "Check", "Better picture needed", "Better picture needed"]
+    assert not (EXAMPLES / "reading" / "result.xlsx").exists()        # the examples folder itself is never written to
+
+
+def test_uploads_are_limited():
+    ok = [("a.pdf", 1000), ("b.jpg", 2000)]
+    assert demo.refusal(ok, left=60) is None
+    assert "at least one" in demo.refusal([], left=60)
+    assert "at most 5" in demo.refusal([("a.pdf", 1)] * 6, left=60)
+    assert "only PDF, JPG and PNG" in demo.refusal([("notes.docx", 10)], left=60)
+    assert "larger than 5 MB" in demo.refusal([("big.pdf", 6 * 1024 * 1024)], left=60)
+    assert "used up" in demo.refusal(ok, left=3)                        # two files may need four requests
+
+
+def test_the_daily_allowance_runs_down_and_starts_again_next_day():
+    today, tomorrow = datetime.date(2026, 12, 5), datetime.date(2026, 12, 6)
+    allowance = demo.Allowance(limit=10)
+    assert allowance.left(today) == 10
+    allowance.spend(8, today)
+    assert allowance.left(today) == 2
+    allowance.spend(5, today)
+    assert allowance.left(today) == 0
+    assert allowance.left(tomorrow) == 10
+
+
+def test_uploads_are_read_checked_and_kept_inside_the_work_folder(tmp_path):
+    results, _ = demo.example_results(EXAMPLES, tmp_path / "examples")
+    answer = results[0].document
+    reader, second = Stand_in({"mine.jpg": answer}), Stand_in({"mine.jpg": answer})
+    lines = []
+    results, out, waiting = demo.read_uploads([("../../mine.jpg", b"a picture")], tmp_path / "work", reader, second, say=lines.append)
+    assert waiting == 0 and [r.file_name for r in results] == ["mine.jpg"] and results[0].agreement == 100
+    assert (tmp_path / "work" / "uploads" / "mine.jpg").exists() and not (tmp_path / "mine.jpg").exists()
+    assert reader.asked == ["mine.jpg"] and second.asked == ["mine.jpg"] and "two readers agree 100%" in lines[0]
+
+
+def test_the_screen_opens_and_shows_the_examples():
+    pytest.importorskip("streamlit")
+    from streamlit.testing.v1 import AppTest
+
+    screen = AppTest.from_file(str(EXAMPLES.parent / "app.py"), default_timeout=60).run()
+    assert not screen.exception
+    statuses = list(screen.dataframe[0].value["Status"])
+    assert statuses.count("Better picture needed") == 2 and statuses.count("OK") == 2
+    assert "6 documents: 2 OK, 2 to check, 2 need a better picture." in [s.value for s in screen.subheader]
+    assert any("Do not upload real or confidential documents" in w.value for w in screen.warning)
