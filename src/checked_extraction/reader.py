@@ -12,6 +12,7 @@ on (see load_key). It is never written into this code or into the repository.
 from __future__ import annotations
 
 import base64
+import json
 import os
 import time
 from pathlib import Path
@@ -205,6 +206,22 @@ def _status_code(error: Exception) -> Optional[int]:
     return None
 
 
+def _usage_of(interaction) -> Optional[dict]:
+    """The token counts Google reports for a request, as plain data. Never allowed to break a reading."""
+    try:
+        usage = getattr(interaction, "usage", None)
+        if usage is None:
+            return None
+        for how in ("model_dump", "to_dict", "dict"):
+            if hasattr(usage, how):
+                return json.loads(json.dumps(getattr(usage, how)(), default=str))
+        if isinstance(usage, dict):
+            return json.loads(json.dumps(usage, default=str))
+        return {"text": str(usage)}
+    except Exception:
+        return None
+
+
 class GeminiReader:
     """Reads documents with a Gemini model, at a pace the free tier allows."""
 
@@ -216,6 +233,8 @@ class GeminiReader:
         self._client = None
         self._last_request: Optional[float] = None
         self.requests_made = 0
+        self.last_usage = None             # what Google says the last request used (tokens), if it says
+        self.usage_log: list[dict] = []    # one entry per document read: file, model, usage
 
     def ask(self, data: bytes, kind: str, mime_type: str) -> str:
         """The only place that talks to Google. Returns the model's answer as JSON text."""
@@ -233,6 +252,7 @@ class GeminiReader:
             generation_config={"temperature": 0},
             store=False,                   # ask Google not to keep the request for later retrieval
         )
+        self.last_usage = _usage_of(interaction)
         return interaction.output_text
 
     def _safe(self, error: Exception) -> str:
@@ -282,6 +302,7 @@ class GeminiReader:
         answer = (answer or "").strip()
         if answer.startswith("```"):
             answer = answer.strip("`").removeprefix("json").strip()
+        self.usage_log.append({"file": path.name, "model": self.model, "usage": self.last_usage})
         try:
             return to_document(Reading.model_validate_json(answer))
         except Exception as error:

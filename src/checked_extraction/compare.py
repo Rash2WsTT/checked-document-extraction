@@ -76,7 +76,7 @@ def report(results: list[Result], truth_path: Path | str) -> str:
     totals: dict[str, list[int]] = {}
     differences: list[Difference] = []
     fully_right = compared_docs = 0
-    marked_ok = 0
+    marked_ok = turned_away = 0
     silent: list[str] = []                       # marked OK although a value was read wrongly
     clean = clean_flagged = planted = planted_flagged = 0
     for r in results:
@@ -87,6 +87,7 @@ def report(results: list[Result], truth_path: Path | str) -> str:
         compared_docs += 1
         fully_right += not diffs
         differences += diffs
+        turned_away += r.turned_away
         if not r.flags:
             marked_ok += 1
             if diffs:
@@ -100,7 +101,7 @@ def report(results: list[Result], truth_path: Path | str) -> str:
             planted_flagged += bool(r.flags)
         else:
             clean += 1
-            clean_flagged += bool(r.flags)
+            clean_flagged += bool(r.flags) and not r.turned_away
 
     right = sum(t[0] for t in totals.values())
     seen = sum(t[1] for t in totals.values())
@@ -113,9 +114,10 @@ def report(results: list[Result], truth_path: Path | str) -> str:
         f"Fields read correctly: {right} of {seen} ({pct(right, seen)})",
         "",
         "What the checks did:",
-        f"  Documents with a planted mistake that were marked Check: {planted_flagged} of {planted}",
+        f"  Documents with a planted mistake that were marked Check or turned away: {planted_flagged} of {planted}",
         f"  Correct documents that were marked Check (false alarms): {clean_flagged} of {clean}",
         f"  Documents marked OK although a value was read wrongly (silent mistakes): {len(silent)} of {marked_ok} marked OK",
+        f"  Pictures turned away as too poor to read (Better picture needed): {turned_away} of {compared_docs}",
         "",
         "By field (read correctly / compared):",
     ]

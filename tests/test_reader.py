@@ -38,7 +38,7 @@ def test_whole_run_with_a_perfect_reader(samples, tmp_path):
     assert (tmp_path / "out" / "result.xlsx").exists() and (tmp_path / "out" / "result.csv").exists()
     text = report(results, folder / "truth.json")
     assert "Documents with every field read correctly: 60 of 60" in text
-    assert "marked Check: 30 of 30" in text and "(false alarms): 0 of 30" in text
+    assert "marked Check or turned away: 30 of 30" in text and "(false alarms): 0 of 30" in text
     assert "Differences (0)" in text
 
 

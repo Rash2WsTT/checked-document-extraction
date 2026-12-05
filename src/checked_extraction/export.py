@@ -16,6 +16,7 @@ import re
 from dataclasses import dataclass, field
 from decimal import Decimal
 from pathlib import Path
+from typing import Optional
 
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
@@ -40,6 +41,12 @@ class Result:
     file_name: str
     document: ExtractedDocument
     flags: list[Flag]
+    agreement: Optional[int] = None      # for pictures read by two readers: percent of fields they agree on
+    turned_away: bool = False            # the picture is too poor: its values are not given as results
+
+
+def result_status(result: "Result") -> str:
+    return "Better picture needed" if result.turned_away else status(result.flags)
 
 
 def _total_of(items) -> Decimal | None:
@@ -76,8 +83,10 @@ def tax_details(doc: ExtractedDocument, decimals: int = 2) -> str:
 # Column title, how to get the value, which flagged fields colour the cell, is it an amount of money
 DOC_COLUMNS = [
     ("File", lambda r: r.file_name, (), False),
-    ("Status", lambda r: status(r.flags), ("document",), False),
-    ("Type", lambda r: "credit note" if r.document.is_credit_note else r.document.doc_type, (), False),
+    ("Status", result_status, ("document",), False),
+    ("Reading agreement % (two readers; scans and photos only)", lambda r: r.agreement, (), False),
+    ("Type", lambda r: "credit note" if r.document.is_credit_note else r.document.doc_type,
+     ("doc_type", "is_credit_note"), False),
     ("Supplier", lambda r: r.document.supplier_name, ("supplier_name",), False),
     ("Invoice / receipt number", lambda r: r.document.document_number, ("document_number",), False),
     ("Document date", lambda r: r.document.issue_date, ("issue_date",), False),
@@ -87,14 +96,14 @@ DOC_COLUMNS = [
     ("Discounts (all)", lambda r: _total_of(r.document.discounts), ("discounts",), True),
     ("Other charges (delivery, service)", lambda r: _total_of(r.document.charges), ("charges",), True),
     ("Tax total (all taxes)", lambda r: tax_total(r.document), ("taxes",), True),
-    ("Tax details (each tax as printed)", None, ("taxes",), False),
+    ("Tax details (each tax as printed)", None, ("taxes", "tax_included"), False),
     ("Rounding", lambda r: r.document.rounding, ("rounding",), True),
     ("Total (final amount of the document)", lambda r: r.document.total, ("total",), True),
     ("Already paid", lambda r: r.document.amount_paid, ("amount_paid",), True),
     ("Balance due", lambda r: r.document.balance_due, ("balance_due",), True),
     ("Reasons", lambda r: " | ".join(f.reason for f in r.flags), (), False),
 ]
-DOC_WIDTHS = [26, 9, 11, 28, 18, 12, 12, 9, 16, 12, 14, 12, 34, 10, 16, 12, 12, 80]
+DOC_WIDTHS = [26, 21, 14, 11, 28, 18, 12, 12, 9, 16, 12, 14, 12, 34, 10, 16, 12, 12, 80]
 
 LINE_TITLES = ["File", "Line", "Section", "Description", "Quantity", "Unit price", "Line discount",
                "Tax rate %", "Amount", "Reasons"]
@@ -168,6 +177,14 @@ def build(results: list[Result], decimals: int = 2) -> _Sheets:
         doc, name = r.document, r.file_name
         top, items = _flag_groups(r.flags)
         row, row_number = [], len(out.documents)
+        if r.turned_away:                      # too poor to rely on: say so, and give no values
+            keep = {"File": name, "Status": result_status(r), "Reasons": " | ".join(f.reason for f in r.flags)}
+            for col, (title, *_rest) in enumerate(DOC_COLUMNS):
+                row.append(r.agreement if title.startswith("Reading agreement") else keep.get(title))
+                if title == "Status":
+                    out.flagged["documents"].add((row_number, col))
+            out.documents.append(row)
+            continue
         for col, (title, get, fields, is_money) in enumerate(DOC_COLUMNS):
             if title.startswith("Tax details"):
                 value = tax_details(doc, decimals)

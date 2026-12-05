@@ -10,12 +10,13 @@ Reads invoices and receipts, checks every number in code, and flags what does no
 - a maker of sample documents for invented businesses, with and without a mistake put in on purpose (`samples.py`): one or several taxes, tax rates per line, sections, discounts, delivery charges, deposits, credit notes, two-page invoices; and the same documents as scans and phone photos at three levels of quality, from ordinary to unreadable
 - the reading step (`reader.py`): one request per document to Google's Gemini 3.5 Flash-Lite, which copies what is printed as text; turning that text into exact numbers is done in code (`amounts.py`)
 - running a whole folder (`run.py`, `python -m checked_extraction read <folder>`): each reading is saved as it is done, so a stopped run carries on where it left off
+- two readers for scans and photos (`crosscheck.py`): a picture has no text inside to check numbers against, and a model may fill in values on a page it cannot read, so every picture is read by two different models; a field where they differ is flagged with both values, and a picture on which they agree in fewer than 90% of the filled-in fields is turned away with the status "Better picture needed" and no values
 - a report that compares what was read with the known right answers of the sample documents (`compare.py`), including how many documents were marked OK although a value was read wrongly
 - automatic tests for all of the above (`tests/`); the tests use a stand-in for the AI model, so they need no key and no internet
 
-Not built yet: the second look at fields that fail a check, the web app, and the measured results on public test sets.
+Not built yet: the web app, and the measured results on public test sets.
 
-First runs against the real model (December 2026) used this project's own 14 invented samples, as clean PDFs and as ordinary scans and phone photos. Every amount, quantity, date, name and document number was read as printed, all 7 mistakes put in on purpose were flagged, and no correct document was flagged. These samples are few and easier than real documents. No accuracy figure is claimed until the results table on public test sets is published here.
+First runs against the real models (December 2026) used this project's own 14 invented samples, as clean PDFs and as scans and phone photos at three levels of quality. On clean PDFs and ordinary pictures every amount, quantity, date, name and document number was read as printed, all 7 mistakes put in on purpose were flagged, and no correct document was flagged. On pictures too poor for a person to read, both models returned made-up values that add up, and the adding-up checks alone passed some of them; with two readers compared, all 14 such pictures were turned away. Known limit: a value that both readers misread in the same way can still pass. These samples are few and easier than real documents. No accuracy figure is claimed until the results table on public test sets is published here.
 
 ## Run it
 
@@ -25,6 +26,8 @@ You need your own Gemini key (free at aistudio.google.com). Put one line in a fi
 pip install -e ".[dev]"
 python -m checked_extraction read samples_out
 ```
+
+PDF files with text inside take one request each. Scans and photos take two, one to each of two models (Gemini 3.5 Flash-Lite and Gemini 3.1 Flash-Lite).
 
 On the free tier Google may review what is sent to the model, so send only documents that are not confidential.
 
