@@ -52,8 +52,8 @@ def the_key():
 
 def show(results, out: Path, name: str) -> None:
     st.subheader(demo.summary(results))
-    titles, rows = demo.table(results)
-    st.dataframe([dict(zip(titles, row)) for row in rows], hide_index=True)
+    st.dataframe(demo.screen_table(results), hide_index=True)
+    st.caption(demo.TABLE_NOTE)
     left, right = st.columns(2)
     left.download_button("Download the Excel file (flagged cells are coloured)", (out / "result.xlsx").read_bytes(),
                          file_name="checked_documents.xlsx", key=name + "_excel")

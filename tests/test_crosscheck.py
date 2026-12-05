@@ -117,6 +117,7 @@ def test_pictures_get_two_readers_and_text_pdfs_one(pictures, tmp_path):
     assert "Two readers disagree on the invoice / receipt number" in docs.cell(rows[slip], column(docs, "Reasons")).value
     assert docs.cell(rows[garbage], state).value == "Better picture needed" and colour(docs.cell(rows[garbage], state)) == RED
     assert docs.cell(rows[garbage], total).value is None and docs.cell(rows[garbage], number).value is None
+    assert colour(docs.cell(rows[garbage], total)) == "D9D9D9" and colour(docs.cell(rows[names[2]], column(docs, "Due date"))) != "D9D9D9"
     assert "better scan or photo" in docs.cell(rows[garbage], column(docs, "Reasons")).value
     assert garbage not in {r[0].value for r in lines.iter_rows(min_row=2)}      # no values given for it anywhere
     assert docs.cell(rows[names[2]], share).value == 100 and docs.cell(rows[names[2]], state).value == "OK"

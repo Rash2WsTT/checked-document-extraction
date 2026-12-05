@@ -39,6 +39,9 @@ def main(argv=None) -> int:
     read.add_argument("--truth", type=Path,
                       help="right answers of sample documents; a truth.json in the folder is used by itself")
     read.add_argument("--model", default=MODEL)
+    read.add_argument("--run", type=int, metavar="N",
+                      help="read everything again into its own results folder (reading2, reading3, ...), "
+                           "to see how steady the readings are")
     read.add_argument("--one-reader", action="store_true",
                       help="do not read scans and photos a second time (faster, but made-up values can pass)")
     read.add_argument("--second", action="store_true",
@@ -51,7 +54,8 @@ def main(argv=None) -> int:
         return 2
     if args.second:
         args.model = FALLBACK_MODEL
-    out_dir = args.out or (source if source.is_dir() else source.parent) / ("second" if args.second else "reading")
+    name = "second" if args.second else ("reading" if not args.run or args.run < 2 else f"reading{args.run}")
+    out_dir = args.out or (source if source.is_dir() else source.parent) / name
     try:
         key = load_key(Path.cwd())
     except ReadingFailed as error:

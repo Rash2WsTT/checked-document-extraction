@@ -1,3 +1,7 @@
 # Settings for the demo app.
 [browser]
 gatherUsageStats = false
+
+[client]
+# Visitors see the page without the developer menu.
+toolbarMode = "viewer"

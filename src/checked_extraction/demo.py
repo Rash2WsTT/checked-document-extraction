@@ -91,6 +91,25 @@ def table(results: list[Result]) -> tuple[list[str], list[list]]:
     return [title for title, *_ in DOC_COLUMNS], build(results).documents
 
 
+def shown(value) -> str:
+    """One cell as the screen shows it: empty stays empty, amounts get two decimals."""
+    if value is None:
+        return ""
+    if isinstance(value, float):
+        return f"{value:,.2f}"
+    return str(value)
+
+
+def screen_table(results: list[Result]) -> list[dict[str, str]]:
+    """The rows for the screen. The files to download keep the real numbers."""
+    titles, rows = table(results)
+    return [{title: shown(value) for title, value in zip(titles, row)} for row in rows]
+
+
+TABLE_NOTE = ("An empty cell means the document does not print that value. A row marked \"Better picture needed\" "
+              "has no values on purpose. The Excel file colours the cells to look at and explains itself on its last sheet.")
+
+
 def summary(results: list[Result]) -> str:
     ok = sum(1 for r in results if not r.flags)
     away = sum(1 for r in results if r.turned_away)

@@ -34,6 +34,10 @@ def test_examples_show_every_kind_of_result_without_asking_a_model(tmp_path):
     titles, rows = demo.table(results)
     assert titles[1] == "Status" and [row[1] for row in rows] == ["OK", "Check", "OK", "Check", "Better picture needed", "Better picture needed"]
     assert not (EXAMPLES / "reading" / "result.xlsx").exists()        # the examples folder itself is never written to
+    screen = demo.screen_table(results)
+    assert screen[0]["Reading agreement % (two readers; scans and photos only)"] == "" and screen[2]["Due date"] == ""
+    assert screen[4]["Supplier"] == "" and screen[0]["Total (final amount of the document)"] == "612.39"
+    assert all(isinstance(v, str) for row in screen for v in row.values())
 
 
 def test_uploads_are_limited():
@@ -74,7 +78,24 @@ def test_the_screen_opens_and_shows_the_examples():
 
     screen = AppTest.from_file(str(EXAMPLES.parent / "app.py"), default_timeout=60).run()
     assert not screen.exception
+    assert "None" not in screen.dataframe[0].value.to_string()
     statuses = list(screen.dataframe[0].value["Status"])
     assert statuses.count("Better picture needed") == 2 and statuses.count("OK") == 2
     assert "6 documents: 2 OK, 2 to check, 2 need a better picture." in [s.value for s in screen.subheader]
     assert any("Do not upload real or confidential documents" in w.value for w in screen.warning)
+    assert any("does not print that value" in c.value for c in screen.caption)
+
+
+def test_reading_again_goes_to_its_own_folder(tmp_path, monkeypatch, capsys):
+    import checked_extraction.__main__ as command
+
+    class Quiet:
+        def __init__(self, api_key, model):
+            self.requests_made, self.usage_log = 0, []
+
+    (tmp_path / "docs").mkdir()
+    (tmp_path / ".env").write_text("GEMINI_API_KEY=not-a-real-key")
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(command, "GeminiReader", Quiet)
+    command.main(["read", "docs", "--run", "3"])
+    assert (tmp_path / "docs" / "reading3" / "result.xlsx").exists() and not (tmp_path / "docs" / "reading").exists()

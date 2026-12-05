@@ -6,6 +6,7 @@ Sheet "Taxes and charges": one row per section subtotal, discount, charge and ta
 so a document with several taxes or several sections is shown in full.
 Sheet "Rounded values": every amount that is shown differently from how it was
 printed, with both forms side by side (see rounding.py for the rule).
+Sheet "How to read this file": what each status, colour and empty cell means.
 Every flagged cell is coloured, and the reasons are written out in plain words.
 """
 
@@ -28,6 +29,19 @@ from .schema import ExtractedDocument
 
 FLAGGED = PatternFill("solid", fgColor="FFC7CE")   # light red: look at this cell
 HEADER = PatternFill("solid", fgColor="DCE6F0")
+LEFT_OUT = PatternFill("solid", fgColor="D9D9D9")  # grey: no value is given here on purpose
+HOW_TO_READ = [
+    ("Status OK", "Every check passed. For a scan or photo: two readers also gave the same values."),
+    ("Status Check", "Look at the red cells. The Reasons column, at the far right, says why."),
+    ("Status Better picture needed", "Two readers could not agree on this picture. Its cells are grey: no values "
+                                     "are given, on purpose. Ask for a better scan or photo."),
+    ("An empty white cell", "The document does not print that value (for example no due date, no discount, "
+                            "nothing already paid). It is not a value the tool missed."),
+    ("Reading agreement %", "For scans and photos: the share of filled-in fields on which two readers gave the "
+                            "same value. Empty for a PDF with text inside, which is checked against its own text."),
+    ("What cannot be promised", "A value that two readers misread in the same way can still pass. On a poor "
+                                "picture, compare the document number and the dates with the picture yourself."),
+]
 MONEY = {2: "#,##0.00", 0: "#,##0"}
 AS_PRINTED = "#,##0.00######"                      # unit prices keep every decimal they were printed with
 
@@ -127,6 +141,7 @@ class _Sheets:
     extras: list[list] = field(default_factory=list)
     rounded: list[list] = field(default_factory=list)          # file, sheet, which value, as printed, shown as
     flagged: dict[str, set[tuple[int, int]]] = field(default_factory=lambda: {"documents": set(), "lines": set(), "extras": set()})
+    left_out: set[int] = field(default_factory=set)             # rows of "Documents" that give no values on purpose
 
 
 def _plain(value):
@@ -183,6 +198,7 @@ def build(results: list[Result], decimals: int = 2) -> _Sheets:
                 row.append(r.agreement if title.startswith("Reading agreement") else keep.get(title))
                 if title == "Status":
                     out.flagged["documents"].add((row_number, col))
+            out.left_out.add(row_number)
             out.documents.append(row)
             continue
         for col, (title, get, fields, is_money) in enumerate(DOC_COLUMNS):
@@ -267,6 +283,7 @@ def write_excel(results: list[Result], path: Path | str, decimals: int = 2) -> P
     lines = book.create_sheet("Lines")
     extras = book.create_sheet("Taxes and charges")
     rounded = book.create_sheet("Rounded values")
+    how = book.create_sheet("How to read this file")
 
     docs.append([title for title, *_ in DOC_COLUMNS])
     for n, row in enumerate(sheets.documents):
@@ -277,6 +294,8 @@ def write_excel(results: list[Result], path: Path | str, decimals: int = 2) -> P
                 cell.number_format = money
             if (n, col) in sheets.flagged["documents"]:
                 cell.fill = FLAGGED
+            elif n in sheets.left_out and cell.value is None:
+                cell.fill = LEFT_OUT
         docs.cell(n + 2, len(DOC_COLUMNS)).alignment = Alignment(wrap_text=True, vertical="top")
 
     lines.append(LINE_TITLES)
@@ -306,5 +325,10 @@ def write_excel(results: list[Result], path: Path | str, decimals: int = 2) -> P
     _finish(lines, LINE_WIDTHS)
     _finish(extras, EXTRA_WIDTHS)
     _finish(rounded, ROUNDED_WIDTHS)
+    how.append(["What you see", "What it means"])
+    for row in HOW_TO_READ:
+        how.append(list(row))
+        how.cell(how.max_row, 2).alignment = Alignment(wrap_text=True, vertical="top")
+    _finish(how, [30, 110])
     book.save(path)
     return path
