@@ -19,8 +19,8 @@ HEADER_FIELDS = ["doc_type", "is_credit_note", "supplier_name", "document_number
 LIST_FIELDS = {
     "line_items": ["section", "description", "quantity", "unit_price", "discount", "tax_rate", "amount"],
     "sections": ["name", "subtotal"],
-    "discounts": ["amount"],
-    "charges": ["amount"],
+    "discounts": ["label", "amount"],
+    "charges": ["label", "amount"],
     "taxes": ["label", "rate", "amount", "withheld"],
 }
 

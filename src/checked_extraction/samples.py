@@ -10,7 +10,15 @@ document, a delivery charge, a deposit already paid, different tax rates on
 different lines, a credit note with negative amounts, a long invoice that runs
 over two pages with "carried forward" and "brought forward" lines.
 
-Needs the reportlab package (only for making samples, not for using the tool).
+The answers hold only what is printed. An invoice in these samples does not
+say in words whether its prices include tax, so that answer is left empty; a
+receipt prints "Prices include ...", so there it is filled in.
+
+make_scans turns a set of these clean PDFs into what a scanner or a phone
+camera would give: tilted, soft, grainy pictures with no text stored inside.
+
+Needs the reportlab package, and pypdfium2 for the scans (only for making
+samples, not for using the tool).
 """
 
 from __future__ import annotations
@@ -91,7 +99,7 @@ def _mixed_rate_invoice(rng, supplier, issue, currency) -> ExtractedDocument:
     return ExtractedDocument(
         doc_type="invoice", supplier_name=supplier, document_number=f"INV-{rng.randint(1000, 9999)}",
         issue_date=issue, due_date=issue + timedelta(days=30), currency=currency, line_items=lines,
-        subtotal=subtotal, taxes=taxes, total=subtotal + sum((t.amount for t in taxes), ZERO), tax_included=False)
+        subtotal=subtotal, taxes=taxes, total=subtotal + sum((t.amount for t in taxes), ZERO), tax_included=None)
 
 
 def _credit_note(rng, supplier, issue, currency) -> ExtractedDocument:
@@ -106,7 +114,7 @@ def _credit_note(rng, supplier, issue, currency) -> ExtractedDocument:
     return ExtractedDocument(
         doc_type="invoice", is_credit_note=True, supplier_name=supplier,
         document_number=f"CN-{rng.randint(1000, 9999)}", issue_date=issue, currency=currency, line_items=lines,
-        subtotal=subtotal, taxes=[tax], total=subtotal + tax.amount, tax_included=False)
+        subtotal=subtotal, taxes=[tax], total=subtotal + tax.amount, tax_included=None)
 
 
 def build_document(rng: random.Random, doc_type: str) -> tuple[ExtractedDocument, str, str]:
@@ -151,7 +159,7 @@ def build_document(rng: random.Random, doc_type: str) -> tuple[ExtractedDocument
         sections = [Section(name=n, subtotal=sum((l.amount for l in lines if l.section == n), ZERO))
                     for n in (first, second)]
     subtotal = sum((l.amount for l in lines), ZERO)
-    discounts = [Adjustment(label="Discount 5%", amount=_q(subtotal * Decimal("0.05")))] if rng.random() < 0.25 else []
+    discounts = [Adjustment(label="Less discount 5%", amount=_q(subtotal * Decimal("0.05")))] if rng.random() < 0.25 else []
     charges = [Adjustment(label="Delivery", amount=Decimal(rng.choice(["9.50", "15.00", "24.00"])))] \
         if rng.random() < 0.3 else []
     net = subtotal - sum((d.amount for d in discounts), ZERO)
@@ -174,7 +182,7 @@ def build_document(rng: random.Random, doc_type: str) -> tuple[ExtractedDocument
         doc_type="invoice", supplier_name=supplier, document_number=f"INV-{rng.randint(1000, 9999)}",
         issue_date=issue, due_date=issue + timedelta(days=rng.choice([14, 30, 45])), currency=currency,
         line_items=lines, sections=sections, subtotal=subtotal, discounts=discounts, charges=charges,
-        taxes=taxes, total=total, tax_included=False, amount_paid=paid, balance_due=balance)
+        taxes=taxes, total=total, tax_included=None, amount_paid=paid, balance_due=balance)
     return doc, address, customer
 
 
@@ -347,7 +355,7 @@ def render_pdf(sample: Sample, path: Path) -> None:
     c.line(left, y + 2 * mm, right, y + 2 * mm); y -= 5 * mm
     c.setFont("Helvetica", 10)
     rows = [(subtotal_label, doc.subtotal)]
-    rows += [(f"Less {d.label.lower()}", d.amount) for d in doc.discounts]
+    rows += [(d.label, d.amount) for d in doc.discounts]
     rows += [(ch.label, ch.amount) for ch in doc.charges]
     rows += [(f"{t.label} {_pct(t.rate)}", t.amount) for t in doc.taxes]
     for label, value in rows:
@@ -386,3 +394,54 @@ def make_set(out_dir: Path | str, n_clean: int, n_planted: int, seed: int = 2026
              for s in samples]
     (out_dir / "truth.json").write_text(json.dumps(truth, indent=1), encoding="utf-8")
     return samples
+
+
+def _worn(image, rng: random.Random, kind: str):
+    """One clean page picture -> the same page as a scanner ("scan") or a phone ("photo") would give it."""
+    from PIL import Image, ImageChops, ImageEnhance, ImageFilter
+
+    page = image.convert("L")
+    tilt = rng.uniform(-2.0, 2.0) if kind == "scan" else rng.uniform(-5.0, 5.0)
+    page = page.rotate(tilt, resample=Image.BICUBIC, expand=True, fillcolor=250)
+    page = page.filter(ImageFilter.GaussianBlur(rng.uniform(0.5, 0.9) if kind == "scan" else rng.uniform(0.8, 1.3)))
+    page = ImageEnhance.Contrast(page).enhance(rng.uniform(0.75, 0.92))
+    grain = Image.effect_noise(page.size, rng.uniform(10, 22))
+    page = Image.blend(page, grain, 0.10 if kind == "scan" else 0.14)
+    if kind == "photo":                                    # uneven light, and the warm tone of a phone picture
+        shade = Image.linear_gradient("L").resize(page.size).point(lambda v: 185 + v * 70 // 255)
+        if rng.random() < 0.5:
+            shade = shade.transpose(Image.ROTATE_90).resize(page.size)
+        page = ImageChops.multiply(page, shade)
+        return Image.merge("RGB", (page, page.point(lambda v: v * 97 // 100), page.point(lambda v: v * 90 // 100)))
+    return page.convert("RGB")
+
+
+def make_scans(source_dir: Path | str, out_dir: Path | str, seed: int = 2026) -> list[str]:
+    """Turn every PDF of a sample set into a scan or a phone photo. The right answers stay the same.
+
+    One-page documents become JPG pictures. Longer ones become a PDF made only
+    of pictures, the way an office scanner saves them: no text is stored inside.
+    """
+    import pypdfium2 as pdfium
+
+    source_dir, out_dir = Path(source_dir), Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    rng = random.Random(seed)
+    truth, made = [], []
+    for i, entry in enumerate(json.loads((source_dir / "truth.json").read_text(encoding="utf-8"))):
+        kind = "scan" if i % 2 == 0 else "photo"
+        pdf = pdfium.PdfDocument(str(source_dir / entry["file"]))
+        dots = rng.choice([130, 150, 170]) if kind == "scan" else rng.choice([110, 130])
+        pages = [_worn(pdf[n].render(scale=dots / 72).to_pil(), rng, kind) for n in range(len(pdf))]
+        pdf.close()
+        stem = Path(entry["file"]).stem
+        if len(pages) == 1:
+            name = f"{stem}_{kind}.jpg"
+            pages[0].save(out_dir / name, quality=rng.randint(45, 70))
+        else:
+            name = f"{stem}_{kind}.pdf"
+            pages[0].save(out_dir / name, save_all=True, append_images=pages[1:], resolution=dots, quality=rng.randint(50, 70))
+        truth.append({**entry, "file": name})
+        made.append(name)
+    (out_dir / "truth.json").write_text(json.dumps(truth, indent=1), encoding="utf-8")
+    return made

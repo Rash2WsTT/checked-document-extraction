@@ -82,3 +82,30 @@ def test_the_same_seed_gives_the_same_documents(tmp_path):
     make_set(tmp_path / "one", 3, 3, seed=11)
     make_set(tmp_path / "two", 3, 3, seed=11)
     assert json.loads((tmp_path / "one" / "truth.json").read_text()) == json.loads((tmp_path / "two" / "truth.json").read_text())
+
+
+def test_scans_are_pictures_with_no_text_inside_and_the_same_answers(tmp_path):
+    pytest.importorskip("pypdfium2")
+    from PIL import Image
+
+    from checked_extraction.samples import make_scans
+
+    source = tmp_path / "clean"
+    made = make_set(source, 40, 0, seed=5)
+    names = make_scans(source, tmp_path / "scans", seed=5)
+    assert len(names) == 40
+    assert {n.rsplit("_", 1)[1] for n in names} >= {"scan.jpg", "photo.jpg", "scan.pdf"} or \
+           {n.rsplit("_", 1)[1] for n in names} >= {"scan.jpg", "photo.jpg", "photo.pdf"}
+    before = json.loads((source / "truth.json").read_text())
+    after = json.loads((tmp_path / "scans" / "truth.json").read_text())
+    assert [e["document"] for e in before] == [e["document"] for e in after]
+    assert [e["file"] for e in after] == names
+    for name, sample in zip(names, made):
+        path = tmp_path / "scans" / name
+        if name.endswith(".jpg"):
+            with Image.open(path) as picture:
+                assert picture.width > 300 and picture.height > 300
+        else:
+            reader = PdfReader(str(path))
+            assert len(reader.pages) == 2 and len(sample.truth.line_items) > 20
+            assert "".join(page.extract_text() or "" for page in reader.pages).strip() == ""
