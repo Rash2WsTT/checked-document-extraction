@@ -112,7 +112,8 @@ def run(source: Path | str, out_dir: Path | str, reader, limit: Optional[int] = 
                 else:
                     flags += check.flags
                 note = f"; two readers agree {agreement if agreement is not None else 0}%"
-        results.append(Result(path.name, doc, flags, agreement=agreement, turned_away=turned_away))
+        results.append(Result(path.name, doc, flags, agreement=agreement, turned_away=turned_away,
+                              has_text=bool(text.strip())))
         outcome = "Better picture needed" if turned_away else ("Check" if flags else "OK")
         say(f"  {n}/{len(files)} {path.name}: {outcome} ({'read now' if new else 'read earlier'}{note})")
     write_excel(results, out_dir / "result.xlsx", decimals=decimals)

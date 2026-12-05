@@ -58,7 +58,8 @@ def test_headers_say_what_each_number_is(tmp_path):
 def test_documents_sheet_colours_only_what_is_flagged(tmp_path):
     book = load_workbook(write_excel(results(), tmp_path / "out.xlsx"))
     assert book.sheetnames == ["Documents", "Lines", "Taxes and charges", "Rounded values", "How to read this file"]
-    assert "does not print that value" in " ".join(str(c.value) for c in book["How to read this file"]["B"])
+    assert "No such value was found on the document" in " ".join(str(c.value) for c in book["How to read this file"]["B"])
+    assert "none found" in [c.value for c in book["Documents"][2]]      # a cell with no value says why
     assert "No amount was rounded" in book["Rounded values"].cell(2, 1).value
     docs = book["Documents"]
     total, state, why = column(docs, "Total ("), column(docs, "Status"), column(docs, "Reasons")

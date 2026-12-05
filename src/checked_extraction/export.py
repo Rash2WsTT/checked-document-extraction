@@ -7,6 +7,8 @@ so a document with several taxes or several sections is shown in full.
 Sheet "Rounded values": every amount that is shown differently from how it was
 printed, with both forms side by side (see rounding.py for the rule).
 Sheet "How to read this file": what each status, colour and empty cell means.
+On the Documents sheet a cell with no value says in grey words why it has none.
+The CSV file keeps such cells empty, so other programs can read it.
 Every flagged cell is coloured, and the reasons are written out in plain words.
 """
 
@@ -30,18 +32,39 @@ from .schema import ExtractedDocument
 FLAGGED = PatternFill("solid", fgColor="FFC7CE")   # light red: look at this cell
 HEADER = PatternFill("solid", fgColor="DCE6F0")
 LEFT_OUT = PatternFill("solid", fgColor="D9D9D9")  # grey: no value is given here on purpose
+NONE_FOUND = "none found"                           # the words written into a cell that has no value, by reason
+NOT_NEEDED = "not needed: PDF with text"
+NOT_COMPARED = "not compared"
+LEFT_OUT_WORDS = "left out"
+QUIET = Font(italic=True, color="808080")           # these words are not values: grey and slanted
 HOW_TO_READ = [
     ("Status OK", "Every check passed. For a scan or photo: two readers also gave the same values."),
     ("Status Check", "Look at the red cells. The Reasons column, at the far right, says why."),
-    ("Status Better picture needed", "Two readers could not agree on this picture. Its cells are grey: no values "
-                                     "are given, on purpose. Ask for a better scan or photo."),
-    ("An empty white cell", "The document does not print that value (for example no due date, no discount, "
-                            "nothing already paid). It is not a value the tool missed."),
-    ("Reading agreement %", "For scans and photos: the share of filled-in fields on which two readers gave the "
-                            "same value. Empty for a PDF with text inside, which is checked against its own text."),
+    ("Status Better picture needed", "Two readers could not agree on this picture. Ask for a better scan or photo."),
+    (NONE_FOUND, "No such value was found on the document. Usually the document does not print it "
+                 "(for example no due date, no discount, nothing already paid)."),
+    (LEFT_OUT_WORDS, "Grey cells of a picture marked Better picture needed. The values are held back on purpose, "
+                     "because a picture two readers cannot agree on was not really read."),
+    (NOT_NEEDED, "In the column Reading agreement: this file is a PDF with its text stored inside. It is read "
+                 "once and every number is checked against that text, so a second reader is not needed."),
+    (NOT_COMPARED, "In the column Reading agreement: a scan or photo that only one reader read."),
+    ("Reading agreement %", "For scans and photos: the share of filled-in fields on which two readers gave the same value."),
+    ("Empty cells on the other sheets", "The same as \"none found\": that line or tax has no such value."),
+    ("The CSV file", "Keeps all these cells empty, so that other programs can read it."),
     ("What cannot be promised", "A value that two readers misread in the same way can still pass. On a poor "
                                 "picture, compare the document number and the dates with the picture yourself."),
 ]
+
+
+def words_for_empty(result: "Result", title: str) -> Optional[str]:
+    """What to write in a cell of the Documents sheet that has no value; None to leave it empty."""
+    if title in ("File", "Status", "Reasons"):
+        return None
+    if title.startswith("Reading agreement"):
+        if result.has_text:
+            return NOT_NEEDED
+        return NOT_COMPARED if result.has_text is False and not result.turned_away else None
+    return LEFT_OUT_WORDS if result.turned_away else NONE_FOUND
 MONEY = {2: "#,##0.00", 0: "#,##0"}
 AS_PRINTED = "#,##0.00######"                      # unit prices keep every decimal they were printed with
 
@@ -57,6 +80,7 @@ class Result:
     flags: list[Flag]
     agreement: Optional[int] = None      # for pictures read by two readers: percent of fields they agree on
     turned_away: bool = False            # the picture is too poor: its values are not given as results
+    has_text: Optional[bool] = None      # True: a PDF with text inside; False: a scan or photo; None: not known
 
 
 def result_status(result: "Result") -> str:
@@ -288,13 +312,17 @@ def write_excel(results: list[Result], path: Path | str, decimals: int = 2) -> P
     docs.append([title for title, *_ in DOC_COLUMNS])
     for n, row in enumerate(sheets.documents):
         docs.append(row)
-        for col, (_, _, _, is_money) in enumerate(DOC_COLUMNS):
+        for col, (title, _, _, is_money) in enumerate(DOC_COLUMNS):
             cell = docs.cell(n + 2, col + 1)
+            if cell.value in (None, ""):
+                words = words_for_empty(results[n], title)
+                if words:
+                    cell.value, cell.font = words, QUIET
             if is_money:
                 cell.number_format = money
             if (n, col) in sheets.flagged["documents"]:
                 cell.fill = FLAGGED
-            elif n in sheets.left_out and cell.value is None:
+            elif n in sheets.left_out and cell.value == LEFT_OUT_WORDS:
                 cell.fill = LEFT_OUT
         docs.cell(n + 2, len(DOC_COLUMNS)).alignment = Alignment(wrap_text=True, vertical="top")
 

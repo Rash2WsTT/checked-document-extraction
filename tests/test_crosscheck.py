@@ -116,10 +116,14 @@ def test_pictures_get_two_readers_and_text_pdfs_one(pictures, tmp_path):
     assert docs.cell(rows[slip], state).value == "Check" and colour(docs.cell(rows[slip], number)) == RED
     assert "Two readers disagree on the invoice / receipt number" in docs.cell(rows[slip], column(docs, "Reasons")).value
     assert docs.cell(rows[garbage], state).value == "Better picture needed" and colour(docs.cell(rows[garbage], state)) == RED
-    assert docs.cell(rows[garbage], total).value is None and docs.cell(rows[garbage], number).value is None
+    assert docs.cell(rows[garbage], total).value == "left out" and docs.cell(rows[garbage], number).value == "left out"
     assert colour(docs.cell(rows[garbage], total)) == "D9D9D9" and colour(docs.cell(rows[names[2]], column(docs, "Due date"))) != "D9D9D9"
     assert "better scan or photo" in docs.cell(rows[garbage], column(docs, "Reasons")).value
     assert garbage not in {r[0].value for r in lines.iter_rows(min_row=2)}      # no values given for it anywhere
+    pdf_row = rows[[n for n in answers if n.endswith(".pdf")][0]]
+    assert docs.cell(pdf_row, share).value == "not needed: PDF with text" and docs.cell(pdf_row, share).font.italic
+    csv_text = (out / "result.csv").read_text(encoding="utf-8-sig")
+    assert "left out" not in csv_text and "none found" not in csv_text       # the CSV keeps empty cells empty
     assert docs.cell(rows[names[2]], share).value == 100 and docs.cell(rows[names[2]], state).value == "OK"
 
     again_first, again_second = Stand_in(answers), Stand_in(answers)
