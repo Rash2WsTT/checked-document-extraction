@@ -77,18 +77,27 @@ def test_text_that_is_not_a_number_sends_the_document_to_a_person(samples):
 def test_signs_are_put_right_side_up():
     answer = {
         "doc_type": "invoice", "is_credit_note": False, "supplier_name": " Oakline Electrical ", "document_number": "INV-1",
-        "issue_date": "2026-09-09", "due_date": None, "currency": "$",
+        "issue_date": "2026-09-09", "due_date": None, "payment_terms": " Net 30 ", "currency": "$",
         "line_items": [{"section": None, "description": "Cable", "quantity": "2", "unit_price": "10.00",
                         "discount": "-1.00", "tax_rate": None, "amount": "19.00"}],
         "sections": [], "subtotal": "19.00", "discounts": [{"label": "Discount", "amount": "(0.95)"}], "charges": [],
         "taxes": [{"label": "Withholding tax", "rate": "2%", "amount": "-0.36", "withheld": True}],
         "rounding": None, "total": "17.69", "tax_included": False, "amount_paid": None, "balance_due": None,
-        "outside_this_version": [],
+        "outside_this_version": [], "unclear": ["document_number", " "],
     }
     doc = to_document(Reading.model_validate(answer))
     assert doc.supplier_name == "Oakline Electrical" and doc.currency == "$"
+    assert doc.payment_terms == "Net 30" and doc.unclear == ["document_number"]
     assert doc.line_items[0].discount == D("1.00") and doc.discounts[0].amount == D("0.95")
     assert doc.taxes[0].amount == D("0.36") and doc.taxes[0].rate == D("2")
+
+
+def test_the_request_asks_for_payment_terms_and_for_what_could_not_be_made_out():
+    from checked_extraction.reader import INSTRUCTIONS
+    wanted = Reading.model_json_schema()
+    assert {"payment_terms", "unclear"} <= set(wanted["required"])
+    assert "payment_terms:" in INSTRUCTIONS and "unclear:" in INSTRUCTIONS and "a 6 or an 8" in INSTRUCTIONS
+    assert all("default" not in spec for spec in wanted["properties"].values())     # the same plain form as the fields Google accepted
 
 
 def test_busy_for_a_minute_then_fine(samples):

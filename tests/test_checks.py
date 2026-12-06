@@ -214,3 +214,52 @@ def test_a_number_that_is_not_on_the_page_is_flagged():
     assert [f.field for f in flags] == ["total"] and flags[0].code == "not_printed"
     flags = check_numbers_printed(invoice(taxes=[Tax(label="GST", rate=D("10"), amount=D("31.80"))]), page)
     assert [f.field for f in flags] == ["taxes[1].amount"]
+
+
+def test_printed_payment_terms_make_the_two_dates_check_each_other():
+    from checked_extraction.checks import terms_in_days
+    assert [terms_in_days(t) for t in ("Net 30", "NET30", "Payment within 14 days", "2/10 net 30", "30 days",
+                                       "Due on receipt", "45 days from invoice date")] == [30, 30, 14, 30, 30, 0, 45]
+    assert [terms_in_days(t) for t in ("End of month", "30 days end of month", "see contract", "", None)] == [None] * 5
+    assert codes(invoice(payment_terms="Net 30")) == []                      # 2 Nov + 30 days = 2 Dec
+    misread_due = review(invoice(payment_terms="Net 30", due_date=date(2026, 12, 3)), today=date(2026, 12, 5))
+    assert [(f.field, f.code) for f in misread_due] == [("due_date", "terms_mismatch")]
+    assert "2026-12-02" in misread_due[0].reason and "2026-12-03" in misread_due[0].reason
+    assert codes(invoice(payment_terms="Net 30", issue_date=date(2026, 11, 3))) == ["terms_mismatch"]   # a misread document date shows too
+    assert codes(invoice(payment_terms="End of month")) == [] and codes(invoice(payment_terms="Net 30", due_date=None)) == []
+
+
+def test_values_the_reader_could_not_make_out_are_flagged():
+    flags = review(invoice(unclear=["document_number", "line_items[2].unit_price", "the stamp"]), today=TODAY)
+    assert [(f.field, f.code) for f in flags] == [("document_number", "reader_unsure"),
+                                                  ("line_items[2].unit_price", "reader_unsure"),
+                                                  ("document", "reader_unsure")]
+    assert "invoice / receipt number" in flags[0].reason and "the stamp" in flags[2].reason
+
+
+PAGE = """Larkfield Office Supplies            INVOICE
+Invoice number: INV-1001   Invoice date: 2 November 2026   Due date: 02/12/2026
+A4 copy paper 10 24.50 245.00  Black toner 2 68.00 136.00  Subtotal 381.00  GST 10% 38.10  Total (USD) 419.10"""
+
+
+def test_in_a_pdf_with_text_the_supplier_the_number_and_the_dates_must_be_written_there():
+    from checked_extraction.checks import check_text_printed
+    assert check_text_printed(invoice(), PAGE) == [] and codes(invoice(), text=PAGE) == []
+    wrong = invoice(document_number="INV-1007", supplier_name="Larkfield Office Supplles",
+                    issue_date=date(2026, 11, 3), due_date=date(2026, 12, 12))
+    flags = check_text_printed(wrong, PAGE)
+    assert [(f.field, f.code) for f in flags] == [("supplier_name", "not_printed"), ("document_number", "not_printed"),
+                                                  ("issue_date", "not_printed"), ("due_date", "not_printed")]
+    assert "INV-1007" in flags[1].reason and "2026-11-03" in flags[2].reason
+
+
+def test_dates_are_found_however_they_are_written_but_not_inside_another_date():
+    from checked_extraction.checks import _date_forms, _written
+    day = date(2026, 1, 8)
+    for text in ("2026-01-08", "08/01/2026", "1/8/2026", "8 January 2026", "January 8, 2026", "08-Jan-2026",
+                 "8th Jan 2026", "Jan. 8, 2026", "08.01.26", "Receipt R-84434 08-Jan-2026", "R-8443408-Jan-2026"):
+        assert _written(_date_forms(day), text), text
+    for text in ("18/01/2026", "2026-01-18", "28 January 2026", "08/01/2025", "9 January 2026", ""):
+        assert not _written(_date_forms(day), text), text
+    assert not _written(_date_forms(date(2020, 10, 18)), "18/10/2026")      # 18/10/20 is only the start of 18/10/2026
+    assert not _written(_date_forms(date(2026, 10, 20)), "Due date: 18 October 2026")

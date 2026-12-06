@@ -44,6 +44,9 @@ def main(argv=None) -> int:
                            "to see how steady the readings are")
     read.add_argument("--one-reader", action="store_true",
                       help="do not read scans and photos a second time (faster, but made-up values can pass)")
+    read.add_argument("--read-once", action="store_true",
+                      help="the usual model reads each scan and photo once instead of twice (one request less a picture, "
+                           "but a reading that changes from one time to the next is not noticed)")
     read.add_argument("--second", action="store_true",
                       help="read with the second model, into a folder named second (to compare two readings)")
     args = parser.parse_args(argv)
@@ -64,10 +67,13 @@ def main(argv=None) -> int:
     reader = GeminiReader(api_key=key, model=args.model)
     second = None if (args.one_reader or args.second) else GeminiReader(api_key=key, model=FALLBACK_MODEL)
     print(f"Reading with {args.model}. Results go to {out_dir}")
+    read_twice = second is not None and not args.read_once
     if second:
         print(f"Scans and photos are also read by {FALLBACK_MODEL}, and the two readings are compared.")
+    if read_twice:
+        print(f"{args.model} reads each scan and photo twice, to see whether its reading is steady.")
     results, waiting = run(source, out_dir, reader, limit=args.limit, decimals=0 if args.whole_numbers else 2,
-                           second=second)
+                           second=second, read_twice=read_twice)
     ok = sum(1 for r in results if not r.flags)
     away = sum(1 for r in results if r.turned_away)
     requests = reader.requests_made + (second.requests_made if second else 0)

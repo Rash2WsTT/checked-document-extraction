@@ -295,6 +295,8 @@ def render_pdf(sample: Sample, path: Path) -> None:
     header = [(f"{word} number", doc.document_number), (f"{word} date", _date_text(doc.issue_date, style))]
     if doc.due_date is not None:
         header.append(("Due date", _date_text(doc.due_date, style)))
+    if doc.payment_terms:
+        header.append(("Payment terms", doc.payment_terms))
     header += [("Bill to", sample.customer), ("Currency", doc.currency)]
     for label, value in header:
         c.drawString(left, y, f"{label}:"); c.drawString(left + 35 * mm, y, value); y -= 5.5 * mm
@@ -378,9 +380,16 @@ def render_pdf(sample: Sample, path: Path) -> None:
     c.save()
 
 
+TERMS_WORDS = ("Net {days}", "{days} days", "Payment within {days} days")
+
+
 def make_set(out_dir: Path | str, n_clean: int, n_planted: int, seed: int = 2026,
-             receipt_share: float = 0.35) -> list[Sample]:
-    """Write n_clean correct documents and n_planted documents with one planted error, plus truth.json."""
+             receipt_share: float = 0.35, print_terms: bool = False) -> list[Sample]:
+    """Write n_clean correct documents and n_planted documents with one planted error, plus truth.json.
+
+    print_terms: invoices with a due date also print their payment terms ("Net 30"), worded three
+    ways in turn. The documents are otherwise the same as without it.
+    """
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     rng = random.Random(seed)
@@ -388,6 +397,8 @@ def make_set(out_dir: Path | str, n_clean: int, n_planted: int, seed: int = 2026
     for i in range(n_clean + n_planted):
         doc_type = "receipt" if rng.random() < receipt_share else "invoice"
         doc, address, customer = build_document(rng, doc_type)
+        if print_terms and doc.due_date is not None:
+            doc.payment_terms = TERMS_WORDS[i % 3].format(days=(doc.due_date - doc.issue_date).days)
         planted = None
         if i >= n_clean:
             doc, planted = plant_error(doc, rng, PLANTS[(i - n_clean) % len(PLANTS)])
@@ -467,4 +478,56 @@ def make_scans(source_dir: Path | str, out_dir: Path | str, seed: int = 2026, le
         truth.append({**entry, "file": name})
         made.append(name)
     (out_dir / "truth.json").write_text(json.dumps(truth, indent=1), encoding="utf-8")
+    return made
+
+
+# The ladder: the same documents as pictures at chosen softness values, from clear to poor, to find
+# where reading starts to go wrong. Everything except blur and fineness is kept at a middle wear.
+LADDER_STEPS = (0.13, 0.16, 0.18, 0.20, 0.22, 0.25)
+LADDER_WEAR = {
+    "scan":  dict(tilt=3.0, quality=(35, 60), grain=0.13, contrast=(0.68, 0.88)),
+    "photo": dict(tilt=7.0, quality=(30, 55), grain=0.17, contrast=(0.68, 0.88), light=90),
+}
+
+
+def make_ladder(source_dir: Path | str, out_dir: Path | str, steps=LADDER_STEPS, seed: int = 2026) -> list[dict]:
+    """Every PDF of a sample set as one picture per step. The right answers stay the same.
+
+    For each picture the fineness (dots per inch) is drawn at random, and the blur is then set so
+    that the softness comes out near the step (softness is about 1.2 x the blur, in dots, divided
+    by the height of a capital letter, in dots; see picture.py). Scans and phone photos alternate,
+    so that every step has both and softness does not go hand in hand with either kind.
+    Writes truth.json and ladder.json (how each picture was made). Returns the ladder entries.
+    """
+    import pypdfium2 as pdfium
+
+    source_dir, out_dir = Path(source_dir), Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    rng = random.Random(seed)
+    truth, made = [], []
+    for i, entry in enumerate(json.loads((source_dir / "truth.json").read_text(encoding="utf-8"))):
+        points = 8 if entry["document"]["doc_type"] == "receipt" else 10     # size of the main text in the samples
+        pdf = pdfium.PdfDocument(str(source_dir / entry["file"]))
+        for j, step in enumerate(steps):
+            kind = "scan" if (i + j) % 2 == 0 else "photo"         # every step gets scans and photos alike
+            low, high = 1.3 / step, 3.1 / step                               # letter heights, in dots, that can reach this step
+            dots = rng.randint(max(72, int(low * 100 / points) + 1), max(80, min(220, int(high * 100 / points))))
+            letter = 0.72 * points * dots / 72
+            blur = max((step * letter / 1.2) ** 2 - 1.0, 0.09) ** 0.5
+            wear = dict(LADDER_WEAR[kind], blur=(blur, blur))
+            pages = [_worn(pdf[n].render(scale=dots / 72).to_pil(), rng, wear) for n in range(len(pdf))]
+            stem = f"{Path(entry['file']).stem}_step{round(step * 100):02d}_{kind}"
+            quality = rng.randint(*wear["quality"])
+            if len(pages) == 1:
+                name = f"{stem}.jpg"
+                pages[0].save(out_dir / name, quality=quality)
+            else:
+                name = f"{stem}.pdf"
+                pages[0].save(out_dir / name, save_all=True, append_images=pages[1:], resolution=dots, quality=quality)
+            truth.append({**entry, "file": name})
+            made.append({"file": name, "from": entry["file"], "step": step, "kind": kind, "dots": dots,
+                         "blur": round(blur, 2), "jpg_quality": quality})
+        pdf.close()
+    (out_dir / "truth.json").write_text(json.dumps(truth, indent=1), encoding="utf-8")
+    (out_dir / "ladder.json").write_text(json.dumps(made, indent=1), encoding="utf-8")
     return made

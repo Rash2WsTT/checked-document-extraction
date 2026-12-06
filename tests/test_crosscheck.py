@@ -98,7 +98,7 @@ def test_pictures_get_two_readers_and_text_pdfs_one(pictures, tmp_path):
 
     first, second = Stand_in(answers), Stand_in(answers, change=second_view)
     out = tmp_path / "out"
-    results, waiting = run(folder, out, first, second=second, say=lambda s: None)
+    results, waiting = run(folder, out, first, second=second, say=lambda s: None, measure_pictures=False)
     assert not waiting and len(results) == 7
     assert sorted(second.asked) == names                      # the PDF with text inside was not read twice
     by = {r.file_name: r for r in results}
@@ -127,7 +127,7 @@ def test_pictures_get_two_readers_and_text_pdfs_one(pictures, tmp_path):
     assert docs.cell(rows[names[2]], share).value == 100 and docs.cell(rows[names[2]], state).value == "OK"
 
     again_first, again_second = Stand_in(answers), Stand_in(answers)
-    run(folder, out, again_first, second=again_second, say=lambda s: None)
+    run(folder, out, again_first, second=again_second, say=lambda s: None, measure_pictures=False)
     assert again_first.asked == [] and again_second.asked == []               # nothing is read twice
 
 
@@ -136,7 +136,7 @@ def test_report_counts_pictures_turned_away(pictures, tmp_path):
     folder, answers = pictures
     names = sorted(n for n in answers if n.endswith(".jpg"))
     other = lambda name, doc: answers[names[1]].model_copy(update={"supplier_name": "Q", "document_number": "Q"}) if name == names[0] else doc
-    results, _ = run(folder, tmp_path / "out", Stand_in(answers), second=Stand_in(answers, change=other), say=lambda s: None)
+    results, _ = run(folder, tmp_path / "out", Stand_in(answers), second=Stand_in(answers, change=other), say=lambda s: None, measure_pictures=False)
     (folder / "truth.json").write_text(json.dumps([{"file": n, "document": json.loads(d.model_dump_json()), "planted": None}
                                                    for n, d in answers.items()]), encoding="utf-8")
     text = report(results, folder / "truth.json")
@@ -147,11 +147,11 @@ def test_when_the_second_reader_hits_the_daily_limit_the_document_waits(pictures
     folder, answers = pictures
     names = sorted(n for n in answers if n.endswith(".jpg"))
     second = Stand_in(answers, fail={names[2]: DailyLimitReached("limit")})
-    results, waiting = run(folder, tmp_path / "out", Stand_in(answers), second=second, say=lambda s: None)
+    results, waiting = run(folder, tmp_path / "out", Stand_in(answers), second=second, say=lambda s: None, measure_pictures=False)
     assert [p.name for p in waiting] == names[2:]             # that one and the pictures after it wait
     assert sorted(r.file_name for r in results if r.file_name.endswith(".jpg")) == names[:2]
     later, later_second = Stand_in(answers), Stand_in(answers)
-    results, waiting = run(folder, tmp_path / "out", later, second=later_second, say=lambda s: None)
+    results, waiting = run(folder, tmp_path / "out", later, second=later_second, say=lambda s: None, measure_pictures=False)
     assert not waiting and later.asked == [] and sorted(later_second.asked) == names[2:]   # first readings were kept
 
 
@@ -159,6 +159,6 @@ def test_when_the_second_reader_fails_the_document_is_marked_not_passed(pictures
     folder, answers = pictures
     names = sorted(n for n in answers if n.endswith(".jpg"))
     second = Stand_in(answers, fail={names[0]: ReadingFailed("no answer")})
-    results, _ = run(folder, tmp_path / "out", Stand_in(answers), second=second, say=lambda s: None)
+    results, _ = run(folder, tmp_path / "out", Stand_in(answers), second=second, say=lambda s: None, measure_pictures=False)
     r = next(r for r in results if r.file_name == names[0])
     assert [f.code for f in r.flags] == ["not_cross_checked"] and r.agreement is None and not r.turned_away

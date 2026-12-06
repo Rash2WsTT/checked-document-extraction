@@ -130,3 +130,36 @@ def test_harder_levels_give_smaller_rougher_pictures_and_the_same_answers(tmp_pa
     assert widths[0] > widths[1] > widths[2]
     with pytest.raises(ValueError):
         make_scans(source, tmp_path / "level4", seed=9, level=4)
+
+
+def test_printed_payment_terms_fit_the_dates_and_pass_every_check(tmp_path):
+    from checked_extraction.checks import terms_in_days
+    with_terms = make_set(tmp_path / "terms", 30, 0, seed=9, print_terms=True)
+    printed = [s for s in with_terms if s.truth.payment_terms]
+    assert len(printed) >= 10 and len({s.truth.payment_terms.split()[0] for s in printed}) >= 2    # worded in several ways
+    for s in with_terms:
+        text = page_text(tmp_path / "terms" / s.file_name)
+        assert review(s.truth, text=text) == [], s.file_name
+        if s.truth.payment_terms:
+            assert s.truth.payment_terms in text and s.truth.doc_type == "invoice"
+            assert terms_in_days(s.truth.payment_terms) == (s.truth.due_date - s.truth.issue_date).days
+    without = make_set(tmp_path / "plain", 30, 0, seed=9)
+    assert all(s.truth.payment_terms is None for s in without)
+    same = lambda s: s.truth.model_copy(update={"payment_terms": None})
+    assert [same(s) for s in with_terms] == [s.truth for s in without]        # nothing else changes
+
+
+def test_the_ladder_makes_every_document_at_every_step_with_scans_and_photos_alike(tmp_path):
+    pytest.importorskip("pypdfium2")
+    from checked_extraction.samples import make_ladder
+    make_set(tmp_path / "pdf", 3, 0, seed=4, receipt_share=0.0)
+    entries = make_ladder(tmp_path / "pdf", tmp_path / "ladder", steps=(0.12, 0.2), seed=4)
+    assert len(entries) == 6 and {e["step"] for e in entries} == {0.12, 0.2}
+    for step in (0.12, 0.2):
+        assert {e["kind"] for e in entries if e["step"] == step} == {"scan", "photo"}
+    truth = json.loads((tmp_path / "ladder" / "truth.json").read_text(encoding="utf-8"))
+    assert [t["file"] for t in truth] == [e["file"] for e in entries]
+    assert all((tmp_path / "ladder" / e["file"]).exists() for e in entries)
+    assert json.loads((tmp_path / "ladder" / "ladder.json").read_text(encoding="utf-8")) == entries
+    softer = [e for e in entries if e["step"] == 0.2]
+    assert all(e["blur"] > 0.3 and 72 <= e["dots"] <= 220 for e in softer)

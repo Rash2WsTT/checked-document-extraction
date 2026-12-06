@@ -21,7 +21,7 @@ def as_printed_answer(doc: ExtractedDocument) -> dict:
         "supplier_name": doc.supplier_name, "document_number": doc.document_number,
         "issue_date": doc.issue_date.isoformat() if doc.issue_date else None,
         "due_date": doc.due_date.isoformat() if doc.due_date else None,
-        "currency": doc.currency,
+        "payment_terms": doc.payment_terms, "currency": doc.currency,
         "line_items": [{"section": l.section, "description": l.description, "quantity": f"{l.quantity:f}",
                         "unit_price": money(l.unit_price), "discount": money(l.discount),
                         "tax_rate": None if l.tax_rate is None else f"{l.tax_rate.normalize():f}%",
@@ -34,7 +34,7 @@ def as_printed_answer(doc: ExtractedDocument) -> dict:
                    "amount": money(t.amount), "withheld": t.withheld} for t in doc.taxes],
         "rounding": money(doc.rounding), "total": money(doc.total), "tax_included": doc.tax_included,
         "amount_paid": money(doc.amount_paid), "balance_due": money(doc.balance_due),
-        "outside_this_version": list(doc.outside_this_version),
+        "outside_this_version": list(doc.outside_this_version), "unclear": list(doc.unclear),
     }
 
 

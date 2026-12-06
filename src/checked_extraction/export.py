@@ -26,6 +26,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
 from .checks import Flag, status
+from .picture import POOR_LINE, SOFT_LINE
 from .rounding import as_printed, shown
 from .schema import ExtractedDocument
 
@@ -35,20 +36,32 @@ LEFT_OUT = PatternFill("solid", fgColor="D9D9D9")  # grey: no value is given her
 NONE_FOUND = "none found"                           # the words written into a cell that has no value, by reason
 NOT_NEEDED = "not needed: PDF with text"
 NOT_COMPARED = "not compared"
+NOT_MEASURED = "not measured"
 LEFT_OUT_WORDS = "left out"
 QUIET = Font(italic=True, color="808080")           # these words are not values: grey and slanted
 HOW_TO_READ = [
-    ("Status OK", "Every check passed. For a scan or photo: two readers also gave the same values."),
+    ("Status OK", "Every check passed. For a scan or photo: the picture is clear and the readers gave the same values."),
     ("Status Check", "Look at the red cells. The Reasons column, at the far right, says why."),
-    ("Status Better picture needed", "Two readers could not agree on this picture. Ask for a better scan or photo."),
+    ("Status Better picture needed", "The picture is too soft, or two readers could not agree on it, or the usual "
+                                     "reader gave different answers when it read the picture twice. "
+                                     "Ask for a better scan or photo."),
     (NONE_FOUND, "No such value was found on the document. Usually the document does not print it "
                  "(for example no due date, no discount, nothing already paid)."),
     (LEFT_OUT_WORDS, "Grey cells of a picture marked Better picture needed. The values are held back on purpose, "
-                     "because a picture two readers cannot agree on was not really read."),
-    (NOT_NEEDED, "In the column Reading agreement: this file is a PDF with its text stored inside. It is read "
-                 "once and every number is checked against that text, so a second reader is not needed."),
+                     "because a picture that is too soft, or that the readers cannot agree on, was not really read."),
+    (NOT_NEEDED, "In the columns Reading agreement and Picture blur: this file is a PDF with its text stored inside. "
+                 "It is read once, and every number, the supplier, the document number and the dates are checked "
+                 "against that text, so a second reader and a sharpness measure are not needed."),
     (NOT_COMPARED, "In the column Reading agreement: a scan or photo that only one reader read."),
+    (NOT_MEASURED, "In the column Picture blur: the sharpness of this picture could not be measured."),
     ("Reading agreement %", "For scans and photos: the share of filled-in fields on which two readers gave the same value."),
+    ("Picture blur %", "For scans and photos, measured by the program, not by an AI model: how wide the blurred edge "
+                       f"of a letter is, as a percent of the letter's height. Up to {round(SOFT_LINE * 100)}: clear. "
+                       f"Above {round(SOFT_LINE * 100)}: soft, so similar digits (6 and 8, 3 and 5) can be mistaken; "
+                       "the values that nothing else proves are marked red on that document. "
+                       f"Above {round(POOR_LINE * 100)}: the picture is turned away."),
+    ("Payment terms", "As printed, for example Net 30. When the terms give a number of days, the document date plus "
+                      "those days must give the due date; if not, the due date is marked."),
     ("Empty cells on the other sheets", "The same as \"none found\": that line or tax has no such value."),
     ("The CSV file", "Keeps all these cells empty, so that other programs can read it."),
     ("What cannot be promised", "A value that two readers misread in the same way can still pass. On a poor "
@@ -64,6 +77,10 @@ def words_for_empty(result: "Result", title: str) -> Optional[str]:
         if result.has_text:
             return NOT_NEEDED
         return NOT_COMPARED if result.has_text is False and not result.turned_away else None
+    if title.startswith("Picture blur"):
+        if result.has_text:
+            return NOT_NEEDED
+        return NOT_MEASURED if result.has_text is False else None
     return LEFT_OUT_WORDS if result.turned_away else NONE_FOUND
 MONEY = {2: "#,##0.00", 0: "#,##0"}
 AS_PRINTED = "#,##0.00######"                      # unit prices keep every decimal they were printed with
@@ -81,6 +98,7 @@ class Result:
     agreement: Optional[int] = None      # for pictures read by two readers: percent of fields they agree on
     turned_away: bool = False            # the picture is too poor: its values are not given as results
     has_text: Optional[bool] = None      # True: a PDF with text inside; False: a scan or photo; None: not known
+    blur: Optional[int] = None           # for pictures: the blurred edge of a letter as a percent of its height
 
 
 def result_status(result: "Result") -> str:
@@ -123,12 +141,14 @@ DOC_COLUMNS = [
     ("File", lambda r: r.file_name, (), False),
     ("Status", result_status, ("document",), False),
     ("Reading agreement % (two readers; scans and photos only)", lambda r: r.agreement, (), False),
+    ("Picture blur % (scans and photos only; lower is clearer)", lambda r: r.blur, (), False),
     ("Type", lambda r: "credit note" if r.document.is_credit_note else r.document.doc_type,
      ("doc_type", "is_credit_note"), False),
     ("Supplier", lambda r: r.document.supplier_name, ("supplier_name",), False),
     ("Invoice / receipt number", lambda r: r.document.document_number, ("document_number",), False),
     ("Document date", lambda r: r.document.issue_date, ("issue_date",), False),
     ("Due date", lambda r: r.document.due_date, ("due_date",), False),
+    ("Payment terms (as printed)", lambda r: r.document.payment_terms, ("payment_terms",), False),
     ("Currency", lambda r: r.document.currency, ("currency",), False),
     ("Subtotal (lines, before discounts and tax)", lambda r: r.document.subtotal, ("subtotal",), True),
     ("Discounts (all)", lambda r: _total_of(r.document.discounts), ("discounts",), True),
@@ -141,7 +161,7 @@ DOC_COLUMNS = [
     ("Balance due", lambda r: r.document.balance_due, ("balance_due",), True),
     ("Reasons", lambda r: " | ".join(f.reason for f in r.flags), (), False),
 ]
-DOC_WIDTHS = [26, 21, 14, 11, 28, 18, 12, 12, 9, 16, 12, 14, 12, 34, 10, 16, 12, 12, 80]
+DOC_WIDTHS = [26, 21, 14, 14, 11, 28, 18, 12, 12, 16, 9, 16, 12, 14, 12, 34, 10, 16, 12, 12, 80]
 
 LINE_TITLES = ["File", "Line", "Section", "Description", "Quantity", "Unit price", "Line discount",
                "Tax rate %", "Amount", "Reasons"]
@@ -219,7 +239,8 @@ def build(results: list[Result], decimals: int = 2) -> _Sheets:
         if r.turned_away:                      # too poor to rely on: say so, and give no values
             keep = {"File": name, "Status": result_status(r), "Reasons": " | ".join(f.reason for f in r.flags)}
             for col, (title, *_rest) in enumerate(DOC_COLUMNS):
-                row.append(r.agreement if title.startswith("Reading agreement") else keep.get(title))
+                row.append(r.agreement if title.startswith("Reading agreement")
+                           else r.blur if title.startswith("Picture blur") else keep.get(title))
                 if title == "Status":
                     out.flagged["documents"].add((row_number, col))
             out.left_out.add(row_number)

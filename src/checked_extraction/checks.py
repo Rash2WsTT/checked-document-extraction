@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, timedelta
 from decimal import Decimal
 from typing import Iterable, Optional
 
@@ -356,6 +356,151 @@ def check_numbers_printed(doc: ExtractedDocument, text: str) -> list[Flag]:
     return flags
 
 
+_IMMEDIATE = re.compile(r"\b(on receipt|upon receipt|immediate|cash on delivery|c\.?o\.?d\.?)\b", re.IGNORECASE)
+
+
+def terms_in_days(terms: Optional[str]) -> Optional[int]:
+    """'Net 30' -> 30; 'Payment within 14 days' -> 14; '2/10 net 30' -> 30; 'Due on receipt' -> 0.
+
+    Returns None when the printed terms do not give one plain number of days
+    (for example 'End of month'): then nothing is checked, rather than guessed.
+    """
+    if not terms or not terms.strip():
+        return None
+    net = re.search(r"\bnet\s*(\d{1,3})\b", terms, re.IGNORECASE)
+    if net:
+        return int(net.group(1))
+    if re.search(r"end of|eom|month", terms, re.IGNORECASE):
+        return None
+    days = {int(n) for n in re.findall(r"\b(\d{1,3})\s*(?:calendar\s+)?days?\b", terms, re.IGNORECASE)}
+    if len(days) == 1:
+        return days.pop()
+    if not days and _IMMEDIATE.search(terms):
+        return 0
+    return None
+
+
+def check_terms(doc: ExtractedDocument) -> list[Flag]:
+    """Where the document prints its payment terms as a number of days: the document date plus
+    those days must give the due date. This makes the two dates check each other, the way the
+    sums make the amounts check each other."""
+    days = terms_in_days(doc.payment_terms)
+    if days is None or doc.issue_date is None or doc.due_date is None:
+        return []
+    expected = doc.issue_date + timedelta(days=days)
+    if expected == doc.due_date:
+        return []
+    return [
+        Flag(
+            "due_date",
+            "terms_mismatch",
+            f"The document prints payment terms of {days} days ('{doc.payment_terms}'). The document date "
+            f"{doc.issue_date.isoformat()} plus {days} days is {expected.isoformat()}, but the due date says "
+            f"{doc.due_date.isoformat()}. Compare both dates with the document.",
+        )
+    ]
+
+
+_NAMED = {
+    "supplier_name": "the supplier", "document_number": "the invoice / receipt number",
+    "issue_date": "the document date", "due_date": "the due date", "payment_terms": "the payment terms",
+    "currency": "the currency", "subtotal": "the subtotal", "rounding": "the rounding", "total": "the total",
+    "amount_paid": "the amount already paid", "balance_due": "the balance due",
+}
+_ITEM = re.compile(r"(line_items|sections|discounts|charges|taxes)\[(\d+)\]\.(\w+)")
+
+
+def check_unclear(doc: ExtractedDocument) -> list[Flag]:
+    """The reader is asked to name every value it could not make out with certainty.
+    Each one it names is flagged, so a person compares it with the document."""
+    flags = []
+    for name in doc.unclear:
+        key = name.strip()
+        if key in _NAMED:
+            flags.append(Flag(key, "reader_unsure",
+                              f"The reader could not make out {_NAMED[key]} with certainty. Compare it with the document."))
+        elif _ITEM.fullmatch(key):
+            flags.append(Flag(key, "reader_unsure",
+                              f"The reader could not make out this value with certainty ({key}). Compare it with the document."))
+        else:
+            flags.append(Flag("document", "reader_unsure",
+                              f"The reader could not make out a value with certainty ({key}). Compare it with the document."))
+    return flags
+
+
+_MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+           "november", "december"]
+
+
+def _ordinal(day: int) -> str:
+    return f"{day}{'th' if 10 <= day % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(day % 10, 'th')}"
+
+
+def _date_forms(d: date) -> set[str]:
+    """The ways a date is commonly written, all in small letters and without spaces or commas."""
+    y, yy, m, mm, dd = str(d.year), f"{d.year % 100:02d}", str(d.month), f"{d.month:02d}", f"{d.day:02d}"
+    long, short = _MONTHS[d.month - 1], _MONTHS[d.month - 1][:3]
+    forms = set()
+    for day in {str(d.day), dd}:
+        for month in {m, mm}:
+            for year in (y, yy):
+                for sep in "/-.":
+                    forms |= {f"{day}{sep}{month}{sep}{year}", f"{month}{sep}{day}{sep}{year}"}
+            for sep in "/-.":
+                forms.add(f"{y}{sep}{month}{sep}{day}")
+        for name in (long, short, short + "."):
+            forms |= {f"{day}{name}{y}", f"{name}{day}{y}", f"{day}-{name}-{y}", f"{name}-{day}-{y}",
+                      f"{day}/{name}/{y}", f"{day}.{name}{y}",
+                      f"{day}{name}{yy}", f"{day}-{name}-{yy}", f"{name}-{day}-{yy}", f"{day}/{name}/{yy}"}
+            forms |= {f"{_ordinal(d.day)}{name}{y}", f"{name}{_ordinal(d.day)}{y}", f"{_ordinal(d.day)}of{name}{y}"}
+    return forms
+
+
+_GAP = r"[\s,\u00a0]*"
+
+
+def _written(forms: set[str], text: str) -> bool:
+    """Is one of these forms written in the text of the page, and not as a piece of another date?
+
+    Spaces and commas may sit anywhere inside the date ("9 May, 2026"). Two cases are turned
+    down: a form that starts with a single digit right after another digit (8/10/2026 inside
+    18/10/2026), and a form that ends in one or two digits right before another digit
+    (18/10/20 inside 18/10/2026).
+    """
+    text = text.casefold()
+    for form in forms:
+        lead = len(form) - len(form.lstrip("0123456789"))
+        trail = len(form) - len(form.rstrip("0123456789"))
+        pattern = ((r"(?<!\d)" if lead == 1 else "") + _GAP.join(re.escape(ch) for ch in form)
+                   + (r"(?!\d)" if trail in (1, 2) else ""))
+        if re.search(pattern, text):
+            return True
+    return False
+
+
+def _squeezed(text: str) -> str:
+    return re.sub(r"[\s,\u00a0]", "", text).casefold()
+
+
+def check_text_printed(doc: ExtractedDocument, text: str) -> list[Flag]:
+    """For PDFs that contain their own text: the supplier, the document number and the dates that
+    were read must be written in that text. A value that is nowhere in it was misread or made up."""
+    page = _squeezed(text)
+    flags = []
+    for name, words in (("supplier_name", "The supplier"), ("document_number", "The invoice / receipt number")):
+        value = getattr(doc, name)
+        if value and value.strip() and _squeezed(value) not in page:
+            flags.append(Flag(name, "not_printed",
+                              f"{words} '{value}' was read but does not appear in the document's own text."))
+    for name, words in (("issue_date", "The document date"), ("due_date", "The due date")):
+        value = getattr(doc, name)
+        if value is not None and not _written(_date_forms(value), text):
+            flags.append(Flag(name, "not_printed",
+                              f"{words} {value.isoformat()} was read but no date written like it appears in the "
+                              "document's own text."))
+    return flags
+
+
 def review(
     doc: ExtractedDocument,
     text: Optional[str] = None,
@@ -372,9 +517,12 @@ def review(
     flags += check_balance(doc)
     flags += check_not_checked(doc)
     flags += check_dates(doc, today)
+    flags += check_terms(doc)
     flags += check_currency(doc)
+    flags += check_unclear(doc)
     if text and text.strip():
         flags += check_numbers_printed(doc, text)
+        flags += check_text_printed(doc, text)
     return flags
 
 

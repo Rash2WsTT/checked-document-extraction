@@ -1,7 +1,8 @@
 """The reading step: the AI model reads one document and copies what is printed.
 
-One request per document goes to Google's Gemini model. The model returns the
-fields as text, exactly as printed; turning that text into numbers and dates
+One request per reading goes to Google's Gemini model. The model returns the
+fields as text, exactly as printed, and names the values it could not make out
+with certainty; turning that text into numbers and dates
 is done in code (amounts.py), and every check is done in code (checks.py).
 The model is never asked to add, correct or judge anything.
 
@@ -50,7 +51,9 @@ Rules:
 10. Dates in the form YYYY-MM-DD. If the document does not let you tell the day from the month, give your best reading and add a note to outside_this_version.
 11. currency: the three-letter code if printed or clearly stated; otherwise the symbol exactly as printed; null if neither is printed.
 12. is_credit_note is true for a credit note or refund document.
-13. outside_this_version: list, in a few plain words each, anything on the document that these fields cannot hold or that you could not read with confidence. Examples: amounts in a second currency, handwritten changes, a tax charged on another tax, a part of the page that is cut off or unreadable, a document that is not in English, more than one document in the file. Leave it empty when there is nothing of the kind.
+13. payment_terms: the payment terms exactly as printed (for example "Net 30", "Payment within 14 days", "Due on receipt"); null if the document prints none. Copy them; do not work them out from the dates.
+14. unclear: the names of the fields whose printed characters you could not make out with certainty, because that part of the picture is blurred, faint, cut off or covered. Use the field names you are given, for example "document_number", "due_date", "total", "line_items[2].unit_price". List a field whenever a digit or letter in it could be read as another one (a 6 or an 8, a 3 or a 5, a 1 or a 7). Leave the list empty when every character is plain to see. Do not list a field only because it is not printed.
+15. outside_this_version: list, in a few plain words each, anything on the document that these fields cannot hold or that you could not read with confidence. Examples: amounts in a second currency, handwritten changes, a tax charged on another tax, a part of the page that is cut off or unreadable, a document that is not in English, more than one document in the file. Leave it empty when there is nothing of the kind.
 """
 
 REQUEST = "Read the attached document and fill in the fields."
@@ -92,6 +95,7 @@ class Reading(BaseModel):
     document_number: Optional[str] = Field(description="Invoice, credit note or receipt number as printed")
     issue_date: Optional[str] = Field(description="Date of the document, YYYY-MM-DD")
     due_date: Optional[str] = Field(description="Payment due date, YYYY-MM-DD, or null")
+    payment_terms: Optional[str] = Field(description="Payment terms as printed, for example Net 30, or null")
     currency: Optional[str]
     line_items: list[ReadLine]
     sections: list[ReadSection]
@@ -105,6 +109,7 @@ class Reading(BaseModel):
     amount_paid: Optional[str]
     balance_due: Optional[str]
     outside_this_version: list[str]
+    unclear: list[str] = Field(description="Field names whose printed characters could not be made out with certainty")
 
 
 class ReadingFailed(Exception):
@@ -178,7 +183,7 @@ def to_document(reading: Reading) -> ExtractedDocument:
         doc_type=reading.doc_type, is_credit_note=reading.is_credit_note,
         supplier_name=_text(reading.supplier_name), document_number=_text(reading.document_number),
         issue_date=day(reading.issue_date, "the document date"), due_date=day(reading.due_date, "the due date"),
-        currency=_text(reading.currency), line_items=lines,
+        payment_terms=_text(reading.payment_terms), currency=_text(reading.currency), line_items=lines,
         sections=[Section(name=s.name.strip(), subtotal=number(s.subtotal, f"the subtotal of section '{s.name}'"))
                   for s in reading.sections if s.name.strip()],
         subtotal=number(reading.subtotal, "the subtotal"),
@@ -192,6 +197,7 @@ def to_document(reading: Reading) -> ExtractedDocument:
         tax_included=reading.tax_included, amount_paid=number(reading.amount_paid, "the amount paid"),
         balance_due=number(reading.balance_due, "the balance due"),
         outside_this_version=[note.strip() for note in reading.outside_this_version if note.strip()] + problems,
+        unclear=[name.strip() for name in reading.unclear if name.strip()],
     )
 
 

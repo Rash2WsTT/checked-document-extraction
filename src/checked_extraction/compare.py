@@ -15,7 +15,7 @@ from .export import Result
 from .schema import ExtractedDocument
 
 HEADER_FIELDS = ["doc_type", "is_credit_note", "supplier_name", "document_number", "issue_date", "due_date",
-                 "currency", "subtotal", "rounding", "total", "tax_included", "amount_paid", "balance_due"]
+                 "payment_terms", "currency", "subtotal", "rounding", "total", "tax_included", "amount_paid", "balance_due"]
 LIST_FIELDS = {
     "line_items": ["section", "description", "quantity", "unit_price", "discount", "tax_rate", "amount"],
     "sections": ["name", "subtotal"],

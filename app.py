@@ -23,8 +23,9 @@ st.title("Checked document extraction")
 st.write(
     "Reads invoices and receipts with an AI model, then checks every number in plain code. "
     "A document whose numbers add up is marked **OK**. One that does not is marked **Check**, with the reason. "
-    "A scan or photo is read by two different models; where they disagree the field is flagged, and a picture "
-    "they cannot agree on is marked **Better picture needed** and gets no values."
+    "A scan or photo is read by two different models, and its sharpness is measured in code. Where the readers "
+    "disagree the field is flagged; a picture that is too soft, or that they cannot agree on, is marked "
+    "**Better picture needed** and gets no values."
 )
 
 
@@ -66,7 +67,8 @@ examples_tab, own_tab = st.tabs(["Examples", "Your own documents"])
 with examples_tab:
     st.write(
         "Six documents of invented businesses: a correct invoice, an invoice with a wrong total, a scanned credit "
-        "note, two poor phone photos and one photo nobody can read. The table shows what the tool made of them. "
+        "note, two poor phone photos and one photo nobody can read. The table shows what the tool made of them: "
+        "the three photos are turned away, because the program measures them as too soft to tell similar digits apart. "
         "These readings were made earlier by the real models, so looking at them sends nothing."
     )
     results, out = demo.example_results(EXAMPLES, work_folder())
@@ -83,7 +85,7 @@ with own_tab:
     today = datetime.date.today()
     left_today = allowance().left(today)
     st.caption(f"Up to {demo.MAX_FILES} files, {demo.MAX_MEGABYTES} MB each (PDF, JPG, PNG). "
-               f"Requests left for all visitors today: {left_today}. A scan or photo takes two.")
+               f"Requests left for all visitors today: {left_today}. A scan or photo takes three.")
     uploads = st.file_uploader("Invoices or receipts", type=["pdf", "jpg", "jpeg", "png"], accept_multiple_files=True)
     if st.button("Read and check", disabled=not uploads):
         key = the_key()
@@ -95,7 +97,7 @@ with own_tab:
         else:
             reader, second = GeminiReader(api_key=key, model=MODEL), GeminiReader(api_key=key, model=FALLBACK_MODEL)
             progress = st.empty()
-            with st.spinner("Reading. A document takes about five seconds, a picture about ten."):
+            with st.spinner("Reading. A document takes about five seconds, a picture about fifteen."):
                 folder = Path(tempfile.mkdtemp(prefix="checked_upload_"))
                 results, out, waiting = demo.read_uploads([(u.name, u.getvalue()) for u in uploads], folder,
                                                           reader, second, say=progress.write)

@@ -29,7 +29,8 @@ AGREEMENT_LINE = Decimal("0.90")      # fixed in version one; run() takes it as 
 HEADER_WORDS = {
     "doc_type": "the type of document", "is_credit_note": "whether this is a credit note",
     "supplier_name": "the supplier", "document_number": "the invoice / receipt number",
-    "issue_date": "the document date", "due_date": "the due date", "currency": "the currency",
+    "issue_date": "the document date", "due_date": "the due date", "payment_terms": "the payment terms",
+    "currency": "the currency",
     "subtotal": "the subtotal", "rounding": "the rounding", "total": "the total",
     "tax_included": "whether the prices include tax", "amount_paid": "the amount already paid",
     "balance_due": "the balance due",

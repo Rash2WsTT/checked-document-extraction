@@ -20,7 +20,8 @@ from .run import run
 
 MAX_FILES = 5              # uploads in one go
 MAX_MEGABYTES = 5          # per file
-DAILY_REQUESTS = 60        # for all visitors together; a picture takes two requests
+DAILY_REQUESTS = 60        # for all visitors together; a picture takes three requests
+PER_FILE = 3               # the most one file can take: two readings by the usual model, one by the second
 
 
 class _SavedReadingsOnly:
@@ -68,7 +69,7 @@ def refusal(files: list[tuple[str, int]], left: int) -> Optional[str]:
             return f"{name}: only PDF, JPG and PNG files can be read."
         if size > MAX_MEGABYTES * 1024 * 1024:
             return f"{name} is larger than {MAX_MEGABYTES} MB."
-    if 2 * len(files) > left:
+    if PER_FILE * len(files) > left:
         return ("Today's free requests for this demo are used up or too few for these files. "
                 "The examples still work, and the allowance starts again tomorrow.")
     return None
@@ -82,7 +83,7 @@ def read_uploads(files: list[tuple[str, bytes]], work: Path, reader, second,
     for name, data in files:
         (source / Path(name).name).write_bytes(data)       # Path(name).name: never write outside the work folder
     out = Path(work) / "reading"
-    results, waiting = run(source, out, reader, second=second, say=say)
+    results, waiting = run(source, out, reader, second=second, say=say, read_twice=True)
     return results, out, len(waiting)
 
 
@@ -108,6 +109,7 @@ def screen_table(results: list[Result]) -> list[dict[str, str]]:
 
 
 TABLE_NOTE = ("\"none found\": no such value on the document. \"left out\": held back because the picture is too poor. "
+              "Picture blur %: how wide the blurred edge of a letter is, as a percent of its height (lower is clearer). "
               "\"not needed: PDF with text\": read once and checked against its own text. "
               "The Excel file colours the cells to look at and explains itself on its last sheet.")
 
