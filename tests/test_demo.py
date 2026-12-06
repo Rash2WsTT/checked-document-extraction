@@ -26,19 +26,26 @@ def test_examples_show_every_kind_of_result_without_asking_a_model(tmp_path):
     assert not by["1_invoice_clean.pdf"].flags and by["1_invoice_clean.pdf"].agreement is None
     assert by["2_invoice_wrong_total.pdf"].flags and not by["2_invoice_wrong_total.pdf"].turned_away
     assert not by["3_credit_note_scan.jpg"].flags and by["3_credit_note_scan.jpg"].agreement == 100
-    assert by["3_credit_note_scan.jpg"].blur < 17 and by["1_invoice_clean.pdf"].blur is None
+    assert by["3_credit_note_scan.jpg"].blur < 20 and by["1_invoice_clean.pdf"].blur is None
     poor = by["4_invoice_poor_photo.jpg"]              # two readers agreed on 97% of it, yet it is too soft to trust
     assert poor.turned_away and 90 <= poor.agreement < 100 and poor.blur > 22
-    assert [f.code for f in poor.flags] == ["better_picture"] and "too soft" in poor.flags[0].reason
+    assert [f.reason for f in poor.flags] == ["Picture too soft (blur 25%, limit 22%): please send a sharper scan or photo."]
+    worse = by["5_receipt_poor_photo.jpg"]             # two causes, still one sentence
+    assert [f.reason for f in worse.flags] == ["Picture not clear enough to rely on (blur 32%, limit 22%; two readers agree "
+                                               "on only 66% of it, limit 90%): please send a sharper scan or photo."]
     assert by["5_receipt_poor_photo.jpg"].turned_away and by["6_invoice_unreadable_photo.jpg"].turned_away
     assert (out / "result.xlsx").exists() and (out / "result.csv").exists()
     assert demo.summary(results) == "6 documents: 2 OK, 1 to check, 3 need a better picture."
     titles, rows = demo.table(results)
-    assert titles[1] == "Status" and [row[1] for row in rows] == ["OK", "Check", "OK", "Better picture needed", "Better picture needed", "Better picture needed"]
+    assert titles[1] == "Status" and [row[1] for row in rows] == ["OK", "Check", "OK"]      # only documents with values
+    away = demo.away_table(results)
+    assert [row["File"] for row in away] == ["4_invoice_poor_photo.jpg", "5_receipt_poor_photo.jpg", "6_invoice_unreadable_photo.jpg"]
+    assert away[0] == {"File": "4_invoice_poor_photo.jpg", "Picture blur %": "25",
+                       "What to do": "Picture too soft (blur 25%, limit 22%): please send a sharper scan or photo."}
     assert not (EXAMPLES / "reading" / "result.xlsx").exists()        # the examples folder itself is never written to
     screen = demo.screen_table(results)
     assert screen[0]["Reading agreement % (two readers; scans and photos only)"] == "not needed: PDF with text"
-    assert screen[2]["Due date"] == "none found" and screen[4]["Supplier"] == "left out"
+    assert screen[2]["Due date"] == "none found" and len(screen) == 3
     assert screen[0]["Total (final amount of the document)"] == "612.39" and screen[0]["Reasons"] == ""
     assert all(isinstance(v, str) for row in screen for v in row.values())
 
@@ -85,7 +92,8 @@ def test_the_screen_opens_and_shows_the_examples():
     assert not screen.exception
     assert "None" not in screen.dataframe[0].value.to_string()
     statuses = list(screen.dataframe[0].value["Status"])
-    assert statuses.count("Better picture needed") == 3 and statuses.count("OK") == 2
+    assert statuses == ["OK", "Check", "OK"]
+    assert list(screen.dataframe[1].value["Picture blur %"]) == ["25", "32", "36"]      # the turned-away pictures, apart
     assert "6 documents: 2 OK, 1 to check, 3 need a better picture." in [s.value for s in screen.subheader]
     assert any("Do not upload real or confidential documents" in w.value for w in screen.warning)
     assert any("no such value on the document" in c.value for c in screen.caption)

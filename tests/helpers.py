@@ -34,7 +34,7 @@ def as_printed_answer(doc: ExtractedDocument) -> dict:
                    "amount": money(t.amount), "withheld": t.withheld} for t in doc.taxes],
         "rounding": money(doc.rounding), "total": money(doc.total), "tax_included": doc.tax_included,
         "amount_paid": money(doc.amount_paid), "balance_due": money(doc.balance_due),
-        "outside_this_version": list(doc.outside_this_version), "unclear": list(doc.unclear),
+        "outside_this_version": list(doc.outside_this_version),
     }
 
 

@@ -229,14 +229,6 @@ def test_printed_payment_terms_make_the_two_dates_check_each_other():
     assert codes(invoice(payment_terms="End of month")) == [] and codes(invoice(payment_terms="Net 30", due_date=None)) == []
 
 
-def test_values_the_reader_could_not_make_out_are_flagged():
-    flags = review(invoice(unclear=["document_number", "line_items[2].unit_price", "the stamp"]), today=TODAY)
-    assert [(f.field, f.code) for f in flags] == [("document_number", "reader_unsure"),
-                                                  ("line_items[2].unit_price", "reader_unsure"),
-                                                  ("document", "reader_unsure")]
-    assert "invoice / receipt number" in flags[0].reason and "the stamp" in flags[2].reason
-
-
 PAGE = """Larkfield Office Supplies            INVOICE
 Invoice number: INV-1001   Invoice date: 2 November 2026   Due date: 02/12/2026
 A4 copy paper 10 24.50 245.00  Black toner 2 68.00 136.00  Subtotal 381.00  GST 10% 38.10  Total (USD) 419.10"""

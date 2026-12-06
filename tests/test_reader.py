@@ -83,20 +83,22 @@ def test_signs_are_put_right_side_up():
         "sections": [], "subtotal": "19.00", "discounts": [{"label": "Discount", "amount": "(0.95)"}], "charges": [],
         "taxes": [{"label": "Withholding tax", "rate": "2%", "amount": "-0.36", "withheld": True}],
         "rounding": None, "total": "17.69", "tax_included": False, "amount_paid": None, "balance_due": None,
-        "outside_this_version": [], "unclear": ["document_number", " "],
+        "outside_this_version": [" stamp over the total ", " "],
     }
     doc = to_document(Reading.model_validate(answer))
     assert doc.supplier_name == "Oakline Electrical" and doc.currency == "$"
-    assert doc.payment_terms == "Net 30" and doc.unclear == ["document_number"]
+    assert doc.payment_terms == "Net 30" and doc.outside_this_version == ["stamp over the total"]
     assert doc.line_items[0].discount == D("1.00") and doc.discounts[0].amount == D("0.95")
     assert doc.taxes[0].amount == D("0.36") and doc.taxes[0].rate == D("2")
 
 
-def test_the_request_asks_for_payment_terms_and_for_what_could_not_be_made_out():
+def test_the_request_asks_for_payment_terms_and_not_for_footers():
     from checked_extraction.reader import INSTRUCTIONS
     wanted = Reading.model_json_schema()
-    assert {"payment_terms", "unclear"} <= set(wanted["required"])
-    assert "payment_terms:" in INSTRUCTIONS and "unclear:" in INSTRUCTIONS and "a 6 or an 8" in INSTRUCTIONS
+    assert "payment_terms" in wanted["required"] and "unclear" not in wanted["properties"]
+    assert "payment_terms:" in INSTRUCTIONS and "unclear" not in INSTRUCTIONS
+    assert "Do not list small print at the foot of the page" in INSTRUCTIONS and "a sample" in INSTRUCTIONS
+    assert [line.split(".")[0] for line in INSTRUCTIONS.splitlines() if line[:1].isdigit()] == [str(n) for n in range(1, 15)]
     assert all("default" not in spec for spec in wanted["properties"].values())     # the same plain form as the fields Google accepted
 
 

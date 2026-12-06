@@ -14,7 +14,6 @@ Real documents vary, so the structure allows for:
 - different tax rates on different lines
 - credit notes, where the amounts are negative
 - anything this version does not read: it is named, so the document is never passed as OK
-- values the reader could not make out with certainty: they are named, and the document goes to a person
 """
 
 from __future__ import annotations
@@ -87,8 +86,4 @@ class ExtractedDocument(BaseModel):
         default_factory=list,
         description="Things seen on the document that this version does not read or check, in plain words "
                     "(for example: a second currency, handwritten changes, a tax charged on another tax)",
-    )
-    unclear: list[str] = Field(
-        default_factory=list,
-        description="Names of the fields whose printed value the reader said it could not make out with certainty",
     )

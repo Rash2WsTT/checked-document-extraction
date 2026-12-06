@@ -1,6 +1,9 @@
 """Output: one Excel file (and a CSV) for a batch of documents.
 
-Sheet "Documents": one row per document.
+Sheet "Documents": a first line that counts the results, then one row per document.
+Sheet "Better picture needed": one row per scan or photo that was turned away,
+with its blur and one sentence. Such a picture gives no values, so it has no row
+on the other sheets.
 Sheet "Lines": one row per line.
 Sheet "Taxes and charges": one row per section subtotal, discount, charge and tax,
 so a document with several taxes or several sections is shown in full.
@@ -32,23 +35,21 @@ from .schema import ExtractedDocument
 
 FLAGGED = PatternFill("solid", fgColor="FFC7CE")   # light red: look at this cell
 HEADER = PatternFill("solid", fgColor="DCE6F0")
-LEFT_OUT = PatternFill("solid", fgColor="D9D9D9")  # grey: no value is given here on purpose
 NONE_FOUND = "none found"                           # the words written into a cell that has no value, by reason
 NOT_NEEDED = "not needed: PDF with text"
 NOT_COMPARED = "not compared"
 NOT_MEASURED = "not measured"
-LEFT_OUT_WORDS = "left out"
+AWAY_SHEET = "Better picture needed"
 QUIET = Font(italic=True, color="808080")           # these words are not values: grey and slanted
 HOW_TO_READ = [
     ("Status OK", "Every check passed. For a scan or photo: the picture is clear and the readers gave the same values."),
     ("Status Check", "Look at the red cells. The Reasons column, at the far right, says why."),
-    ("Status Better picture needed", "The picture is too soft, or two readers could not agree on it, or the usual "
-                                     "reader gave different answers when it read the picture twice. "
-                                     "Ask for a better scan or photo."),
+    ("Sheet Better picture needed", "Scans and photos that were turned away: the picture is too soft, or two readers "
+                                    "could not agree on it, or the usual reader gave different answers when it read "
+                                    "the picture twice. No values are given for such a picture, because it was not "
+                                    "really read. Ask for a sharper scan or photo."),
     (NONE_FOUND, "No such value was found on the document. Usually the document does not print it "
                  "(for example no due date, no discount, nothing already paid)."),
-    (LEFT_OUT_WORDS, "Grey cells of a picture marked Better picture needed. The values are held back on purpose, "
-                     "because a picture that is too soft, or that the readers cannot agree on, was not really read."),
     (NOT_NEEDED, "In the columns Reading agreement and Picture blur: this file is a PDF with its text stored inside. "
                  "It is read once, and every number, the supplier, the document number and the dates are checked "
                  "against that text, so a second reader and a sharpness measure are not needed."),
@@ -58,14 +59,16 @@ HOW_TO_READ = [
     ("Picture blur %", "For scans and photos, measured by the program, not by an AI model: how wide the blurred edge "
                        f"of a letter is, as a percent of the letter's height. Up to {round(SOFT_LINE * 100)}: clear. "
                        f"Above {round(SOFT_LINE * 100)}: soft, so similar digits (6 and 8, 3 and 5) can be mistaken; "
-                       "the values that nothing else proves are marked red on that document. "
+                       "the invoice / receipt number is marked red on that document: compare it with the picture. "
                        f"Above {round(POOR_LINE * 100)}: the picture is turned away."),
     ("Payment terms", "As printed, for example Net 30. When the terms give a number of days, the document date plus "
-                      "those days must give the due date; if not, the due date is marked."),
+                      "those days must give the due date; if not, the due date is marked. This checks the days "
+                      "between the two dates, not the dates themselves."),
     ("Empty cells on the other sheets", "The same as \"none found\": that line or tax has no such value."),
     ("The CSV file", "Keeps all these cells empty, so that other programs can read it."),
-    ("What cannot be promised", "A value that two readers misread in the same way can still pass. On a poor "
-                                "picture, compare the document number and the dates with the picture yourself."),
+    ("What cannot be promised", "A value that two readers misread in the same way can still pass when the picture "
+                                "measures as clear. On a soft picture only the invoice / receipt number is marked: "
+                                "in the tests the dates on soft pictures were read right, but no check confirms them."),
 ]
 
 
@@ -81,7 +84,7 @@ def words_for_empty(result: "Result", title: str) -> Optional[str]:
         if result.has_text:
             return NOT_NEEDED
         return NOT_MEASURED if result.has_text is False else None
-    return LEFT_OUT_WORDS if result.turned_away else NONE_FOUND
+    return None if result.turned_away else NONE_FOUND
 MONEY = {2: "#,##0.00", 0: "#,##0"}
 AS_PRINTED = "#,##0.00######"                      # unit prices keep every decimal they were printed with
 
@@ -175,17 +178,22 @@ EXTRA_WIDTHS = [26, 18, 28, 9, 12, 80]
 ROUNDED_TITLES = ["File", "Sheet", "Which value", "As printed (the checks use this)", "Shown as"]
 ROUNDED_WIDTHS = [26, 18, 44, 22, 14]
 
+AWAY_TITLES = ["File", "Picture blur %", "What to do"]
+AWAY_WIDTHS = [40, 14, 100]
+
 
 @dataclass
 class _Sheets:
     """Everything that goes into the output, built once and then written as Excel or CSV."""
 
-    documents: list[list] = field(default_factory=list)
+    documents: list[list] = field(default_factory=list)       # documents that give values, in the order read
+    results: list["Result"] = field(default_factory=list)      # the Result behind each row of documents
+    away: list[list] = field(default_factory=list)             # turned-away pictures: file, blur, one sentence
+    away_full: list[list] = field(default_factory=list)        # the same pictures as rows shaped like documents (CSV)
     lines: list[list] = field(default_factory=list)
     extras: list[list] = field(default_factory=list)
     rounded: list[list] = field(default_factory=list)          # file, sheet, which value, as printed, shown as
     flagged: dict[str, set[tuple[int, int]]] = field(default_factory=lambda: {"documents": set(), "lines": set(), "extras": set()})
-    left_out: set[int] = field(default_factory=set)             # rows of "Documents" that give no values on purpose
 
 
 def _plain(value):
@@ -236,15 +244,13 @@ def build(results: list[Result], decimals: int = 2) -> _Sheets:
         doc, name = r.document, r.file_name
         top, items = _flag_groups(r.flags)
         row, row_number = [], len(out.documents)
-        if r.turned_away:                      # too poor to rely on: say so, and give no values
-            keep = {"File": name, "Status": result_status(r), "Reasons": " | ".join(f.reason for f in r.flags)}
-            for col, (title, *_rest) in enumerate(DOC_COLUMNS):
-                row.append(r.agreement if title.startswith("Reading agreement")
-                           else r.blur if title.startswith("Picture blur") else keep.get(title))
-                if title == "Status":
-                    out.flagged["documents"].add((row_number, col))
-            out.left_out.add(row_number)
-            out.documents.append(row)
+        if r.turned_away:                      # too poor to rely on: say so on its own sheet, and give no values
+            reason = " | ".join(f.reason for f in r.flags)
+            keep = {"File": name, "Status": result_status(r), "Reasons": reason}
+            out.away.append([name, r.blur, reason])
+            out.away_full.append([r.agreement if title.startswith("Reading agreement")
+                                  else r.blur if title.startswith("Picture blur") else keep.get(title)
+                                  for title, *_rest in DOC_COLUMNS])
             continue
         for col, (title, get, fields, is_money) in enumerate(DOC_COLUMNS):
             if title.startswith("Tax details"):
@@ -257,6 +263,7 @@ def build(results: list[Result], decimals: int = 2) -> _Sheets:
             if any(f in top for f in fields) or (title == "Status" and r.flags):
                 out.flagged["documents"].add((row_number, col))
         out.documents.append(row)
+        out.results.append(r)
 
         for i, line in enumerate(doc.line_items, start=1):
             flagged = items.get(("line_items", i), {})
@@ -290,30 +297,48 @@ def build(results: list[Result], decimals: int = 2) -> _Sheets:
 
 
 def document_rows(results: list[Result], decimals: int = 2) -> list[list]:
-    return [[title for title, *_ in DOC_COLUMNS]] + build(results, decimals).documents
+    """Titles, then one row per document that gives values, then the turned-away pictures (no values)."""
+    sheets = build(results, decimals)
+    return [[title for title, *_ in DOC_COLUMNS]] + sheets.documents + sheets.away_full
+
+
+def count_line(results: list[Result]) -> str:
+    """The first line of the Documents sheet: how many documents, how many OK, how many to look at."""
+    kept = [r for r in results if not r.turned_away]
+    away = len(results) - len(kept)
+    ok = sum(1 for r in kept if not r.flags)
+    text = f"{len(kept)} document{'' if len(kept) == 1 else 's'}: {ok} OK, {len(kept) - ok} to check."
+    if away:
+        text += (f" {away} more picture{' needs' if away == 1 else 's need'} a sharper scan or photo: "
+                 f"see the sheet \"{AWAY_SHEET}\".")
+    return text
 
 
 def write_csv(results: list[Result], path: Path | str, decimals: int = 2) -> Path:
-    """One row per document. If any amount was rounded, a second file next to it lists those amounts as printed."""
+    """One row per file, turned-away pictures last and without values. If any amount was rounded, a second
+    file next to it lists those amounts as printed."""
     path = Path(path)
     sheets = build(results, decimals)
     with path.open("w", newline="", encoding="utf-8-sig") as handle:   # utf-8-sig: opens cleanly in Excel
-        csv.writer(handle).writerows([[title for title, *_ in DOC_COLUMNS]] + sheets.documents)
+        csv.writer(handle).writerows([[title for title, *_ in DOC_COLUMNS]] + sheets.documents + sheets.away_full)
     if sheets.rounded:
         with path.with_name(path.stem + "_rounded_values.csv").open("w", newline="", encoding="utf-8-sig") as handle:
             csv.writer(handle).writerows([ROUNDED_TITLES] + sheets.rounded)
     return path
 
 
-def _finish(sheet, widths):
+def _finish(sheet, widths, titles_row: int = 1):
     for col, width in enumerate(widths, start=1):
-        cell = sheet.cell(1, col)
+        cell = sheet.cell(titles_row, col)
         cell.font = Font(bold=True)
         cell.fill = HEADER
         cell.alignment = Alignment(vertical="top", wrap_text=True)
         sheet.column_dimensions[get_column_letter(col)].width = width
-    sheet.row_dimensions[1].height = 45
-    sheet.freeze_panes = "B2"
+    sheet.row_dimensions[titles_row].height = 45
+    sheet.freeze_panes = f"B{titles_row + 1}"
+
+
+DOC_FIRST_ROW = 3          # Documents sheet: row 1 counts the results, row 2 holds the titles, values start here
 
 
 def write_excel(results: list[Result], path: Path | str, decimals: int = 2) -> Path:
@@ -325,27 +350,33 @@ def write_excel(results: list[Result], path: Path | str, decimals: int = 2) -> P
     book = Workbook()
     docs = book.active
     docs.title = "Documents"
+    away = book.create_sheet(AWAY_SHEET)
     lines = book.create_sheet("Lines")
     extras = book.create_sheet("Taxes and charges")
     rounded = book.create_sheet("Rounded values")
     how = book.create_sheet("How to read this file")
 
+    docs.append([count_line(results)])
+    docs.cell(1, 1).font = Font(bold=True)
     docs.append([title for title, *_ in DOC_COLUMNS])
     for n, row in enumerate(sheets.documents):
         docs.append(row)
         for col, (title, _, _, is_money) in enumerate(DOC_COLUMNS):
-            cell = docs.cell(n + 2, col + 1)
+            cell = docs.cell(n + DOC_FIRST_ROW, col + 1)
             if cell.value in (None, ""):
-                words = words_for_empty(results[n], title)
+                words = words_for_empty(sheets.results[n], title)
                 if words:
                     cell.value, cell.font = words, QUIET
             if is_money:
                 cell.number_format = money
             if (n, col) in sheets.flagged["documents"]:
                 cell.fill = FLAGGED
-            elif n in sheets.left_out and cell.value == LEFT_OUT_WORDS:
-                cell.fill = LEFT_OUT
-        docs.cell(n + 2, len(DOC_COLUMNS)).alignment = Alignment(wrap_text=True, vertical="top")
+        docs.cell(n + DOC_FIRST_ROW, len(DOC_COLUMNS)).alignment = Alignment(wrap_text=True, vertical="top")
+
+    away.append(AWAY_TITLES)
+    for row in sheets.away or [["No picture was turned away."]]:
+        away.append(row)
+        away.cell(away.max_row, 3).alignment = Alignment(wrap_text=True, vertical="top")
 
     lines.append(LINE_TITLES)
     for n, row in enumerate(sheets.lines):
@@ -370,7 +401,8 @@ def write_excel(results: list[Result], path: Path | str, decimals: int = 2) -> P
     for row in sheets.rounded or [["No amount was rounded: every amount is shown exactly as printed."]]:
         rounded.append(row)
 
-    _finish(docs, DOC_WIDTHS)
+    _finish(docs, DOC_WIDTHS, titles_row=2)
+    _finish(away, AWAY_WIDTHS)
     _finish(lines, LINE_WIDTHS)
     _finish(extras, EXTRA_WIDTHS)
     _finish(rounded, ROUNDED_WIDTHS)

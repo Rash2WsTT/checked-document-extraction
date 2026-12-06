@@ -14,7 +14,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Optional
 
-from .export import DOC_COLUMNS, Result, build, words_for_empty
+from .export import AWAY_TITLES, DOC_COLUMNS, Result, build, words_for_empty
 from .reader import FILE_TYPES, ReadingFailed
 from .run import run
 
@@ -88,8 +88,13 @@ def read_uploads(files: list[tuple[str, bytes]], work: Path, reader, second,
 
 
 def table(results: list[Result]) -> tuple[list[str], list[list]]:
-    """The Documents sheet as titles and rows, for showing on the screen."""
+    """The Documents sheet as titles and rows, for showing on the screen. Turned-away pictures are not in it."""
     return [title for title, *_ in DOC_COLUMNS], build(results).documents
+
+
+def away_table(results: list[Result]) -> list[dict[str, str]]:
+    """The pictures that were turned away: file, blur, and one sentence saying what to do."""
+    return [{title: shown(value) for title, value in zip(AWAY_TITLES, row)} for row in build(results).away]
 
 
 def shown(value) -> str:
@@ -104,11 +109,12 @@ def shown(value) -> str:
 def screen_table(results: list[Result]) -> list[dict[str, str]]:
     """The rows for the screen. The files to download keep the real numbers."""
     titles, rows = table(results)
+    kept = [r for r in results if not r.turned_away]
     return [{title: shown(value) or (words_for_empty(result, title) or "") for title, value in zip(titles, row)}
-            for result, row in zip(results, rows)]
+            for result, row in zip(kept, rows)]
 
 
-TABLE_NOTE = ("\"none found\": no such value on the document. \"left out\": held back because the picture is too poor. "
+TABLE_NOTE = ("\"none found\": no such value on the document. "
               "Picture blur %: how wide the blurred edge of a letter is, as a percent of its height (lower is clearer). "
               "\"not needed: PDF with text\": read once and checked against its own text. "
               "The Excel file colours the cells to look at and explains itself on its last sheet.")

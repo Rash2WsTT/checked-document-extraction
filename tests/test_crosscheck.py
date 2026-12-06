@@ -15,7 +15,8 @@ RED = "FFC7CE"
 
 
 def column(sheet, starts_with):
-    return next(c.column for c in sheet[1] if str(c.value).startswith(starts_with))
+    titles = sheet[2 if sheet.title == "Documents" else 1]          # Documents: row 1 counts the results
+    return next(c.column for c in titles if str(c.value).startswith(starts_with))
 
 
 def colour(cell):
@@ -111,19 +112,25 @@ def test_pictures_get_two_readers_and_text_pdfs_one(pictures, tmp_path):
 
     book = load_workbook(out / "result.xlsx")
     docs, lines = book["Documents"], book["Lines"]
-    rows = {r[0].value: r[0].row for r in docs.iter_rows(min_row=2)}
+    rows = {r[0].value: r[0].row for r in docs.iter_rows(min_row=3)}
     state, share, number, total = (column(docs, t) for t in ("Status", "Reading agreement", "Invoice / receipt", "Total ("))
     assert docs.cell(rows[slip], state).value == "Check" and colour(docs.cell(rows[slip], number)) == RED
     assert "Two readers disagree on the invoice / receipt number" in docs.cell(rows[slip], column(docs, "Reasons")).value
-    assert docs.cell(rows[garbage], state).value == "Better picture needed" and colour(docs.cell(rows[garbage], state)) == RED
-    assert docs.cell(rows[garbage], total).value == "left out" and docs.cell(rows[garbage], number).value == "left out"
-    assert colour(docs.cell(rows[garbage], total)) == "D9D9D9" and colour(docs.cell(rows[names[2]], column(docs, "Due date"))) != "D9D9D9"
-    assert "better scan or photo" in docs.cell(rows[garbage], column(docs, "Reasons")).value
+    assert garbage not in rows                                 # a turned-away picture has no row among the documents
+    assert docs.cell(1, 1).value == ("6 documents: 5 OK, 1 to check. 1 more picture needs a sharper scan or photo: "
+                                     "see the sheet \"Better picture needed\".")
+    away = book["Better picture needed"]
+    assert [c.value for c in away[1]] == ["File", "Picture blur %", "What to do"] and away.max_row == 2
+    assert away.cell(2, 1).value == garbage and "please send a sharper scan or photo" in away.cell(2, 3).value
+    assert away.cell(2, 3).value.startswith("Picture not clear enough to rely on (two readers agree on only")
+    assert len(away.cell(2, 3).value.split()) < 30
     assert garbage not in {r[0].value for r in lines.iter_rows(min_row=2)}      # no values given for it anywhere
     pdf_row = rows[[n for n in answers if n.endswith(".pdf")][0]]
     assert docs.cell(pdf_row, share).value == "not needed: PDF with text" and docs.cell(pdf_row, share).font.italic
     csv_text = (out / "result.csv").read_text(encoding="utf-8-sig")
     assert "left out" not in csv_text and "none found" not in csv_text       # the CSV keeps empty cells empty
+    csv_rows = [line.split(",") for line in csv_text.splitlines()[1:]]
+    assert len(csv_rows) == 7 and csv_rows[-1][:2] == [garbage, "Better picture needed"]   # every file has its row, turned-away last
     assert docs.cell(rows[names[2]], share).value == 100 and docs.cell(rows[names[2]], state).value == "OK"
 
     again_first, again_second = Stand_in(answers), Stand_in(answers)

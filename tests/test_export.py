@@ -40,7 +40,7 @@ def colour(cell):
 
 
 def column(sheet, title_start):
-    for cell in sheet[1]:
+    for cell in sheet[2 if sheet.title == "Documents" else 1]:      # Documents: row 1 counts the results
         if str(cell.value).startswith(title_start):
             return cell.column
     raise AssertionError(title_start)
@@ -48,7 +48,7 @@ def column(sheet, title_start):
 
 def test_headers_say_what_each_number_is(tmp_path):
     docs = load_workbook(write_excel(results(), tmp_path / "out.xlsx"))["Documents"]
-    titles = [c.value for c in docs[1]]
+    titles = [c.value for c in docs[2]]
     assert "Invoice / receipt number" in titles
     assert "Subtotal (lines, before discounts and tax)" in titles
     assert "Tax total (all taxes)" in titles and "Tax details (each tax as printed)" in titles
@@ -57,25 +57,28 @@ def test_headers_say_what_each_number_is(tmp_path):
 
 def test_documents_sheet_colours_only_what_is_flagged(tmp_path):
     book = load_workbook(write_excel(results(), tmp_path / "out.xlsx"))
-    assert book.sheetnames == ["Documents", "Lines", "Taxes and charges", "Rounded values", "How to read this file"]
+    assert book.sheetnames == ["Documents", "Better picture needed", "Lines", "Taxes and charges", "Rounded values",
+                               "How to read this file"]
+    assert book["Documents"].cell(1, 1).value == "4 documents: 1 OK, 3 to check."
+    assert book["Better picture needed"].cell(2, 1).value == "No picture was turned away."
     assert "No such value was found on the document" in " ".join(str(c.value) for c in book["How to read this file"]["B"])
-    assert "none found" in [c.value for c in book["Documents"][2]]      # a cell with no value says why
+    assert "none found" in [c.value for c in book["Documents"][3]]      # a cell with no value says why
     assert "No amount was rounded" in book["Rounded values"].cell(2, 1).value
     docs = book["Documents"]
     total, state, why = column(docs, "Total ("), column(docs, "Status"), column(docs, "Reasons")
     tax_total, tax_detail = column(docs, "Tax total"), column(docs, "Tax details")
 
-    assert docs.cell(2, state).value == "OK" and docs.cell(2, why).value in (None, "")
-    assert all(colour(c) is None for c in docs[2])
-    assert docs.cell(2, tax_total).value == 45.72
-    assert docs.cell(2, tax_detail).value == "GST 5%: 19.05; PST 7%: 26.67"
-    assert docs.cell(2, total).value == 441.72 and docs.cell(2, total).number_format == "#,##0.00"
+    assert docs.cell(3, state).value == "OK" and docs.cell(3, why).value in (None, "")
+    assert all(colour(c) is None for c in docs[3])
+    assert docs.cell(3, tax_total).value == 45.72
+    assert docs.cell(3, tax_detail).value == "GST 5%: 19.05; PST 7%: 26.67"
+    assert docs.cell(3, total).value == 441.72 and docs.cell(3, total).number_format == "#,##0.00"
 
-    assert docs.cell(3, state).value == "Check" and colour(docs.cell(3, state)) == RED
-    assert colour(docs.cell(3, total)) == RED and "541.72" in docs.cell(3, why).value
-    assert colour(docs.cell(3, tax_total)) is None
+    assert docs.cell(4, state).value == "Check" and colour(docs.cell(4, state)) == RED
+    assert colour(docs.cell(4, total)) == RED and "541.72" in docs.cell(4, why).value
+    assert colour(docs.cell(4, tax_total)) is None
 
-    assert colour(docs.cell(5, tax_total)) == RED and colour(docs.cell(5, tax_detail)) == RED   # wrong_tax.pdf
+    assert colour(docs.cell(6, tax_total)) == RED and colour(docs.cell(6, tax_detail)) == RED   # wrong_tax.pdf
 
 
 def test_lines_and_breakdown_sheets(tmp_path):
@@ -111,9 +114,9 @@ def test_a_credit_note_and_an_unchecked_document_are_shown_as_such(tmp_path):
     rows = [Result("credit.pdf", credit, review(credit, today=TODAY)), Result("odd.pdf", odd, review(odd, today=TODAY))]
     docs = load_workbook(write_excel(rows, tmp_path / "out.xlsx"))["Documents"]
     kind, state, why = column(docs, "Type"), column(docs, "Status"), column(docs, "Reasons")
-    assert docs.cell(2, kind).value == "credit note"
-    assert docs.cell(3, state).value == "Check" and colour(docs.cell(3, state)) == RED
-    assert "handwritten changes to the total" in docs.cell(3, why).value
+    assert docs.cell(3, kind).value == "credit note"
+    assert docs.cell(4, state).value == "Check" and colour(docs.cell(4, state)) == RED
+    assert "handwritten changes to the total" in docs.cell(4, why).value
 
 
 def odd_decimals():
@@ -132,8 +135,8 @@ def odd_decimals():
 def test_amounts_with_two_decimals_or_fewer_are_never_rounded(tmp_path):
     book = load_workbook(write_excel(results(), tmp_path / "out.xlsx"))
     docs = book["Documents"]
-    assert docs.cell(2, column(docs, "Total (")).value == 441.72
-    assert docs.cell(2, column(docs, "Tax total")).value == 45.72
+    assert docs.cell(3, column(docs, "Total (")).value == 441.72
+    assert docs.cell(3, column(docs, "Tax total")).value == 45.72
     assert book["Rounded values"].max_row == 2 and "No amount was rounded" in book["Rounded values"].cell(2, 1).value
 
 
@@ -142,10 +145,10 @@ def test_more_than_two_decimals_is_shown_to_two_and_the_printed_value_is_kept(tm
     assert rows[0].flags == []                                   # the checks used the amounts as printed
     book = load_workbook(write_excel(rows, tmp_path / "out.xlsx"))
     docs, lines, kept = book["Documents"], book["Lines"], book["Rounded values"]
-    assert docs.cell(2, column(docs, "Subtotal")).value == 13.75           # 13.745, a half goes up
-    assert docs.cell(2, column(docs, "Tax total")).value == 1.38           # 1.375
-    assert docs.cell(2, column(docs, "Total (")).value == 15.12            # two decimals: untouched
-    assert docs.cell(2, column(docs, "Tax details")).value == "GST 10%: 1.38"
+    assert docs.cell(3, column(docs, "Subtotal")).value == 13.75           # 13.745, a half goes up
+    assert docs.cell(3, column(docs, "Tax total")).value == 1.38           # 1.375
+    assert docs.cell(3, column(docs, "Total (")).value == 15.12            # two decimals: untouched
+    assert docs.cell(3, column(docs, "Tax details")).value == "GST 10%: 1.38"
     assert lines.cell(2, column(lines, "Unit price")).value == 0.0125      # unit price stays as printed
     assert lines.cell(3, column(lines, "Amount")).value == 1.25            # 1.245
     record = {(r[1].value, r[2].value): (r[3].value, r[4].value) for r in kept.iter_rows(min_row=2)}
@@ -159,10 +162,10 @@ def test_more_than_two_decimals_is_shown_to_two_and_the_printed_value_is_kept(tm
 def test_whole_numbers_when_the_customer_asks_and_both_values_are_kept(tmp_path):
     book = load_workbook(write_excel(results()[:1], tmp_path / "out.xlsx", decimals=0))
     docs, kept = book["Documents"], book["Rounded values"]
-    total = docs.cell(2, column(docs, "Total ("))
+    total = docs.cell(3, column(docs, "Total ("))
     assert total.value == 442 and total.number_format == "#,##0"           # 441.72
-    assert docs.cell(2, column(docs, "Subtotal")).value == 381             # 381.00 is already whole
-    assert docs.cell(2, column(docs, "Tax details")).value == "GST 5%: 19; PST 7%: 27"
+    assert docs.cell(3, column(docs, "Subtotal")).value == 381             # 381.00 is already whole
+    assert docs.cell(3, column(docs, "Tax details")).value == "GST 5%: 19; PST 7%: 27"
     record = {(r[1].value, r[2].value): (r[3].value, r[4].value) for r in kept.iter_rows(min_row=2)}
     assert record[("Documents", "Total (final amount of the document)")] == ("441.72", "442")
     assert record[("Taxes and charges", "Tax: PST")] == ("26.67", "27")

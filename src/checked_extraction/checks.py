@@ -382,8 +382,9 @@ def terms_in_days(terms: Optional[str]) -> Optional[int]:
 
 def check_terms(doc: ExtractedDocument) -> list[Flag]:
     """Where the document prints its payment terms as a number of days: the document date plus
-    those days must give the due date. This makes the two dates check each other, the way the
-    sums make the amounts check each other."""
+    those days must give the due date. This checks the number of days between the two dates.
+    It does not prove the dates themselves: on poor pictures the models have read the year of
+    both dates wrongly in the same way (2006 for 2026), and such a pair still fits its terms."""
     days = terms_in_days(doc.payment_terms)
     if days is None or doc.issue_date is None or doc.due_date is None:
         return []
@@ -399,33 +400,6 @@ def check_terms(doc: ExtractedDocument) -> list[Flag]:
             f"{doc.due_date.isoformat()}. Compare both dates with the document.",
         )
     ]
-
-
-_NAMED = {
-    "supplier_name": "the supplier", "document_number": "the invoice / receipt number",
-    "issue_date": "the document date", "due_date": "the due date", "payment_terms": "the payment terms",
-    "currency": "the currency", "subtotal": "the subtotal", "rounding": "the rounding", "total": "the total",
-    "amount_paid": "the amount already paid", "balance_due": "the balance due",
-}
-_ITEM = re.compile(r"(line_items|sections|discounts|charges|taxes)\[(\d+)\]\.(\w+)")
-
-
-def check_unclear(doc: ExtractedDocument) -> list[Flag]:
-    """The reader is asked to name every value it could not make out with certainty.
-    Each one it names is flagged, so a person compares it with the document."""
-    flags = []
-    for name in doc.unclear:
-        key = name.strip()
-        if key in _NAMED:
-            flags.append(Flag(key, "reader_unsure",
-                              f"The reader could not make out {_NAMED[key]} with certainty. Compare it with the document."))
-        elif _ITEM.fullmatch(key):
-            flags.append(Flag(key, "reader_unsure",
-                              f"The reader could not make out this value with certainty ({key}). Compare it with the document."))
-        else:
-            flags.append(Flag("document", "reader_unsure",
-                              f"The reader could not make out a value with certainty ({key}). Compare it with the document."))
-    return flags
 
 
 _MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
@@ -519,7 +493,6 @@ def review(
     flags += check_dates(doc, today)
     flags += check_terms(doc)
     flags += check_currency(doc)
-    flags += check_unclear(doc)
     if text and text.strip():
         flags += check_numbers_printed(doc, text)
         flags += check_text_printed(doc, text)

@@ -34,10 +34,13 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Optional
 
-# The two lines. First setting (6 Dec 2026), from 42 saved pictures read by the real models:
-# no value was misread on any picture at or below 0.20, every picture above 0.22 had a misread
-# value. They are settings of run(); they will be fixed from a larger set of pictures.
-SOFT_LINE = 0.17      # above this, small differences between digits are no longer safe
+# The two lines, set on 6 Dec 2026 from 112 pictures read by the real models (476 readings):
+# up to 0.20 no document number or date was misread in any reading (59 pictures); between
+# 0.20 and 0.22 two invoice numbers were misread the same way in every reading by both models
+# (at 0.206 and 0.209); above 0.22, 14 of 29 pictures had a misread number or date, the lowest
+# at 0.223. All of these pictures were made by this project's own program. They are settings
+# of run().
+SOFT_LINE = 0.20      # above this, the invoice / receipt number is marked on that document
 POOR_LINE = 0.22      # above this, the picture is turned away
 _ADDED = 0.83         # blur added by the measuring itself (smoothing and slope), taken out again
 
@@ -54,7 +57,7 @@ class PictureQuality:
 
     @property
     def percent(self) -> Optional[int]:
-        """Softness as a whole percent, rounded up, so 17.1% never shows as 17."""
+        """Softness as a whole percent, rounded up, so 20.1% never shows as 20."""
         if self.softness is None:
             return None
         return int(-(-self.softness * 100 // 1))

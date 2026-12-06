@@ -103,8 +103,8 @@ def cross_check(first: ExtractedDocument, second: ExtractedDocument) -> CrossChe
     return CrossCheck(agreement, same, counted, flags)
 
 
-def turned_away_reason(check: CrossCheck, line: Decimal = AGREEMENT_LINE) -> str:
+def turned_away_cause(check: CrossCheck, line: Decimal = AGREEMENT_LINE) -> str:
+    """Why this picture is turned away, as a few words that fit into one sentence (see run.better_picture_reason)."""
     if check.agreement is None:
-        return "Neither reader could read anything on this picture. A better scan or photo is needed."
-    return (f"Two readers agree on only {check.percent}% of the fields they filled in (the line is {int(line * 100)}%). "
-            "The picture is too poor to rely on: a better scan or photo is needed.")
+        return "neither reader could read anything on it"
+    return f"two readers agree on only {check.percent}% of it, limit {int(line * 100)}%"
