@@ -1,0 +1,50 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Oakline Electrical",
+ "document_number": "INV-7474",
+ "issue_date": "2026-02-24",
+ "due_date": "2026-04-10",
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "12",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "482.80"
+  }
+ ],
+ "sections": [],
+ "subtotal": "382.80",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "15.00"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "19.14",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "26.80",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "443.74",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

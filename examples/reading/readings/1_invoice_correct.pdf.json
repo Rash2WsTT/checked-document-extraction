@@ -5,6 +5,7 @@
  "document_number": "INV-2667",
  "issue_date": "2026-01-22",
  "due_date": "2026-02-05",
+ "payment_terms": null,
  "currency": "USD",
  "line_items": [
   {

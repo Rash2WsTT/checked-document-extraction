@@ -78,7 +78,7 @@ def main(argv=None) -> int:
     away = sum(1 for r in results if r.turned_away)
     requests = reader.requests_made + (second.requests_made if second else 0)
     print(f"\nDone: {len(results)} documents, {ok} OK, {len(results) - ok - away} marked Check, "
-          f"{away} need a better picture. Requests sent to the models in this run: {requests}.")
+          f"{away} {'needs' if away == 1 else 'need'} a better picture. Requests sent to the models in this run: {requests}.")
     _keep_usage(out_dir, reader.usage_log + (second.usage_log if second else []))
     if waiting:
         print(f"Still waiting to be read: {len(waiting)}. Run the same command again to carry on.")

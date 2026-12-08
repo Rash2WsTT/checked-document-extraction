@@ -114,6 +114,27 @@ def screen_table(results: list[Result]) -> list[dict[str, str]]:
             for result, row in zip(kept, rows)]
 
 
+ONE_LINE = "Your invoices and receipts in one spreadsheet, with every number checked."
+
+# The limits a visitor of the demo page should know, in the words Rash approved (Draft 02, Part B: L1, L4, L5, L8).
+PAGE_LIMITS = (
+    ("Tested only on invented documents.",
+     "Every test document so far was made by this project's own program: 42 invoices and receipts, 14 of them read "
+     "as PDFs, and 154 scans and photos made from the 42. Real documents vary more: layouts, stamps, folds, shadows. "
+     "No accuracy figure is claimed until the results on public test sets are published."),
+    ("On a soft picture, only the number is marked.",
+     "Between 20% and 22% blur, the tool marks the invoice or receipt number for you to compare with the picture. "
+     "In the tests, dates on such pictures were read right every time, but nothing in the tool confirms them."),
+    ("Some good pictures are turned away.",
+     "Above 22% blur a picture is turned away even if it would have been read right, and so is a picture where the "
+     "two readers agree on less than 90% of it. Of the 33 test pictures above 22%, 14 had a misread number or date; "
+     "the other 19 were turned away too. The rule: better to ask for a new photo than to hand back a wrong number."),
+    ("The demo uses Google's free service.",
+     "Google may review what is sent, so upload only invented or public documents. All visitors share a daily "
+     f"allowance of {DAILY_REQUESTS} requests: about {DAILY_REQUESTS // PER_FILE} pictures, or {DAILY_REQUESTS} PDFs "
+     "with text inside, a day."),
+)
+
 TABLE_NOTE = ("\"none found\": no such value on the document. "
               "Picture blur %: how wide the blurred edge of a letter is, as a percent of its height (lower is clearer). "
               "\"not needed: PDF with text\": read once and checked against its own text. "
@@ -123,4 +144,5 @@ TABLE_NOTE = ("\"none found\": no such value on the document. "
 def summary(results: list[Result]) -> str:
     ok = sum(1 for r in results if not r.flags)
     away = sum(1 for r in results if r.turned_away)
-    return f"{len(results)} documents: {ok} OK, {len(results) - ok - away} to check, {away} need a better picture."
+    return (f"{len(results)} documents: {ok} OK, {len(results) - ok - away} to check, "
+            f"{away} {'needs' if away == 1 else 'need'} a better picture.")

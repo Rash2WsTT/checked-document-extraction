@@ -23,31 +23,49 @@ def test_examples_show_every_kind_of_result_without_asking_a_model(tmp_path):
     results, out = demo.example_results(EXAMPLES, tmp_path)
     by = {r.file_name: r for r in results}
     assert len(by) == 6
-    assert not by["1_invoice_clean.pdf"].flags and by["1_invoice_clean.pdf"].agreement is None
-    assert by["2_invoice_wrong_total.pdf"].flags and not by["2_invoice_wrong_total.pdf"].turned_away
-    assert not by["3_credit_note_scan.jpg"].flags and by["3_credit_note_scan.jpg"].agreement == 100
-    assert by["3_credit_note_scan.jpg"].blur < 20 and by["1_invoice_clean.pdf"].blur is None
-    poor = by["4_invoice_poor_photo.jpg"]              # two readers agreed on 97% of it, yet it is too soft to trust
-    assert poor.turned_away and 90 <= poor.agreement < 100 and poor.blur > 22
-    assert [f.reason for f in poor.flags] == ["Picture too soft (blur 25%, limit 22%): please send a sharper scan or photo."]
-    worse = by["5_receipt_poor_photo.jpg"]             # two causes, still one sentence
-    assert [f.reason for f in worse.flags] == ["Picture not clear enough to rely on (blur 32%, limit 22%; two readers agree "
-                                               "on only 66% of it, limit 90%): please send a sharper scan or photo."]
-    assert by["5_receipt_poor_photo.jpg"].turned_away and by["6_invoice_unreadable_photo.jpg"].turned_away
+    assert not by["1_invoice_correct.pdf"].flags and by["1_invoice_correct.pdf"].agreement is None
+    wrong_line = by["2_invoice_line_mistake.pdf"]      # a mistake on the document itself, said in one line
+    assert not wrong_line.turned_away
+    assert wrong_line.flags[0].reason == "Line 1: 12 x 31.90 is 382.80 but the line says 482.80."
+    assert not by["3_receipt_photo.jpg"].flags and by["3_receipt_photo.jpg"].agreement == 100
+    assert by["3_receipt_photo.jpg"].blur < 20 and by["1_invoice_correct.pdf"].blur is None
+    credit_note = by["4_credit_note_scan.jpg"]         # a wrong tax on a scan, caught by the sums
+    assert credit_note.flags[0].reason == "GST at 5% of -481.45 would be -24.07 but the document says -14.07."
+    soft = by["5_receipt_soft_photo.jpg"]              # both readers gave R-78351; the picture says R-76351
+    assert soft.agreement == 100 and 20 < soft.blur <= 22 and not soft.turned_away
+    assert soft.document.document_number == "R-78351"
+    assert [(f.field, f.reason) for f in soft.flags] == [
+        ("document_number", "Soft picture (blur 22%): compare the receipt number with the picture.")]
+    nobody = by["6_invoice_unreadable_photo.jpg"]      # two causes, still one sentence
+    assert nobody.turned_away
+    assert [f.reason for f in nobody.flags] == ["Picture not clear enough to rely on (blur 36%, limit 22%; two readers agree "
+                                                "on only 4% of it, limit 90%): please send a sharper scan or photo."]
     assert (out / "result.xlsx").exists() and (out / "result.csv").exists()
-    assert demo.summary(results) == "6 documents: 2 OK, 1 to check, 3 need a better picture."
+    assert demo.summary(results) == "6 documents: 2 OK, 3 to check, 1 needs a better picture."
     titles, rows = demo.table(results)
-    assert titles[1] == "Status" and [row[1] for row in rows] == ["OK", "Check", "OK"]      # only documents with values
+    assert titles[1] == "Status" and [row[1] for row in rows] == ["OK", "Check", "OK", "Check", "Check"]   # only documents with values
     away = demo.away_table(results)
-    assert [row["File"] for row in away] == ["4_invoice_poor_photo.jpg", "5_receipt_poor_photo.jpg", "6_invoice_unreadable_photo.jpg"]
-    assert away[0] == {"File": "4_invoice_poor_photo.jpg", "Picture blur %": "25",
-                       "What to do": "Picture too soft (blur 25%, limit 22%): please send a sharper scan or photo."}
+    assert away == [{"File": "6_invoice_unreadable_photo.jpg", "Picture blur %": "36",
+                     "What to do": "Picture not clear enough to rely on (blur 36%, limit 22%; two readers agree on only "
+                                   "4% of it, limit 90%): please send a sharper scan or photo."}]
     assert not (EXAMPLES / "reading" / "result.xlsx").exists()        # the examples folder itself is never written to
     screen = demo.screen_table(results)
     assert screen[0]["Reading agreement % (two readers; scans and photos only)"] == "not needed: PDF with text"
-    assert screen[2]["Due date"] == "none found" and len(screen) == 3
+    assert screen[2]["Due date"] == "none found" and len(screen) == 5
     assert screen[0]["Total (final amount of the document)"] == "612.39" and screen[0]["Reasons"] == ""
     assert all(isinstance(v, str) for row in screen for v in row.values())
+
+
+def test_the_count_line_says_needs_for_one_picture_and_need_for_more(tmp_path):
+    results, _ = demo.example_results(EXAMPLES, tmp_path)
+    assert demo.summary(results).endswith("1 needs a better picture.")
+    assert demo.summary(results[:5]).endswith("0 need a better picture.")
+    assert demo.summary(results + [results[5]]).endswith("2 need a better picture.")
+
+
+def test_the_page_limits_name_the_daily_allowance():
+    assert len(demo.PAGE_LIMITS) == 4 and all(heading.endswith(".") and text for heading, text in demo.PAGE_LIMITS)
+    assert "60 requests: about 20 pictures, or 60 PDFs" in demo.PAGE_LIMITS[3][1]
 
 
 def test_uploads_are_limited():
@@ -92,9 +110,12 @@ def test_the_screen_opens_and_shows_the_examples():
     assert not screen.exception
     assert "None" not in screen.dataframe[0].value.to_string()
     statuses = list(screen.dataframe[0].value["Status"])
-    assert statuses == ["OK", "Check", "OK"]
-    assert list(screen.dataframe[1].value["Picture blur %"]) == ["25", "32", "36"]      # the turned-away pictures, apart
-    assert "6 documents: 2 OK, 1 to check, 3 need a better picture." in [s.value for s in screen.subheader]
+    assert statuses == ["OK", "Check", "OK", "Check", "Check"]
+    assert list(screen.dataframe[1].value["Picture blur %"]) == ["36"]                  # the turned-away picture, apart
+    headings = [s.value for s in screen.subheader]
+    assert demo.ONE_LINE in headings and "6 documents: 2 OK, 3 to check, 1 needs a better picture." in headings
+    assert any("R-76351" in m.value for m in screen.markdown)                           # the soft photo is explained
+    assert any("Tested only on invented documents." in m.value for m in screen.markdown)
     assert any("Do not upload real or confidential documents" in w.value for w in screen.warning)
     assert any("no such value on the document" in c.value for c in screen.caption)
 

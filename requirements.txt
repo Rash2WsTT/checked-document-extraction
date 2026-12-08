@@ -1,8 +1,10 @@
 # What the demo host installs (Streamlit Community Cloud reads this file).
-pydantic>=2
-openpyxl>=3.1
-pypdf>=4
-google-genai>=2.33
-numpy>=2
-pillow>=10
-streamlit>=1.40
+# Exact versions: the ones on the laptop where the real readings were made (7 Dec 2026),
+# so the demo online behaves like the tool that was tested.
+pydantic==2.14.4
+openpyxl==3.1.5
+pypdf==7.2.0
+google-genai==3.7.0
+numpy==2.5.5
+pillow==13.0.0
+streamlit==1.68.0

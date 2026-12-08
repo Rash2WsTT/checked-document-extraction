@@ -20,12 +20,12 @@ EXAMPLES = HERE / "examples"
 
 st.set_page_config(page_title="Checked document extraction", layout="wide")
 st.title("Checked document extraction")
+st.subheader(demo.ONE_LINE)
 st.write(
-    "Reads invoices and receipts with an AI model, then checks every number in plain code. "
+    "Reads invoices and receipts with AI, then checks every number in plain code. "
     "A document whose numbers add up is marked **OK**. One that does not is marked **Check**, with the reason. "
-    "A scan or photo is read by two different models, and its sharpness is measured in code. Where the readers "
-    "disagree the field is flagged; on a soft picture the invoice or receipt number is marked for a look; a picture "
-    "that is too soft, or that the readers cannot agree on, is listed under **Better picture needed** and gets no values."
+    "A scan or photo is read by two AI models and its sharpness is measured; a picture too soft to trust is listed "
+    "under **Better picture needed** and given no values."
 )
 
 
@@ -70,11 +70,11 @@ examples_tab, own_tab = st.tabs(["Examples", "Your own documents"])
 
 with examples_tab:
     st.write(
-        "Six documents of invented businesses: a correct invoice, an invoice with a wrong total, a scanned credit "
-        "note, two poor phone photos and one photo nobody can read. The table shows what the tool made of them. "
-        "The three photos are turned away and listed under the table, because the program measures them as too soft "
-        "to tell similar digits apart. "
-        "These readings were made earlier by the real models, so looking at them sends nothing."
+        "Six documents of invented businesses, read earlier by the real models, so looking at them sends nothing. "
+        "Two are right and marked OK. Two have a mistake on the document itself, and the tool says where. In one soft "
+        "photo both AI readers misread the receipt number in the same way: the picture says R-76351, they read "
+        "R-78351. The tool cannot know that, so it marks that number for you to compare with the picture. That is "
+        "what the mark is for. The last photo nobody can read, so the tool asks for a better one instead of guessing."
     )
     results, out = demo.example_results(EXAMPLES, work_folder())
     show(results, out, "examples")
@@ -115,3 +115,7 @@ with own_tab:
         if waiting:
             st.info(f"{waiting} document(s) could not be read now because Google's free limit was reached.")
         show(results, out, "own")
+
+with st.expander("What this tool does not do yet: the limits, said plainly"):
+    for heading, text in demo.PAGE_LIMITS:
+        st.write(f"**{heading}** {text}")

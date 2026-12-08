@@ -1,0 +1,66 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "R-80805",
+ "issue_date": "2026-04-13",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "5",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.75"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "3",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "165.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "7",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "476.00"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "4",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "109.20"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "38.09",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "799.95",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}
