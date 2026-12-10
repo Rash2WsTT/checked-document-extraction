@@ -1,0 +1,45 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "Rp",
+ "line_items": [
+  {
+   "section": null,
+   "description": "NASI GOR SFD TLR",
+   "quantity": "1",
+   "unit_price": "35.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "35.000"
+  },
+  {
+   "section": null,
+   "description": "ES TEH TAWAR",
+   "quantity": "1",
+   "unit_price": "3.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "3.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "38.000",
+ "tax_included": null,
+ "amount_paid": "50.000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Blurred supplier name and address at the top",
+  "Blurred date and time",
+  "Blurred text at the bottom of the receipt"
+ ]
+}

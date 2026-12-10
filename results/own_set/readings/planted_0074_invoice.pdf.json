@@ -1,0 +1,84 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-8108",
+ "issue_date": "2026-07-27",
+ "due_date": "2026-08-10",
+ "payment_terms": "14 days",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "1",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "42.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "8",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "196.00"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "3",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "545.70"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "7",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "127.40"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "12",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "119.40"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "8",
+   "unit_price": "4.75",
+   "discount": "3.80",
+   "tax_rate": null,
+   "amount": "34.20"
+  }
+ ],
+ "sections": [],
+ "subtotal": "614.70",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "15",
+   "amount": "92.21",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "706.91",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

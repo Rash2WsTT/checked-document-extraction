@@ -1,0 +1,44 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "Rp",
+ "line_items": [
+  {
+   "section": null,
+   "description": "1001-Choco Bun",
+   "quantity": "1",
+   "unit_price": "22.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "22.000"
+  },
+  {
+   "section": null,
+   "description": "6001-Plastic Bag Small",
+   "quantity": "1",
+   "unit_price": "0",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "0"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "22.000",
+ "tax_included": null,
+ "amount_paid": "22.000",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred header details",
+  "blurred date and time"
+ ]
+}

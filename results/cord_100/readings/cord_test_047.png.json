@@ -1,0 +1,53 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "COPIA 1 /GB 2100252000358",
+   "quantity": "1",
+   "unit_price": "45000.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "45000.00"
+  },
+  {
+   "section": null,
+   "description": "PLASTIC BAG RED CENTRAL SI 9100544260074",
+   "quantity": "1",
+   "unit_price": "0.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "0.00"
+  },
+  {
+   "section": null,
+   "description": "COPIA 1 /GB 2100252000358",
+   "quantity": "1",
+   "unit_price": "18000.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "18000.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "63000.00",
+ "tax_included": null,
+ "amount_paid": "63000.00",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred header details",
+  "blurred receipt number and date"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "cashew nuts chkn",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "64500"
+  },
+  {
+   "section": null,
+   "description": "garlic pepper beef",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "79500"
+  },
+  {
+   "section": null,
+   "description": "red curry beef",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "69500"
+  },
+  {
+   "section": null,
+   "description": "phad thai",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "64500"
+  },
+  {
+   "section": null,
+   "description": "steamed rice",
+   "quantity": "4",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "47600"
+  }
+ ],
+ "sections": [],
+ "subtotal": "325600",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service chrg",
+   "amount": "17908"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "PB1",
+   "rate": "10",
+   "amount": "34351",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "377859",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

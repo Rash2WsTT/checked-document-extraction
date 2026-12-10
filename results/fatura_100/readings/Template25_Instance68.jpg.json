@@ -1,0 +1,81 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Kelly-Moss",
+ "document_number": "INV57480343",
+ "issue_date": "2003-07-20",
+ "due_date": "2016-03-14",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Image blood eight.",
+   "quantity": "4.00",
+   "unit_price": "4.99",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "19.96"
+  },
+  {
+   "section": null,
+   "description": "Century team.",
+   "quantity": "2.00",
+   "unit_price": "49.72",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "99.44"
+  },
+  {
+   "section": null,
+   "description": "And collection yeah.",
+   "quantity": "4.00",
+   "unit_price": "90.56",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "362.24"
+  }
+ ],
+ "sections": [],
+ "subtotal": "481.64",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "24.08",
+   "withheld": false
+  },
+  {
+   "label": "GST",
+   "rate": "12",
+   "amount": "57.80",
+   "withheld": false
+  },
+  {
+   "label": "GST",
+   "rate": "18",
+   "amount": "86.70",
+   "withheld": false
+  },
+  {
+   "label": "GST",
+   "rate": "20",
+   "amount": "96.33",
+   "withheld": false
+  },
+  {
+   "label": "GST",
+   "rate": "1",
+   "amount": "4.82",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "501.71",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

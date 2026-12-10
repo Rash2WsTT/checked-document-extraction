@@ -1,0 +1,48 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Knight, Huffman and Moore",
+ "document_number": "INV/26-02/304",
+ "issue_date": "1996-10-30",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Own sing.",
+   "quantity": "4.00",
+   "unit_price": "51.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "207.80"
+  },
+  {
+   "section": null,
+   "description": "When sort.",
+   "quantity": "4.00",
+   "unit_price": "76.74",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "306.96"
+  }
+ ],
+ "sections": [],
+ "subtotal": "514.76",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "3.52",
+   "amount": "18.14",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "509.94",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

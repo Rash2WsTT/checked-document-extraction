@@ -1,0 +1,72 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV35753355",
+ "issue_date": "2013-11-17",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Treatment work return.",
+   "quantity": "4.00",
+   "unit_price": "59.17",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "236.68"
+  },
+  {
+   "section": null,
+   "description": "Head discuss.",
+   "quantity": "2.00",
+   "unit_price": "20.07",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "40.14"
+  },
+  {
+   "section": null,
+   "description": "Wonder risk west able.",
+   "quantity": "1.00",
+   "unit_price": "55.36",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "55.36"
+  },
+  {
+   "section": null,
+   "description": "Sense easy.",
+   "quantity": "4.00",
+   "unit_price": "92.07",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "368.28"
+  }
+ ],
+ "sections": [],
+ "subtotal": "700.46",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "18",
+   "amount": "126.08",
+   "withheld": false
+  },
+  {
+   "label": "TAX:VAT",
+   "rate": "4.39",
+   "amount": "30.75",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "720.28",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

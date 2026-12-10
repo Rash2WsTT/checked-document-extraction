@@ -1,0 +1,66 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "HWIGH",
+ "document_number": null,
+ "issue_date": "2007-09-11",
+ "due_date": "2019-05-12",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Guess election.",
+   "quantity": "2.00",
+   "unit_price": "47.77",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Talk step.",
+   "quantity": "5.00",
+   "unit_price": "54.43",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Future available.",
+   "quantity": "4.00",
+   "unit_price": "24.13",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Writer quality young floor.",
+   "quantity": "4.00",
+   "unit_price": "19.26",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "541.25",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "3.88",
+   "amount": "21.02",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "546.79",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "546.79",
+ "outside_this_version": []
+}

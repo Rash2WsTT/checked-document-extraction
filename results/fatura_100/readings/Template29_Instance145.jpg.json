@@ -1,0 +1,81 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "3Y8M9d-215",
+ "issue_date": "1997-09-03",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Whom sign experience.",
+   "quantity": "1.00",
+   "unit_price": "40.96",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "40.96"
+  },
+  {
+   "section": null,
+   "description": "Edge too suddenly enjoy.",
+   "quantity": "3.00",
+   "unit_price": "83.49",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "250.47"
+  },
+  {
+   "section": null,
+   "description": "Account admit board.",
+   "quantity": "1.00",
+   "unit_price": "86.68",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "86.68"
+  },
+  {
+   "section": null,
+   "description": "Participant relationship.",
+   "quantity": "3.00",
+   "unit_price": "84.13",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "252.39"
+  },
+  {
+   "section": null,
+   "description": "Of oil.",
+   "quantity": "5.00",
+   "unit_price": "69.68",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "348.40"
+  }
+ ],
+ "sections": [],
+ "subtotal": "978.90",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "18",
+   "amount": "176.20",
+   "withheld": false
+  },
+  {
+   "label": "TAX:VAT",
+   "rate": "4.24",
+   "amount": "41.55",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "992.55",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

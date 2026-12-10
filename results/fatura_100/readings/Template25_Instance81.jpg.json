@@ -1,0 +1,72 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Kelly-Moss",
+ "document_number": "INV/59-65/019",
+ "issue_date": "2016-02-14",
+ "due_date": "2004-04-15",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Certain executive.",
+   "quantity": "4.00",
+   "unit_price": "9.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "37.20"
+  },
+  {
+   "section": null,
+   "description": "Middle compare goal.",
+   "quantity": "5.00",
+   "unit_price": "36.70",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "183.50"
+  }
+ ],
+ "sections": [],
+ "subtotal": "220.70",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "11.04",
+   "withheld": false
+  },
+  {
+   "label": "GST",
+   "rate": "12",
+   "amount": "26.48",
+   "withheld": false
+  },
+  {
+   "label": "GST",
+   "rate": "18",
+   "amount": "39.73",
+   "withheld": false
+  },
+  {
+   "label": "GST",
+   "rate": "20",
+   "amount": "44.14",
+   "withheld": false
+  },
+  {
+   "label": "GST",
+   "rate": "1",
+   "amount": "2.21",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "227.54",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

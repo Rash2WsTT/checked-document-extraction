@@ -1,0 +1,48 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Berg, Ward and Wright",
+ "document_number": "4058-985",
+ "issue_date": "2015-11-03",
+ "due_date": "2008-05-13",
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Throughout fast change.",
+   "quantity": "1.00",
+   "unit_price": "28.56",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "28.56"
+  },
+  {
+   "section": null,
+   "description": "Office she in.",
+   "quantity": "5.00",
+   "unit_price": "92.38",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "461.90"
+  }
+ ],
+ "sections": [],
+ "subtotal": "490.46",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "6.90",
+   "amount": "33.82",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "507.90",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

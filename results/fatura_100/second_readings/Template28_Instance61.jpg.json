@@ -1,0 +1,68 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": "2014-11-10",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Tell hit.",
+   "quantity": "6.00",
+   "unit_price": "60.89",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Own face network.",
+   "quantity": "6.00",
+   "unit_price": "18.35",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Voice a who.",
+   "quantity": "6.00",
+   "unit_price": "98.66",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Consider however.",
+   "quantity": "3.00",
+   "unit_price": "75.79",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "1294.77",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "6.33",
+   "amount": "81.97",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1335.70",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "The currency symbol EUR is printed after the amounts, while the unit prices are prefixed with $."
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-6342",
+ "issue_date": "2026-02-26",
+ "due_date": "2026-04-12",
+ "payment_terms": "Net 45",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "11",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "109.45"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "11",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "269.50"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "11",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "350.90"
+  }
+ ],
+ "sections": [],
+ "subtotal": "729.85",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "15",
+   "amount": "109.48",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "839.43",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,75 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Duran, Morgan and Lopez",
+ "document_number": "INV/91-32/655",
+ "issue_date": "2000-12-20",
+ "due_date": "2016-01-02",
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Building deep street.",
+   "quantity": "5.00",
+   "unit_price": "87.85",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Name your.",
+   "quantity": "3.00",
+   "unit_price": "40.48",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Strategy green sister level.",
+   "quantity": "2.00",
+   "unit_price": "76.37",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Point system.",
+   "quantity": "2.00",
+   "unit_price": "34.03",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Report similar learn finally.",
+   "quantity": "3.00",
+   "unit_price": "16.11",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "829.82",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "18",
+   "amount": "149.37",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "862.60",
+ "outside_this_version": []
+}

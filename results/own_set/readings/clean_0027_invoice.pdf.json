@@ -1,0 +1,48 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "INV-4702",
+ "issue_date": "2026-09-15",
+ "due_date": "2026-09-29",
+ "payment_terms": "Payment within 14 days",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "9",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "612.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "9",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "495.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1107.00",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "221.40",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1328.40",
+ "tax_included": null,
+ "amount_paid": "398.52",
+ "balance_due": "929.88",
+ "outside_this_version": []
+}

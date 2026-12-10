@@ -1,0 +1,57 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "R-81750",
+ "issue_date": "2026-01-27",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "12",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "294.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "3",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "165.00"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "8",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "38.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "15",
+   "amount": "74.83",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "497.00",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,61 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": "2017-11-22",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "[REG] BLACK SAKURA",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "45455"
+  },
+  {
+   "section": null,
+   "description": "COOKIE DOH SAUCES",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "0"
+  },
+  {
+   "section": null,
+   "description": "NATA DE COCO",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "0"
+  }
+ ],
+ "sections": [],
+ "subtotal": "45455",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "PB1",
+   "rate": "10",
+   "amount": "4545",
+   "withheld": false
+  }
+ ],
+ "rounding": "0",
+ "total": "50000",
+ "tax_included": null,
+ "amount_paid": "50000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier name is blurred out",
+  "Document number is blurred out",
+  "Time is blurred out"
+ ]
+}

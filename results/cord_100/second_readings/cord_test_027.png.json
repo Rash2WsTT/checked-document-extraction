@@ -1,0 +1,51 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "FOODPRINT",
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "PKT AYAM",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "33000"
+  },
+  {
+   "section": null,
+   "description": "GULAI OTAK",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "56000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "TAX",
+   "rate": "10",
+   "amount": "5600",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "61600",
+ "tax_included": null,
+ "amount_paid": "61600",
+ "balance_due": null,
+ "outside_this_version": [
+  "The document contains blurred text",
+  "The document contains a line labeled CHARGE5 with an amount of 61,600 which appears to be a payment method or status rather than a charge"
+ ]
+}

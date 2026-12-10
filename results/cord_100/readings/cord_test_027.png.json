@@ -1,0 +1,52 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "PKT AYAM",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "33000"
+  },
+  {
+   "section": null,
+   "description": "GULAI OTAK",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "56000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "TAX",
+   "rate": "10",
+   "amount": "5600",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "61600",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier name blurred",
+  "Date and time blurred",
+  "Footer text blurred"
+ ]
+}

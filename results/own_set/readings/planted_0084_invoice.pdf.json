@@ -1,0 +1,374 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "INV-9673",
+ "issue_date": "2026-07-03",
+ "due_date": "2026-07-17",
+ "payment_terms": "Payment within 14 days",
+ "currency": "CAD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "8",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "336.00"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "4",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "127.60"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "2",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "170.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "12",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "294.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "5",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "275.00"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "6",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "510.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "7",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "294.00"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "3",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "255.00"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "2",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "24.50"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "12",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "81.60"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "8",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "98.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "9",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.40"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "8",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "79.60"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "6",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "98.40"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "3",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "14.25"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "6",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "147.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "5",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "300.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "10",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "550.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "3",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "22.80"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "9",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "495.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "6",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "330.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "5",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.75"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "8",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "440.00"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "6",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "40.80"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "12",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "218.40"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "8",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "480.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "5",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "275.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "6",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "252.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "1",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.00"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "9",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "42.75"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "11",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "109.45"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "3",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "29.85"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "1",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "31.90"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "12",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "660.00"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "5",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "82.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "12",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "720.00"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "5",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "82.00"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "8",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "255.20"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "10",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "273.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "8781.25",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "8681.25",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Montgomery, Harrison and Vaughan",
+ "document_number": "INV09864256",
+ "issue_date": "2007-10-19",
+ "due_date": "2022-08-04",
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Hand.",
+   "quantity": "2.00",
+   "unit_price": "78.58",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Skill apply.",
+   "quantity": "4.00",
+   "unit_price": "88.24",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "510.12",
+ "discounts": [
+  {
+   "label": "DISCOUNT(4.3%)",
+   "amount": "21.94"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "5.61",
+   "amount": "28.63",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "519.88",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "519.88",
+ "outside_this_version": []
+}

@@ -1,0 +1,46 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Faulkner LLC",
+ "document_number": "5Y7M1d-943",
+ "issue_date": "2016-06-04",
+ "due_date": "2008-06-14",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Message.",
+   "quantity": "2.00",
+   "unit_price": "4.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "9.90"
+  },
+  {
+   "section": null,
+   "description": "Drug remember.",
+   "quantity": "4.00",
+   "unit_price": "16.49",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "65.96"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [
+  {
+   "label": "DISCOUNT(2.81%)",
+   "amount": "2.13"
+  }
+ ],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "78.16",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

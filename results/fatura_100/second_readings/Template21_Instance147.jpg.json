@@ -1,0 +1,50 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Murphy-Gallegos",
+ "document_number": "INV34314204",
+ "issue_date": "2008-10-04",
+ "due_date": "2008-10-25",
+ "payment_terms": "Total payment due in 14 days.",
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Likely only pretty daughter.",
+   "quantity": "2.00",
+   "unit_price": "19.84",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Man throw.",
+   "quantity": "3.00",
+   "unit_price": "22.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "4.34",
+   "amount": "4.68",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "110.97",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "Total in words: one hundred and ten point nine seven"
+ ]
+}

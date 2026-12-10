@@ -1,0 +1,81 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "INV-8897",
+ "issue_date": "2026-01-31",
+ "due_date": "2026-03-02",
+ "payment_terms": "Payment within 30 days",
+ "currency": "SGD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "12",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": "20",
+   "amount": "57.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "5",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": "0",
+   "amount": "275.00"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "1",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": "20",
+   "amount": "12.25"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "6",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": "0",
+   "amount": "163.80"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "2",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": "20",
+   "amount": "84.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "592.05",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "30.65",
+   "withheld": false
+  },
+  {
+   "label": "VAT",
+   "rate": "0",
+   "amount": "0.00",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "622.70",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

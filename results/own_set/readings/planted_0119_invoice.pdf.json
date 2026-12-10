@@ -1,0 +1,95 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-7929",
+ "issue_date": "2026-03-10",
+ "due_date": "2026-04-09",
+ "payment_terms": "30 days",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "11",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "269.50"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "2",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "170.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "10",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "550.00"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "5",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "136.50"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "5",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23.75"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "10",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "680.10"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "11",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "109.45"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "6",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "360.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "2299.20",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "2299.20",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

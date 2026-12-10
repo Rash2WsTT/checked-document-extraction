@@ -1,0 +1,68 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "White-Owens",
+ "document_number": "7444-247",
+ "issue_date": "1994-07-14",
+ "due_date": "1999-02-15",
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Will among gas.",
+   "quantity": "2.00",
+   "unit_price": "63.34",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "126.68"
+  },
+  {
+   "section": null,
+   "description": "Create car.",
+   "quantity": "6.00",
+   "unit_price": "15.93",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "95.58"
+  },
+  {
+   "section": null,
+   "description": "Stand.",
+   "quantity": "3.00",
+   "unit_price": "94.24",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "282.72"
+  },
+  {
+   "section": null,
+   "description": "Write century support.",
+   "quantity": "6.00",
+   "unit_price": "47.81",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "286.86"
+  },
+  {
+   "section": null,
+   "description": "Help sister fine.",
+   "quantity": "6.00",
+   "unit_price": "38.09",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "228.54"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

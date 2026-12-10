@@ -1,0 +1,84 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "R-77028",
+ "issue_date": "2026-04-11",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "6",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "98.40"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "8",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "480.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "2",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "19.90"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "2",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "63.80"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "7",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "595.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "12",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "91.20"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "64.20",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1349.30",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

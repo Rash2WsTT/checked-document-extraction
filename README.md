@@ -14,6 +14,8 @@ What it is not:
 - It does not pay, approve, post or send anything.
 - Version one reads typed invoices, receipts and credit notes in English. Not handwriting, not other languages, not quotes, purchase orders, bank statements or forms.
 
+**Try it:** https://checked-document-extraction.streamlit.app (six example documents; a few uploads a day on Google's free service, so invented or public documents only).
+
 **Status: work in progress (started December 2026).** What exists today:
 
 - the field list read from each document (`src/checked_extraction/schema.py`): lines, sections with their own subtotals, any number of taxes, discounts, extra charges, deposit and balance due
@@ -26,9 +28,12 @@ What it is not:
 - a picture-quality measure in code (`picture.py`): for every scan and photo, how wide the blurred edge of a letter is as a share of the letter's height. Two models can agree on a value and both be wrong when the blur has removed the difference between a 6 and an 8; no reader can get that back, so the picture itself is measured. Above the first line (20%) the invoice or receipt number is marked on that document, with one sentence asking to compare it with the picture; above the second (22%) the picture is turned away. How the lines were set is described below
 - a demo screen (`app.py`, `demo.py`): six example documents with the readings the real models gave for them (two correct, two with a mistake on the document, one soft photo on which both models misread the receipt number, one photo nobody can read), and a place to try a few documents of your own within a daily allowance
 - a report that compares what was read with the known right answers of the sample documents (`compare.py`), including how many documents were marked OK although a value was read wrongly
+- the two public test collections (`public_sets.py`): `python -m checked_extraction prepare fatura` and `prepare cord` take 100 pictures and their right answers out of the downloaded collections, and after a reading the tool counts how many of those answers it has right, field by field, with the pictures it turned away counted next to them
 - automatic tests for all of the above (`tests/`); the tests use a stand-in for the AI model, so they need no key and no internet
 
-Not built yet: the public link to the demo, and the measured results on public test sets.
+Not done yet: the measured results on the two public test collections (FATURA invoices and CORD receipts).
+
+Own test set (8 December 2026): 120 new invented invoices and receipts as PDFs with text inside, 60 correct and 60 with one mistake put in on purpose, read once by the real model. Every value was read as printed (7,776 of 7,776). 59 of the 60 mistakes were flagged; the one that passed is a wrong tax amount on a receipt whose prices include the tax, which happens to match another accepted way of working out that tax. None of the 60 correct documents was flagged. The readings, the right answers and the report are in `results/own_set`.
 
 Runs against the real models (December 2026) used only this project's own invented samples: 42 documents in all. 14 were read as clean PDFs and as scans and phone photos at three levels of quality, from ordinary to unreadable; the other 28 were read as 126 pictures at chosen steps of blur. On clean PDFs every value was read as printed. On ordinary pictures every amount, quantity, date, name and document number was read as printed; one description came back with its quantity line added, and the second reader flagged it. All 7 mistakes put in on purpose were flagged, on the PDFs and on the ordinary pictures. On pictures too poor for a person to read, both models returned made-up values that add up, and the adding-up checks alone passed some of them; with two readers compared, all 14 such pictures were turned away. Two readers can also agree and be wrong: on three soft pictures (blur 20.6%, 20.9% and 21.6%) both models misread an invoice or receipt number in the same way in every reading, and reading again did not help. That is what the picture-quality measure is for. Over 154 pictures and 644 saved readings, no document number or date was misread at a blur of up to 20% (80 pictures); between 20% and 22% (41 pictures) those three numbers were, and all three were marked; above 22% (33 pictures), 14 had a misread number or date, and all 33 were turned away. With the lines at 20% and 22%, no result marked OK was wrong in any of these runs. Tried and removed: asking the models to name the values they could not make out (they named almost none, and never the misread ones).
 
@@ -74,6 +79,8 @@ pip install -e ".[dev]"
 pytest
 ```
 
-## Licence
+## Licence and credits
 
 MIT. Every business, person and number in the sample documents is invented.
+
+Public test data, used with credit under CC BY 4.0 and not stored in this repository: FATURA (M. Limam, M. Dhiaf, Y. Kessentini, Digital Research Center of Sfax, zenodo.org/records/10371464) and CORD (S. Park and others, NAVER CLOVA, huggingface.co/datasets/naver-clova-ix/cord-v2). The folder `results/` holds what the tool read in them and the answers taken from them.

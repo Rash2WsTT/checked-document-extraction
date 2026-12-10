@@ -1,0 +1,66 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Phillips, Thomas and Malone",
+ "document_number": "INV90864171",
+ "issue_date": "1996-12-26",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Member far walk property.",
+   "quantity": "2.00",
+   "unit_price": "35.06",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "70.12"
+  },
+  {
+   "section": null,
+   "description": "Law field would.",
+   "quantity": "4.00",
+   "unit_price": "7.84",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "31.36"
+  },
+  {
+   "section": null,
+   "description": "Minute collection.",
+   "quantity": "1.00",
+   "unit_price": "81.05",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "81.05"
+  },
+  {
+   "section": null,
+   "description": "Give eye set.",
+   "quantity": "2.00",
+   "unit_price": "11.49",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "22.98"
+  }
+ ],
+ "sections": [],
+ "subtotal": "205.51",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "6.39",
+   "amount": "13.13",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "208.82",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

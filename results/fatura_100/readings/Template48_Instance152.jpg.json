@@ -1,0 +1,57 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Brooks LLC",
+ "document_number": "3095-195",
+ "issue_date": "2005-03-09",
+ "due_date": "2013-10-30",
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Sister.",
+   "quantity": "1.00",
+   "unit_price": "6.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "6.30"
+  },
+  {
+   "section": null,
+   "description": "Move.",
+   "quantity": "4.00",
+   "unit_price": "87.42",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "349.68"
+  },
+  {
+   "section": null,
+   "description": "Crime light challenge.",
+   "quantity": "2.00",
+   "unit_price": "46.06",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "92.12"
+  }
+ ],
+ "sections": [],
+ "subtotal": "448.10",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "9",
+   "amount": "40.33",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "467.07",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "467.07",
+ "outside_this_version": []
+}

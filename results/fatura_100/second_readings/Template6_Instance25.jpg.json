@@ -1,0 +1,57 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Phillips, Thomas and Malone",
+ "document_number": "8Y3M9d-582",
+ "issue_date": "2012-09-29",
+ "due_date": null,
+ "payment_terms": "Total payment due in 14 days.",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Get red.",
+   "quantity": "2.00",
+   "unit_price": "27.64",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "55.28"
+  },
+  {
+   "section": null,
+   "description": "Bar decide sound.",
+   "quantity": "6.00",
+   "unit_price": "97.73",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "586.38"
+  },
+  {
+   "section": null,
+   "description": "Land tree outside.",
+   "quantity": "6.00",
+   "unit_price": "17.23",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "103.38"
+  }
+ ],
+ "sections": [],
+ "subtotal": "745.04",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "5.18",
+   "amount": "38.58",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "775.72",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,75 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-5350",
+ "issue_date": "2026-09-15",
+ "due_date": "2026-10-15",
+ "payment_terms": "30 days",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "8",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "218.40"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "10",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "99.50"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "6",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "191.40"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "8",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "38.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "7",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "385.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "932.30",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "93.23",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1025.53",
+ "tax_included": null,
+ "amount_paid": "307.66",
+ "balance_due": "717.87",
+ "outside_this_version": []
+}

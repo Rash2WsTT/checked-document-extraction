@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "INV-1404",
+ "issue_date": "2026-07-31",
+ "due_date": "2026-09-14",
+ "payment_terms": "Payment within 45 days",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "1",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "9.95"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "10",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "122.50"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "10",
+   "unit_price": "31.90",
+   "discount": "31.90",
+   "tax_rate": null,
+   "amount": "287.10"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "12",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "816.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1235.55",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "61.78"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "58.69",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "82.16",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1314.62",
+ "tax_included": null,
+ "amount_paid": "394.39",
+ "balance_due": "920.23",
+ "outside_this_version": []
+}

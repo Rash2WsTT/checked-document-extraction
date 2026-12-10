@@ -1,0 +1,50 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "BAKMI BANGKA",
+ "document_number": null,
+ "issue_date": "2019-05-14",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "Rp",
+ "line_items": [
+  {
+   "section": "Cap Cay",
+   "description": "Nasi Cap Cay Porsi Besar",
+   "quantity": "1",
+   "unit_price": "65.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "65.000"
+  },
+  {
+   "section": "Minuman",
+   "description": "Teh Tawar",
+   "quantity": "2",
+   "unit_price": "4.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "8.000"
+  },
+  {
+   "section": "Lain-lain",
+   "description": "Fu Yung Hai",
+   "quantity": "1",
+   "unit_price": "65.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "65.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "138.000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "138.000",
+ "tax_included": null,
+ "amount_paid": "138.000",
+ "balance_due": "0",
+ "outside_this_version": []
+}

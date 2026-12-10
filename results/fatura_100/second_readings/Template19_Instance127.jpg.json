@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Yoder LLC",
+ "document_number": "6529-536",
+ "issue_date": "2000-08-16",
+ "due_date": "2002-12-27",
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Similar.",
+   "quantity": "5.00",
+   "unit_price": "62.63",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "313.15"
+  },
+  {
+   "section": null,
+   "description": "Whom establish.",
+   "quantity": "5.00",
+   "unit_price": "12.18",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "60.90"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

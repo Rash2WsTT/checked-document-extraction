@@ -1,0 +1,46 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Mclean-Cochran",
+ "document_number": "INV43749404",
+ "issue_date": "2007-09-05",
+ "due_date": "2013-12-02",
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Knowledge fly number economy.",
+   "quantity": "6.00",
+   "unit_price": "51.79",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "310.74"
+  },
+  {
+   "section": null,
+   "description": "When conference nearly.",
+   "quantity": "5.00",
+   "unit_price": "60.98",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "304.90"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [
+  {
+   "label": "DISCOUNT(3.48%)",
+   "amount": "21.42"
+  }
+ ],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "634.39",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

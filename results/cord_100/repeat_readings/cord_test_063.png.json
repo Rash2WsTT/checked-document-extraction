@@ -1,0 +1,43 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Kopi Susu Kampung. Ice Kopi Susu Kampung - Less Ice",
+   "quantity": "1",
+   "unit_price": "19.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "19.000"
+  },
+  {
+   "section": null,
+   "description": "Kopi Susu Kampung. Ice",
+   "quantity": "2",
+   "unit_price": "19.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "38.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "57.000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "57.000",
+ "tax_included": null,
+ "amount_paid": "60.000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier name and date blurred"
+ ]
+}

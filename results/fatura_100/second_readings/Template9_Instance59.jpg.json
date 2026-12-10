@@ -1,0 +1,50 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Navarro, Ford and Bryan",
+ "document_number": "5Y7M7d-956",
+ "issue_date": "2014-10-07",
+ "due_date": null,
+ "payment_terms": "Total payment due in 14 days.",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Region seat.",
+   "quantity": "1.00",
+   "unit_price": "3.29",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "3.29"
+  },
+  {
+   "section": null,
+   "description": "Forward agent might.",
+   "quantity": "2.00",
+   "unit_price": "51.63",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "103.26"
+  },
+  {
+   "section": null,
+   "description": "Focus and again.",
+   "quantity": "1.00",
+   "unit_price": "6.26",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "6.26"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "113.29",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

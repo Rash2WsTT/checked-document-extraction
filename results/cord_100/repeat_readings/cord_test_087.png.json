@@ -1,0 +1,39 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "PHO TAI CHIN",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "36500"
+  }
+ ],
+ "sections": [],
+ "subtotal": "36500",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "PB1",
+   "rate": "10.0",
+   "amount": "3650",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "40150",
+ "tax_included": null,
+ "amount_paid": "40150",
+ "balance_due": null,
+ "outside_this_version": []
+}

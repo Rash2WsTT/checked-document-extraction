@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-1628",
+ "issue_date": "2026-08-07",
+ "due_date": "2026-09-06",
+ "payment_terms": "Net 30",
+ "currency": "SGD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "11",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "748.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "3",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "165.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "11",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "109.45"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "2",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1071.45",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "9.50"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "54.05",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "75.67",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1210.67",
+ "tax_included": null,
+ "amount_paid": "363.20",
+ "balance_due": "847.47",
+ "outside_this_version": []
+}

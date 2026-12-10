@@ -1,0 +1,44 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-6074",
+ "issue_date": "2026-05-14",
+ "due_date": "2026-06-13",
+ "payment_terms": "30 days",
+ "currency": "SGD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "5",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "34.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "34.00",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "1.70"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "3.23",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "35.53",
+ "tax_included": null,
+ "amount_paid": "10.66",
+ "balance_due": "24.87",
+ "outside_this_version": []
+}

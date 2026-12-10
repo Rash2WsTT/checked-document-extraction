@@ -1,0 +1,64 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "5Y9M1d-349",
+ "issue_date": "2021-03-24",
+ "due_date": "1993-04-19",
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Material always leave.",
+   "quantity": "3.00",
+   "unit_price": "97.91",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Perform card.",
+   "quantity": "3.00",
+   "unit_price": "34.06",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Two sometimes degree.",
+   "quantity": "1.00",
+   "unit_price": "10.94",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [
+  {
+   "label": "DISCOUNT(2.83%)",
+   "amount": "11.51"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "3.84",
+   "amount": "15.63",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "418.00",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "The document contains mixed currency symbols ($ and EUR)"
+ ]
+}

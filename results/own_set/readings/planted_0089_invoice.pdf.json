@@ -1,0 +1,48 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": true,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "CN-8058",
+ "issue_date": "2026-02-25",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "SGD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "4",
+   "unit_price": "-31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "-127.60"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "4",
+   "unit_price": "-42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "-167.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "-295.60",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "-14.78",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "-310.38",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

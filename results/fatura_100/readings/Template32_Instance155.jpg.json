@@ -1,0 +1,68 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Miller Inc",
+ "document_number": "5Y8M1d-358",
+ "issue_date": "2000-11-28",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Director probably.",
+   "quantity": "2.00",
+   "unit_price": "59.91",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "119.82"
+  },
+  {
+   "section": null,
+   "description": "Deep professional.",
+   "quantity": "1.00",
+   "unit_price": "57.14",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "57.14"
+  },
+  {
+   "section": null,
+   "description": "Third serve.",
+   "quantity": "4.00",
+   "unit_price": "32.04",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "128.16"
+  },
+  {
+   "section": null,
+   "description": "Project culture officer send.",
+   "quantity": "6.00",
+   "unit_price": "38.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "230.40"
+  },
+  {
+   "section": null,
+   "description": "Do change time.",
+   "quantity": "6.00",
+   "unit_price": "35.10",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "210.60"
+  }
+ ],
+ "sections": [],
+ "subtotal": "746.12",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "763.82",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

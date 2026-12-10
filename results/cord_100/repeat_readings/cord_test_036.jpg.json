@@ -1,0 +1,43 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "XXL Crispy Chicken",
+   "quantity": "1",
+   "unit_price": "40000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "40000"
+  },
+  {
+   "section": null,
+   "description": "- Sedang",
+   "quantity": "1",
+   "unit_price": "0",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "0"
+  }
+ ],
+ "sections": [],
+ "subtotal": "40000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "40000",
+ "tax_included": null,
+ "amount_paid": "100000",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred header and footer information"
+ ]
+}

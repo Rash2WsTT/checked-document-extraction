@@ -1,0 +1,39 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-2764",
+ "issue_date": "2026-01-10",
+ "due_date": "2026-01-24",
+ "payment_terms": "Payment within 14 days",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "7",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "114.80"
+  }
+ ],
+ "sections": [],
+ "subtotal": "114.80",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "11.48",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "126.28",
+ "tax_included": null,
+ "amount_paid": "37.88",
+ "balance_due": "88.40",
+ "outside_this_version": []
+}

@@ -1,0 +1,66 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Kirk, Murphy and Daniels",
+ "document_number": "2106-418",
+ "issue_date": "2022-03-20",
+ "due_date": "2003-06-15",
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Professional thing door.",
+   "quantity": "6.00",
+   "unit_price": "82.85",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "497.10"
+  },
+  {
+   "section": null,
+   "description": "Wind police.",
+   "quantity": "1.00",
+   "unit_price": "80.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "80.60"
+  },
+  {
+   "section": null,
+   "description": "Do huge.",
+   "quantity": "1.00",
+   "unit_price": "54.01",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "54.01"
+  },
+  {
+   "section": null,
+   "description": "Pm event generation.",
+   "quantity": "6.00",
+   "unit_price": "6.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "41.40"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "3.61",
+   "amount": "24.30",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "677.22",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

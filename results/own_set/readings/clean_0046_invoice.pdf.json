@@ -1,0 +1,81 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-5608",
+ "issue_date": "2026-05-18",
+ "due_date": "2026-06-17",
+ "payment_terms": "Net 30",
+ "currency": "CAD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "8",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "440.00"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "6",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "163.80"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "6",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "45.60"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "7",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "114.80"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "7",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "294.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1058.20",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "52.91",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "74.07",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1185.18",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

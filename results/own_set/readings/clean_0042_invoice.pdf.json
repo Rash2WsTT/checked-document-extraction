@@ -1,0 +1,99 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Brindle & Moss Hardware",
+ "document_number": "INV-9567",
+ "issue_date": "2026-02-21",
+ "due_date": "2026-03-23",
+ "payment_terms": "Payment within 30 days",
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "5",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "23.75"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "3",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": "5",
+   "amount": "49.20"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "6",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "191.40"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "10",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": "5",
+   "amount": "550.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "2",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "120.00"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "3",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": "5",
+   "amount": "255.00"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "2",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "54.60"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1243.95",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "10",
+   "amount": "38.98",
+   "withheld": false
+  },
+  {
+   "label": "VAT",
+   "rate": "5",
+   "amount": "42.71",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1325.64",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

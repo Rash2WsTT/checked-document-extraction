@@ -1,0 +1,41 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Chcezemania",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "9500"
+  },
+  {
+   "section": null,
+   "description": "Mamamia",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "12500"
+  }
+ ],
+ "sections": [],
+ "subtotal": "22000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "22000",
+ "tax_included": null,
+ "amount_paid": "52000",
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,225 @@
+READING REPORT (sample documents with known right answers)
+
+Documents compared: 120
+Documents with every field read correctly: 120 of 120
+Fields read correctly: 7776 of 7776 (100.0%)
+
+What the checks did:
+  Documents with a planted mistake that were marked Check or turned away: 59 of 60
+  Correct documents that were marked Check (false alarms): 0 of 60
+  Documents marked OK although a value was read wrongly (silent mistakes): 0 of 61 marked OK
+  Pictures turned away as too poor to read (Better picture needed): 0 of 120
+
+By field (read correctly / compared):
+  amount_paid: 120 / 120
+  balance_due: 120 / 120
+  charges (how many): 120 / 120
+  charges.amount: 26 / 26
+  charges.label: 26 / 26
+  currency: 120 / 120
+  discounts (how many): 120 / 120
+  discounts.amount: 17 / 17
+  discounts.label: 17 / 17
+  doc_type: 120 / 120
+  document_number: 120 / 120
+  due_date: 120 / 120
+  is_credit_note: 120 / 120
+  issue_date: 120 / 120
+  line_items (how many): 120 / 120
+  line_items.amount: 686 / 686
+  line_items.description: 686 / 686
+  line_items.discount: 686 / 686
+  line_items.quantity: 686 / 686
+  line_items.section: 686 / 686
+  line_items.tax_rate: 686 / 686
+  line_items.unit_price: 686 / 686
+  payment_terms: 120 / 120
+  rounding: 120 / 120
+  sections (how many): 120 / 120
+  sections.name: 26 / 26
+  sections.subtotal: 26 / 26
+  subtotal: 120 / 120
+  supplier_name: 120 / 120
+  tax_included: 120 / 120
+  taxes (how many): 120 / 120
+  taxes.amount: 139 / 139
+  taxes.label: 139 / 139
+  taxes.rate: 139 / 139
+  taxes.withheld: 139 / 139
+  total: 120 / 120
+
+Differences (0):  file | field | printed | read
+  none
+
+Marked OK although a value was read wrongly (0):
+  none
+
+Documents marked Check (59) and why:
+  planted_0061_receipt.pdf
+    - The amounts on the document come to 402.40 but the total says 403.40 (off by 1.00).
+  planted_0062_receipt.pdf
+    - Line 1: 2 x 6.80 is 13.60 but the line says 14.60.
+    - Sales tax at 8% inside prices of 660.10 would be 48.90 but the document says 48.82.
+    - The amounts on the document come to 660.10 but the total says 659.10 (off by 1.00).
+  planted_0063_receipt.pdf
+    - The amounts on the document come to 750.30 but the total says 760.30 (off by 10.00).
+  planted_0064_invoice.pdf
+    - Sales tax at 8% of 537.40 would be 42.99 but the document says 142.99.
+    - The amounts on the document come to 689.89 but the total says 589.89 (off by 100.00).
+  planted_0065_invoice.pdf
+    - Line 1: 10 x 12.25 is 122.50 but the line says 222.50.
+    - Lines add up to 802.56 but the subtotal says 702.56.
+  planted_0066_invoice.pdf
+    - Lines add up to 516.45 but the subtotal says 616.45.
+    - The amounts on the document come to 698.62 but the total says 598.62 (off by 100.00).
+  planted_0067_invoice.pdf
+    - The amounts on the document come to 839.33 but the total says 839.43 (off by 0.10).
+  planted_0068_receipt.pdf
+    - Line 4: 3 x 7.60 is 22.80 but the line says 22.90.
+    - The amounts on the document come to 595.40 but the total says 595.30 (off by 0.10).
+  planted_0069_invoice.pdf
+    - Lines add up to -4.75 but the subtotal says -3.75.
+    - Sales tax at 8% of -3.75 would be -0.30 but the document says -0.38.
+    - The amounts on the document come to -4.13 but the total says -5.13 (off by 1.00).
+  planted_0070_receipt.pdf
+    - GST at 10% inside prices of 1,011.05 would be 91.91 but the document says 92.91.
+  planted_0071_receipt.pdf
+    - Line 2: 5 x 9.95 is 49.75 but the line says 50.75.
+    - VAT at 15% inside prices of 1,055.45 would be 137.67 but the document says 137.54.
+    - The amounts on the document come to 1,055.45 but the total says 1,054.45 (off by 1.00).
+  planted_0072_receipt.pdf
+    - The amounts on the document come to 649.65 but the total says 749.65 (off by 100.00).
+  planted_0073_receipt.pdf
+    - The amounts on the document come to 393.15 but the total says 403.15 (off by 10.00).
+  planted_0074_invoice.pdf
+    - Line 3: 3 x 31.90 is 95.70 but the line says 545.70.
+    - Lines add up to 1,064.70 but the subtotal says 614.70.
+  planted_0075_receipt.pdf
+    - Lines add up to 54.60 but the subtotal says 55.60.
+    - GST at 10% inside prices of 55.60 would be 5.05 but the document says 4.96.
+    - The amounts on the document come to 61.06 but the total says 60.06 (off by 1.00).
+  planted_0076_receipt.pdf
+    - GST at 5% inside prices of 447.65 would be 21.32 but the document says 471.32.
+  planted_0077_receipt.pdf
+    - Line 1: 8 x 85.00 is 680.00 but the line says 690.00.
+    - GST at 10% inside prices of 690.00 would be 62.73 but the document says 61.82.
+    - The amounts on the document come to 690.00 but the total says 680.00 (off by 10.00).
+  planted_0078_invoice.pdf
+    - Lines add up to 1,583.55 but the subtotal says 1,683.55.
+    - GST at 5% of 1,604.37 would be 80.22 but the document says 75.22.
+    - PST at 7% of 1,604.37 would be 112.31 but the document says 105.31.
+    - The amounts on the document come to 1,808.90 but the total says 1,708.90 (off by 100.00).
+  planted_0079_invoice.pdf
+    - The amounts on the document come to 728.26 but the total says 738.26 (off by 10.00).
+  planted_0080_invoice.pdf
+    - Line 3: 9 x 24.50 is 220.50 but the line says 670.50.
+    - Lines add up to 849.90 but the subtotal says 399.90.
+  planted_0081_invoice.pdf
+    - The section subtotals add up to 1,187.50 but the subtotal says 1,287.50.
+    - Lines add up to 1,187.50 but the subtotal says 1,287.50.
+    - GST at 5% of 1,287.50 would be 64.38 but the document says 59.85.
+    - PST at 7% of 1,287.50 would be 90.13 but the document says 83.79.
+    - The amounts on the document come to 1,440.64 but the total says 1,340.64 (off by 100.00).
+  planted_0082_receipt.pdf
+    - VAT at 15% inside prices of 497.00 would be 64.83 but the document says 74.83.
+  planted_0083_invoice.pdf
+    - Line 1: 8 x -27.30 is -218.40 but the line says -218.30.
+    - Lines add up to -218.30 but the subtotal says -218.40.
+  planted_0084_invoice.pdf
+    - Lines add up to 8,681.25 but the subtotal says 8,781.25.
+    - The amounts on the document come to 8,781.25 but the total says 8,681.25 (off by 100.00).
+  planted_0085_invoice.pdf
+    - The amounts on the document come to 1,241.15 but the total says 1,242.15 (off by 1.00).
+    - Total 1,242.15 less 372.35 paid is 869.80 but the balance due says 868.80.
+  planted_0086_invoice.pdf
+    - Line 19: 11 x 27.30 is 300.30 but the line says 400.30.
+    - Lines add up to 5,270.00 but the subtotal says 5,170.00.
+  planted_0087_invoice.pdf
+    - Lines add up to -539.40 but the subtotal says -539.30.
+    - The amounts on the document come to -647.18 but the total says -647.28 (off by 0.10).
+  planted_0088_receipt.pdf
+    - GST at 5% inside prices of 477.70 would be 22.75 but the document says 122.75.
+  planted_0089_invoice.pdf
+    - Line 2: 4 x -42.00 is -168.00 but the line says -167.00.
+    - Lines add up to -294.60 but the subtotal says -295.60.
+  planted_0090_receipt.pdf
+    - The amounts on the document come to 54.60 but the total says 55.60 (off by 1.00).
+  planted_0091_invoice.pdf
+    - The amounts on the document come to 1,612.07 but the total says 1,613.07 (off by 1.00).
+  planted_0092_receipt.pdf
+    - Line 1: 3 x 18.20 is 54.60 but the line says 64.60.
+    - VAT at 20% inside prices of 64.60 would be 10.77 but the document says 9.10.
+    - The amounts on the document come to 64.60 but the total says 54.60 (off by 10.00).
+  planted_0093_receipt.pdf
+    - The amounts on the document come to 2,178.15 but the total says 2,188.15 (off by 10.00).
+  planted_0094_receipt.pdf
+    - VAT at 20% inside prices of 1,242.10 would be 207.02 but the document says 657.02.
+  planted_0095_receipt.pdf
+    - Line 2: 12 x 18.20 is 218.40 but the line says 219.40.
+    - VAT at 20% inside prices of 506.50 would be 84.42 but the document says 84.25.
+    - The amounts on the document come to 506.50 but the total says 505.50 (off by 1.00).
+  planted_0096_invoice.pdf
+    - Lines add up to 142.90 but the subtotal says 242.90.
+    - The amounts on the document come to 252.04 but the total says 152.04 (off by 100.00).
+  planted_0097_invoice.pdf
+    - The amounts on the document come to 1,497.84 but the total says 1,597.84 (off by 100.00).
+  planted_0098_invoice.pdf
+    - Line 3: 2 x 85.00 less a discount of 17.00 is 153.00 but the line says 253.00.
+    - Lines add up to 545.80 but the subtotal says 445.80.
+  planted_0099_invoice.pdf
+    - Lines add up to 1,836.35 but the subtotal says 1,845.35.
+    - The amounts on the document come to 2,103.56 but the total says 2,094.56 (off by 9.00).
+  planted_0100_invoice.pdf
+    - VAT at 10% on the lines taxed at that rate (727.90 together) would be 72.79 but the document says 81.79.
+    - The amounts on the document come to 2,085.34 but the total says 2,076.34 (off by 9.00).
+  planted_0101_invoice.pdf
+    - Section 'Labour': its lines add up to 588.05 but its subtotal says 589.05.
+    - The section subtotals add up to 609.45 but the subtotal says 608.45.
+  planted_0102_invoice.pdf
+    - Total 462.84 less 138.85 paid is 323.99 but the balance due says 324.09.
+  planted_0103_invoice.pdf
+    - The amounts on the document come to 1,525.83 but the total says 1,525.93 (off by 0.10).
+  planted_0104_invoice.pdf
+    - Line 2: 9 x 9.95 is 89.55 but the line says 189.55.
+    - Lines add up to 9,491.17 but the subtotal says 9,391.17.
+  planted_0105_receipt.pdf
+    - The amounts on the document come to 623.20 but the total says 723.20 (off by 100.00).
+  planted_0106_invoice.pdf
+    - Sales tax at 8% of 1,618.00 would be 129.44 but the document says 579.44.
+    - The amounts on the document come to 2,197.44 but the total says 1,747.44 (off by 450.00).
+  planted_0107_receipt.pdf
+    - Line 2: 9 x 31.90 is 287.10 but the line says 287.20.
+    - The amounts on the document come to 369.20 but the total says 369.10 (off by 0.10).
+  planted_0108_invoice.pdf
+    - Total 446.55 less 133.97 paid is 312.58 but the balance due says 412.58.
+  planted_0109_receipt.pdf
+    - The amounts on the document come to 328.90 but the total says 778.90 (off by 450.00).
+  planted_0110_receipt.pdf
+    - Line 2: 3 x 16.40 is 49.20 but the line says 49.30.
+    - Lines add up to 775.10 but the subtotal says 775.00.
+  planted_0111_invoice.pdf
+    - The section subtotals add up to 800.60 but the subtotal says 800.70.
+    - Lines add up to 800.60 but the subtotal says 800.70.
+    - The amounts on the document come to 960.82 but the total says 960.72 (off by 0.10).
+  planted_0113_invoice.pdf
+    - Line 7: 7 x 9.95 is 69.65 but the line says 169.65.
+    - Lines add up to 1,768.00 but the subtotal says 1,668.00.
+  planted_0114_invoice.pdf
+    - Lines add up to 1,017.00 but the subtotal says 1,018.00.
+    - GST at 5% of 1,018.00 would be 50.90 but the document says 50.85.
+    - The amounts on the document come to 1,068.85 but the total says 1,067.85 (off by 1.00).
+  planted_0115_invoice.pdf
+    - The amounts on the document come to -36.08 but the total says -26.08 (off by 10.00).
+  planted_0116_receipt.pdf
+    - Line 2: 2 x 7.60 is 15.20 but the line says 115.20.
+    - Lines add up to 162.80 but the subtotal says 62.80.
+  planted_0117_receipt.pdf
+    - The amounts on the document come to 1,348.30 but the total says 1,349.30 (off by 1.00).
+  planted_0118_invoice.pdf
+    - VAT at 0% on the lines taxed at that rate (338.40 together) would be 0.00 but the document says 450.00.
+    - The amounts on the document come to 1,670.68 but the total says 1,220.68 (off by 450.00).
+  planted_0119_invoice.pdf
+    - Line 6: 10 x 68.00 is 680.00 but the line says 680.10.
+    - Lines add up to 2,299.30 but the subtotal says 2,299.20.
+  planted_0120_invoice.pdf
+    - Total 1,263.52 less 379.06 paid is 884.46 but the balance due says 1,334.46.

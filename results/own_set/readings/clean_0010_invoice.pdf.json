@@ -1,0 +1,73 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-5041",
+ "issue_date": "2026-03-03",
+ "due_date": "2026-03-17",
+ "payment_terms": "Net 14",
+ "currency": "SGD",
+ "line_items": [
+  {
+   "section": "Office",
+   "description": "Desk lamp, LED",
+   "quantity": "7",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "223.30"
+  },
+  {
+   "section": "Office",
+   "description": "Coffee beans, 1 kg",
+   "quantity": "11",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "180.40"
+  },
+  {
+   "section": "Office",
+   "description": "Cable ties, pack of 100",
+   "quantity": "1",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "4.75"
+  },
+  {
+   "section": "Workshop",
+   "description": "Potting compost, 50 L",
+   "quantity": "10",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "99.50"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Office",
+   "subtotal": "408.45"
+  },
+  {
+   "name": "Workshop",
+   "subtotal": "99.50"
+  }
+ ],
+ "subtotal": "507.95",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "25.40"
+  }
+ ],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "482.55",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

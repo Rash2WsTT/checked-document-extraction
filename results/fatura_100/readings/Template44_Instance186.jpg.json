@@ -1,0 +1,66 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Knight, Huffman and Moore",
+ "document_number": "INV76532416",
+ "issue_date": "1996-09-22",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "May drive.",
+   "quantity": "4.00",
+   "unit_price": "38.44",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "153.76"
+  },
+  {
+   "section": null,
+   "description": "Know form garden.",
+   "quantity": "3.00",
+   "unit_price": "96.15",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "288.45"
+  },
+  {
+   "section": null,
+   "description": "Technology into involve.",
+   "quantity": "2.00",
+   "unit_price": "20.13",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "40.26"
+  },
+  {
+   "section": null,
+   "description": "Gas visit structure.",
+   "quantity": "6.00",
+   "unit_price": "79.08",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "474.48"
+  }
+ ],
+ "sections": [],
+ "subtotal": "956.95",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "5.96",
+   "amount": "57.08",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "985.61",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

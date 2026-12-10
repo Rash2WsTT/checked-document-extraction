@@ -1,0 +1,44 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Saltmarsh Packaging",
+ "document_number": "R-39468",
+ "issue_date": "2026-09-09",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "2",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "54.60"
+  }
+ ],
+ "sections": [],
+ "subtotal": "55.60",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service charge 10%",
+   "amount": "5.46"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "4.96",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "60.06",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

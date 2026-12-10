@@ -1,0 +1,54 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "HPL754DR LUNCH BOX 3P SET W/RED BAG & SPOON.",
+   "quantity": "8",
+   "unit_price": "243.000",
+   "discount": "20",
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "HPL500 RICE CASE 7L W/CUP",
+   "quantity": "5",
+   "unit_price": "195.000",
+   "discount": "20",
+   "tax_rate": null,
+   "amount": "780.000"
+  },
+  {
+   "section": null,
+   "description": "HPL754DB LUNCH BOX 3P SET W/BLACK BAG & SPOON",
+   "quantity": "4",
+   "unit_price": "243.000",
+   "discount": "20",
+   "tax_rate": null,
+   "amount": "777.600"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "the text '1.555.200' printed for the amount of line 1 could not be read as a number",
+  "the text '3.112.800' printed for the total could not be read as a number",
+  "the text '3.112.800' printed for the amount paid could not be read as a number"
+ ]
+}

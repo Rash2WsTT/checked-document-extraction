@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Patel-Reid",
+ "document_number": "INV33665166",
+ "issue_date": "2006-02-07",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Tonight speak.",
+   "quantity": "4.00",
+   "unit_price": "5.18",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "20.72"
+  },
+  {
+   "section": null,
+   "description": "Right start.",
+   "quantity": "2.00",
+   "unit_price": "97.82",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "195.64"
+  },
+  {
+   "section": null,
+   "description": "Future economy.",
+   "quantity": "4.00",
+   "unit_price": "83.03",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "332.12"
+  },
+  {
+   "section": null,
+   "description": "Single world main.",
+   "quantity": "6.00",
+   "unit_price": "23.83",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "142.98"
+  }
+ ],
+ "sections": [],
+ "subtotal": "691.46",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

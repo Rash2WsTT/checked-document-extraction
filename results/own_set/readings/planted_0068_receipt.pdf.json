@@ -1,0 +1,66 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "R-29353",
+ "issue_date": "2026-03-21",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "CAD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "4",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "340.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "5",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "122.50"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "2",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "110.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "3",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "22.90"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "99.22",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "595.30",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,41 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "TL",
+ "line_items": [
+  {
+   "section": null,
+   "description": "AIR MINERAL",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "8181"
+  }
+ ],
+ "sections": [],
+ "subtotal": "8181",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "TAX",
+   "rate": null,
+   "amount": "818",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "8999",
+ "tax_included": null,
+ "amount_paid": "10000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Blurred header and footer text"
+ ]
+}

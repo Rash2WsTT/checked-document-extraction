@@ -1,0 +1,44 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Ptgs Eggtart",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "12000"
+  },
+  {
+   "section": null,
+   "description": "Choco Melt",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "11000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "23000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "23000",
+ "tax_included": null,
+ "amount_paid": "30000",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred text at the top",
+  "blurred text at the bottom"
+ ]
+}

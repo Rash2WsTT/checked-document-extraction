@@ -1,0 +1,50 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Miller Inc",
+ "document_number": "3993-757",
+ "issue_date": "2012-03-04",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "College sure.",
+   "quantity": "6.00",
+   "unit_price": "30.00",
+   "discount": null,
+   "tax_rate": "0.00",
+   "amount": "180.00"
+  },
+  {
+   "section": null,
+   "description": "Group radio small.",
+   "quantity": "4.00",
+   "unit_price": "42.56",
+   "discount": null,
+   "tax_rate": "0.00",
+   "amount": "170.24"
+  },
+  {
+   "section": null,
+   "description": "Political lay.",
+   "quantity": "4.00",
+   "unit_price": "97.14",
+   "discount": null,
+   "tax_rate": "0.00",
+   "amount": "388.56"
+  }
+ ],
+ "sections": [],
+ "subtotal": "738.80",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "761.52",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

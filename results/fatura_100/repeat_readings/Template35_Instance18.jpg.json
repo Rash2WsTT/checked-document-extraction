@@ -1,0 +1,68 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "LCO",
+ "document_number": "0950-334",
+ "issue_date": "2002-08-25",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Kitchen lot change.",
+   "quantity": "5.00",
+   "unit_price": "48.43",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "242.15"
+  },
+  {
+   "section": null,
+   "description": "Coach.",
+   "quantity": "5.00",
+   "unit_price": "20.57",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "102.85"
+  },
+  {
+   "section": null,
+   "description": "Expert response step.",
+   "quantity": "6.00",
+   "unit_price": "57.77",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "346.62"
+  },
+  {
+   "section": null,
+   "description": "Stuff miss.",
+   "quantity": "1.00",
+   "unit_price": "8.78",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "8.78"
+  },
+  {
+   "section": null,
+   "description": "Win.",
+   "quantity": "5.00",
+   "unit_price": "7.04",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "35.20"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "752.05",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,43 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Bubur Polos + Telur",
+   "quantity": null,
+   "unit_price": "13.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "13.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "13.000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Pajak",
+   "rate": null,
+   "amount": null,
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "13.000",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred supplier name",
+  "blurred date",
+  "blurred cashier and payment details"
+ ]
+}

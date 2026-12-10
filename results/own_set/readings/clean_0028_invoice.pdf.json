@@ -1,0 +1,323 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-6534",
+ "issue_date": "2026-10-16",
+ "due_date": "2026-11-30",
+ "payment_terms": "Net 45",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "5",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "34.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "2",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "1",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "7",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "171.50"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "2",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "13.60"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "11",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "180.40"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "1",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.00"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "2",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "24.50"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "6",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "191.40"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "8",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "38.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "8",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "60.80"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "5",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "159.50"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "4",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "19.00"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "2",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "36.40"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "6",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "40.80"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "9",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "42.75"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "6",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "360.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "9",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "540.00"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "5",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "34.00"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "4",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "27.20"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "6",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "360.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "10",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "76.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "6",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "360.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "12",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "660.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "3",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "73.50"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "9",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "163.80"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "6",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "330.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "3",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "73.50"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "5",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "340.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "12",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "504.00"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "2",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "36.40"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "1",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "18.20"
+  }
+ ],
+ "sections": [],
+ "subtotal": "5154.25",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "257.71"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "979.31",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "5875.85",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

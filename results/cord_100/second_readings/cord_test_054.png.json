@@ -1,0 +1,36 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Dynamic",
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "KACANG MERAH",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "10000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "10000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "10000",
+ "tax_included": null,
+ "amount_paid": "10000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Blurred text",
+  "Missing date",
+  "Missing document number"
+ ]
+}

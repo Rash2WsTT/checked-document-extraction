@@ -1,0 +1,80 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Brindle & Moss Hardware",
+ "document_number": "R-20608",
+ "issue_date": "2026-08-20",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "7",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "476.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "11",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "109.45"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "6",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "147.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "12",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "504.00"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "5",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "425.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1661.45",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service charge 10%",
+   "amount": "166.15"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "276.91",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1827.60",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

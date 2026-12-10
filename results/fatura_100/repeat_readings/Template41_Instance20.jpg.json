@@ -1,0 +1,50 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Buchanan and Sons",
+ "document_number": "6402-109",
+ "issue_date": "2019-11-21",
+ "due_date": null,
+ "payment_terms": "within 8 days of receiving this invoice",
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Even.",
+   "quantity": "6.00",
+   "unit_price": "43.77",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "262.62"
+  },
+  {
+   "section": null,
+   "description": "Evidence knowledge my.",
+   "quantity": "2.00",
+   "unit_price": "79.29",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "158.58"
+  },
+  {
+   "section": null,
+   "description": "Heart various.",
+   "quantity": "3.00",
+   "unit_price": "50.87",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "152.61"
+  }
+ ],
+ "sections": [],
+ "subtotal": "573.81",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "592.36",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

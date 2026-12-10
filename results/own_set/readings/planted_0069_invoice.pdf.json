@@ -1,0 +1,39 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": true,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "CN-2846",
+ "issue_date": "2026-04-17",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "1",
+   "unit_price": "-4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "-4.75"
+  }
+ ],
+ "sections": [],
+ "subtotal": "-3.75",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Sales tax",
+   "rate": "8",
+   "amount": "-0.38",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "-5.13",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

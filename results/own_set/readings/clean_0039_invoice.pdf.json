@@ -1,0 +1,390 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Saltmarsh Packaging",
+ "document_number": "INV-9716",
+ "issue_date": "2026-01-03",
+ "due_date": "2026-01-17",
+ "payment_terms": "Payment within 14 days",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "11",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "935.00"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "6",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "191.40"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "12",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "504.00"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "11",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "180.40"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "3",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "255.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "3",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "22.80"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "5",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "159.50"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "11",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "200.20"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "6",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "28.50"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "5",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "91.00"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "7",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "191.10"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "9",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "245.70"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "5",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "159.50"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "11",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "462.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "3",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "165.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "9",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "540.00"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "5",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23.75"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "7",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "385.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "9",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "89.55"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "4",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "30.40"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "6",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "98.40"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "4",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "272.00"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "3",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "36.75"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "5",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23.75"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "7",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "53.20"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "10",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "245.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "7",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "53.20"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "2",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "136.00"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "12",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "1020.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "9",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "89.55"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "9",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "540.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "8",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "336.00"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "2",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "24.50"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "6",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "330.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "12",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "660.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "10",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "680.00"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "6",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "109.20"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "7",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "294.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "10",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "680.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "9",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "540.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "11081.35",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "15",
+   "amount": "1662.20",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "12743.55",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

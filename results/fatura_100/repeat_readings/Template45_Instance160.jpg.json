@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Patton, Ortiz and Moore",
+ "document_number": "INV11898787",
+ "issue_date": "2022-05-16",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Federal language marriage kid.",
+   "quantity": "4.00",
+   "unit_price": "95.14",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "380.56"
+  },
+  {
+   "section": null,
+   "description": "Themselves article.",
+   "quantity": "4.00",
+   "unit_price": "52.78",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "211.12"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "600.38",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

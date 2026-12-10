@@ -1,0 +1,48 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "R-58771",
+ "issue_date": "2026-03-25",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "SGD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "9",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "287.10"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "12",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "219.40"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "84.25",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "505.50",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,57 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "R-13010",
+ "issue_date": "2026-03-13",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "CAD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "11",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "300.30"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "5",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "210.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "4",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "240.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "125.05",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "760.30",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

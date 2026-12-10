@@ -1,0 +1,57 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Saltmarsh Packaging",
+ "document_number": "R-50345",
+ "issue_date": "2026-02-06",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "5",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "425.00"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "2",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "32.80"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "2",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "19.90"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "122.75",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "477.70",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

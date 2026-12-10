@@ -1,0 +1,66 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "White and Sons",
+ "document_number": "INV/46-75/755",
+ "issue_date": "2022-01-25",
+ "due_date": "1999-01-17",
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Situation hospital account.",
+   "quantity": "1.00",
+   "unit_price": "17.13",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "17.13"
+  },
+  {
+   "section": null,
+   "description": "Either story quality.",
+   "quantity": "2.00",
+   "unit_price": "58.91",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "117.82"
+  },
+  {
+   "section": null,
+   "description": "Base ability.",
+   "quantity": "2.00",
+   "unit_price": "29.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "59.50"
+  },
+  {
+   "section": null,
+   "description": "That drive.",
+   "quantity": "6.00",
+   "unit_price": "90.76",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "544.56"
+  }
+ ],
+ "sections": [],
+ "subtotal": "739.01",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "9",
+   "amount": "66.51",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "763.16",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

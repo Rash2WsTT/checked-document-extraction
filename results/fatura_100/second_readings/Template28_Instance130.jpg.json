@@ -1,0 +1,48 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": "2014-01-18",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Share.",
+   "quantity": "6.00",
+   "unit_price": "41.06",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Huge number series moment.",
+   "quantity": "1.00",
+   "unit_price": "35.10",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "281.46",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "3.64",
+   "amount": "10.24",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "278.87",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,44 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Oakline Electrical",
+ "document_number": "R-29235",
+ "issue_date": "2026-05-28",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "CAD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "12",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "294.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "294.00",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service charge 10%",
+   "amount": "29.40"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "26.73",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "323.40",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

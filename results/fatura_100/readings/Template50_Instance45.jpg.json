@@ -1,0 +1,62 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Stein-Fernandez",
+ "document_number": null,
+ "issue_date": "2002-09-07",
+ "due_date": "1998-05-21",
+ "payment_terms": "Please send payment within 8 days of receiving this invoice.",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Stage yeah.",
+   "quantity": "3.00",
+   "unit_price": "36.85",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "110.55"
+  },
+  {
+   "section": null,
+   "description": "Entire foreign read.",
+   "quantity": "6.00",
+   "unit_price": "16.04",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "96.24"
+  },
+  {
+   "section": null,
+   "description": "Pressure analysis beyond.",
+   "quantity": "3.00",
+   "unit_price": "42.52",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "127.56"
+  }
+ ],
+ "sections": [],
+ "subtotal": "334.35",
+ "discounts": [
+  {
+   "label": "DISCOUNT(4.81%)",
+   "amount": "16.08"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "6.09",
+   "amount": "20.35",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "349.25",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

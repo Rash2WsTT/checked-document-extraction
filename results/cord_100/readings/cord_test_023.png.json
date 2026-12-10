@@ -1,0 +1,44 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "TWIST DONUT",
+   "quantity": "6",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "54000"
+  },
+  {
+   "section": null,
+   "description": "REDBEAN BREAD",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "9000"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "63000",
+ "tax_included": null,
+ "amount_paid": "70000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier name blurred",
+  "Customer and cashier info blurred"
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-9192",
+ "issue_date": "2026-08-19",
+ "due_date": "2026-10-03",
+ "payment_terms": "45 days",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": "Office",
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "9",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "220.50"
+  },
+  {
+   "section": "Office",
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "8",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "218.40"
+  },
+  {
+   "section": "Office",
+   "description": "Hand soap refill, 5 L",
+   "quantity": "7",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "85.75"
+  },
+  {
+   "section": "Office",
+   "description": "Extension lead, 5 m",
+   "quantity": "3",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "54.60"
+  },
+  {
+   "section": "Office",
+   "description": "Potting compost, 50 L",
+   "quantity": "2",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "19.90"
+  },
+  {
+   "section": "Workshop",
+   "description": "Safety gloves, pair",
+   "quantity": "7",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "47.60"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Office",
+   "subtotal": "599.15"
+  },
+  {
+   "name": "Workshop",
+   "subtotal": "47.60"
+  }
+ ],
+ "subtotal": "646.75",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "24.00"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "15",
+   "amount": "100.61",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "771.36",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

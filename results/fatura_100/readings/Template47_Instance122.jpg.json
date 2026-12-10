@@ -1,0 +1,68 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Rogers, Olson and Sanders",
+ "document_number": "INV98748997",
+ "issue_date": "2011-04-02",
+ "due_date": "2006-10-18",
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Small she road.",
+   "quantity": "2.00",
+   "unit_price": "71.78",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "143.56"
+  },
+  {
+   "section": null,
+   "description": "Even.",
+   "quantity": "4.00",
+   "unit_price": "57.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "228.00"
+  },
+  {
+   "section": null,
+   "description": "Add man vote.",
+   "quantity": "5.00",
+   "unit_price": "67.18",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "335.90"
+  },
+  {
+   "section": null,
+   "description": "Expert.",
+   "quantity": "3.00",
+   "unit_price": "45.14",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "135.42"
+  },
+  {
+   "section": null,
+   "description": "Discuss personal age.",
+   "quantity": "6.00",
+   "unit_price": "47.05",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "282.30"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "1156.71",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

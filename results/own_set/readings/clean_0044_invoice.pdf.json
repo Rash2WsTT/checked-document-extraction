@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Oakline Electrical",
+ "document_number": "INV-2396",
+ "issue_date": "2026-05-26",
+ "due_date": "2026-06-09",
+ "payment_terms": "14 days",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "8",
+   "unit_price": "68.00",
+   "discount": "54.40",
+   "tax_rate": null,
+   "amount": "489.60"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "9",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "378.00"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "2",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "63.80"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "7",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "53.20"
+  }
+ ],
+ "sections": [],
+ "subtotal": "984.60",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "9.50"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "Sales tax",
+   "rate": "8",
+   "amount": "78.77",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1072.87",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

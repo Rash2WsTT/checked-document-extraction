@@ -1,0 +1,73 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "9344-555",
+ "issue_date": "2018-06-17",
+ "due_date": "2014-12-16",
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Anyone here network green.",
+   "quantity": "2.00",
+   "unit_price": "5.77",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "11.54"
+  },
+  {
+   "section": null,
+   "description": "Major still save travel.",
+   "quantity": "1.00",
+   "unit_price": "7.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "7.25"
+  },
+  {
+   "section": null,
+   "description": "House.",
+   "quantity": "3.00",
+   "unit_price": "32.61",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "97.83"
+  },
+  {
+   "section": null,
+   "description": "Audience material later whom.",
+   "quantity": "4.00",
+   "unit_price": "66.78",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "267.12"
+  },
+  {
+   "section": null,
+   "description": "Really part.",
+   "quantity": "3.00",
+   "unit_price": "13.21",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "39.63"
+  }
+ ],
+ "sections": [],
+ "subtotal": "423.37",
+ "discounts": [
+  {
+   "label": "DISCOUNT(3.18%)",
+   "amount": "13.46"
+  }
+ ],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

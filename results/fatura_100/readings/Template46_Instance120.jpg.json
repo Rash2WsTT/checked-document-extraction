@@ -1,0 +1,66 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Morton-Leach",
+ "document_number": "7Y7M7d-869",
+ "issue_date": "1994-02-23",
+ "due_date": "2020-01-07",
+ "payment_terms": "Total payment due in 14 days.",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Ok education.",
+   "quantity": "4.00",
+   "unit_price": "21.83",
+   "discount": null,
+   "tax_rate": "0.00",
+   "amount": "87.32"
+  },
+  {
+   "section": null,
+   "description": "Ask trouble.",
+   "quantity": "2.00",
+   "unit_price": "69.22",
+   "discount": null,
+   "tax_rate": "0.00",
+   "amount": "138.44"
+  },
+  {
+   "section": null,
+   "description": "Dark party.",
+   "quantity": "5.00",
+   "unit_price": "91.65",
+   "discount": null,
+   "tax_rate": "0.00",
+   "amount": "458.25"
+  },
+  {
+   "section": null,
+   "description": "Air whatever.",
+   "quantity": "1.00",
+   "unit_price": "84.00",
+   "discount": null,
+   "tax_rate": "0.00",
+   "amount": "84.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "768.01",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "3.33",
+   "amount": "25.59",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "774.25",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

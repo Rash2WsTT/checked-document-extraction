@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "King, Richards and Roy",
+ "document_number": "INV/80-04/060",
+ "issue_date": "2018-06-29",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Consumer woman this.",
+   "quantity": "6.00",
+   "unit_price": "16.10",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "96.60"
+  },
+  {
+   "section": null,
+   "description": "Close claim dark.",
+   "quantity": "4.00",
+   "unit_price": "54.66",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "218.64"
+  },
+  {
+   "section": null,
+   "description": "Network central institution.",
+   "quantity": "1.00",
+   "unit_price": "11.85",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "11.85"
+  },
+  {
+   "section": null,
+   "description": "About.",
+   "quantity": "2.00",
+   "unit_price": "57.02",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "114.04"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "450.67",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

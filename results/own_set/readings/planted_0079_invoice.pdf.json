@@ -1,0 +1,90 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-6071",
+ "issue_date": "2026-10-14",
+ "due_date": "2026-11-13",
+ "payment_terms": "Net 30",
+ "currency": "SGD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "7",
+   "unit_price": "7.60",
+   "discount": "5.32",
+   "tax_rate": null,
+   "amount": "47.88"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "7",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "33.25"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "2",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "13.60"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "1",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "31.90"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "8",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "145.60"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "9",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "378.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "650.23",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "32.51",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "45.52",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "738.26",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

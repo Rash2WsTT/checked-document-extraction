@@ -1,0 +1,106 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "COLD OCHA",
+   "quantity": "1",
+   "unit_price": "10909",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "10909"
+  },
+  {
+   "section": null,
+   "description": "BCA PROMO",
+   "quantity": "1",
+   "unit_price": "54455",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "54455"
+  },
+  {
+   "section": null,
+   "description": ":-ABURA UDON SPICY",
+   "quantity": "1",
+   "unit_price": "0",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "0"
+  },
+  {
+   "section": null,
+   "description": ":-KAKE UDON",
+   "quantity": "1",
+   "unit_price": "0",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "0"
+  },
+  {
+   "section": null,
+   "description": "SKEWERED SHUMAI",
+   "quantity": "1",
+   "unit_price": "12727",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "12727"
+  },
+  {
+   "section": null,
+   "description": "SKEWERED TOFU ROLL",
+   "quantity": "1",
+   "unit_price": "12727",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "12727"
+  },
+  {
+   "section": null,
+   "description": "EBI TEMPURA",
+   "quantity": "1",
+   "unit_price": "13636",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "13636"
+  },
+  {
+   "section": null,
+   "description": "KITSUNE UDON (KIDS)",
+   "quantity": "1",
+   "unit_price": "28182",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "28182"
+  }
+ ],
+ "sections": [],
+ "subtotal": "132636",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "RESTAURANT TAX",
+   "rate": null,
+   "amount": "13264",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "145900",
+ "tax_included": null,
+ "amount_paid": "145900",
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier name blurred",
+  "Document number blurred",
+  "Issue date blurred"
+ ]
+}

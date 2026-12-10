@@ -1,0 +1,80 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Saltmarsh Packaging",
+ "document_number": "INV-4034",
+ "issue_date": "2026-08-22",
+ "due_date": "2026-09-21",
+ "payment_terms": "30 days",
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "10",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "222.50"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "1",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "27.30"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "8",
+   "unit_price": "6.80",
+   "discount": "5.44",
+   "tax_rate": null,
+   "amount": "48.96"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "9",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "163.80"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "4",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "340.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "702.56",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "35.13"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "66.74",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "734.17",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

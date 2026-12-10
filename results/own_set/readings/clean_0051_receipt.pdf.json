@@ -1,0 +1,75 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "R-82317",
+ "issue_date": "2026-05-10",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "9",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "378.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "11",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "605.00"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "5",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "61.25"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "11",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "74.80"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "9",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "245.70"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "227.46",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1364.75",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

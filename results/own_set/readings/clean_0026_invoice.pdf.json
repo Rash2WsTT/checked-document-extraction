@@ -1,0 +1,81 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-6137",
+ "issue_date": "2026-09-16",
+ "due_date": "2026-09-30",
+ "payment_terms": "14 days",
+ "currency": "CAD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "8",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "218.40"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "11",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "605.00"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "6",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "510.00"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "7",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "127.40"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "4",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "27.20"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1488.00",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "74.40",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "104.16",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1666.56",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

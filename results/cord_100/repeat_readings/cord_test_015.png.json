@@ -1,0 +1,43 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "xxi café",
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Lemon Tea (L)",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "25.000"
+  },
+  {
+   "section": null,
+   "description": "Caramel Small",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "38.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "63.000",
+ "tax_included": null,
+ "amount_paid": "70.000",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred text"
+ ]
+}

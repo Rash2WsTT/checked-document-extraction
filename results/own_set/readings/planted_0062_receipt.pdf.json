@@ -1,0 +1,84 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Larkfield Office Supplies",
+ "document_number": "R-47097",
+ "issue_date": "2026-03-10",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "2",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "14.60"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "6",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "191.40"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "1",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "55.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "3",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "180.00"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "6",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "73.50"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "8",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "145.60"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Sales tax",
+   "rate": "8",
+   "amount": "48.82",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "659.10",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

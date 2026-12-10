@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "INV-5738",
+ "issue_date": "2026-10-06",
+ "due_date": "2026-11-05",
+ "payment_terms": "Payment within 30 days",
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "2",
+   "unit_price": "55.00",
+   "discount": "11.00",
+   "tax_rate": null,
+   "amount": "99.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "8",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "336.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "435.00",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "21.75"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "20.66",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "28.93",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "462.84",
+ "tax_included": null,
+ "amount_paid": "138.85",
+ "balance_due": "324.09",
+ "outside_this_version": []
+}

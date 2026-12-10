@@ -1,0 +1,46 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Mclean-Cochran",
+ "document_number": "INV92194248",
+ "issue_date": "2016-12-15",
+ "due_date": "2010-06-26",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Inside for.",
+   "quantity": "2.00",
+   "unit_price": "61.89",
+   "discount": null,
+   "tax_rate": "0.00",
+   "amount": "123.78"
+  },
+  {
+   "section": null,
+   "description": "Forget for plant.",
+   "quantity": "2.00",
+   "unit_price": "4.11",
+   "discount": null,
+   "tax_rate": "0.00",
+   "amount": "8.22"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [
+  {
+   "label": "DISCOUNT(1.59%)",
+   "amount": "2.1"
+  }
+ ],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "134.64",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

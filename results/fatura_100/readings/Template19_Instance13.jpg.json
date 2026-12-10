@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Yoder LLC",
+ "document_number": "2528-595",
+ "issue_date": "1993-08-13",
+ "due_date": "2003-01-09",
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Actually back like.",
+   "quantity": "2.00",
+   "unit_price": "88.28",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "176.56"
+  },
+  {
+   "section": null,
+   "description": "These billion change.",
+   "quantity": "3.00",
+   "unit_price": "2.46",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "7.38"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

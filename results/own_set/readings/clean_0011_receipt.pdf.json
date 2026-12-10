@@ -1,0 +1,39 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Larkfield Office Supplies",
+ "document_number": "R-57467",
+ "issue_date": "2026-03-30",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "4",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "30.40"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Sales tax",
+   "rate": "8",
+   "amount": "2.25",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "30.40",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

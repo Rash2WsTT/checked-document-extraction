@@ -1,0 +1,48 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Larkfield Office Supplies",
+ "document_number": "R-28415",
+ "issue_date": "2026-03-15",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "7",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "69.65"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "9",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "378.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "471.32",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "447.65",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

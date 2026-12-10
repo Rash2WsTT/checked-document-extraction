@@ -26,6 +26,7 @@ from .schema import Adjustment, ExtractedDocument, LineItem, Section, Tax
 MODEL = "gemini-3.5-flash-lite"            # free tier: 15 requests a minute, 500 a day (read 4 Dec 2026)
 FALLBACK_MODEL = "gemini-3.1-flash-lite"   # has its own 500 a day
 SECONDS_BETWEEN_REQUESTS = 4.5             # keeps under 15 requests a minute
+REQUEST_TIMEOUT = 180                      # seconds one request may take; without a limit a lost connection waits for ever
 KEY_NAME = "GEMINI_API_KEY"
 
 FILE_TYPES = {
@@ -231,6 +232,7 @@ class GeminiReader:
                  pause: float = SECONDS_BETWEEN_REQUESTS, sleep: Callable[[float], None] = time.sleep,
                  clock: Callable[[], float] = time.monotonic):
         self.api_key, self.model, self.pause = api_key, model, pause
+        self.http_options: dict = {}       # only the tests put something here (the address of a stand-in server)
         self._sleep, self._clock = sleep, clock
         self._client = None
         self._last_request: Optional[float] = None
@@ -242,7 +244,11 @@ class GeminiReader:
         """The only place that talks to Google. Returns the model's answer as JSON text."""
         if self._client is None:
             from google import genai       # imported here so the rest of the tool works without it
-            self._client = genai.Client(api_key=self.api_key or load_key())
+            from google.genai import types
+            # Google's library, left to itself, answers a refusal (429) by waiting in silence for as long as
+            # Google's "Retry-After" says, which can be hours. One attempt only: the waiting is done below, in read().
+            options = types.HttpOptions(retry_options=types.HttpRetryOptions(attempts=1), **self.http_options)
+            self._client = genai.Client(api_key=self.api_key or load_key(), http_options=options)
         interaction = self._client.interactions.create(
             model=self.model,
             system_instruction=INSTRUCTIONS,
@@ -253,6 +259,7 @@ class GeminiReader:
             response_format={"type": "text", "mime_type": "application/json", "schema": Reading.model_json_schema()},
             generation_config={"temperature": 0},
             store=False,                   # ask Google not to keep the request for later retrieval
+            timeout=REQUEST_TIMEOUT,       # then it counts as "could not be reached": tried again, and again at the next run
         )
         self.last_usage = _usage_of(interaction)
         return interaction.output_text
@@ -291,7 +298,8 @@ class GeminiReader:
                     if busy > 2:
                         raise DailyLimitReached(
                             "Google is refusing more requests for now. The free daily limit is probably used up; "
-                            "it starts again in the early afternoon, Sri Lanka time."
+                            "it starts again in the early afternoon, Sri Lanka time. "
+                            f"Google's own words: {' '.join(self._safe(error).split())[:300]}"
                         ) from error
                     self._sleep(65)                        # the per-minute limit clears within a minute
                 elif code is None or code >= 500:

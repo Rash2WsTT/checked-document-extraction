@@ -1,0 +1,48 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "R-54244",
+ "issue_date": "2026-04-13",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "10",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "273.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "4",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "98.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Sales tax",
+   "rate": "8",
+   "amount": "27.48",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "371.00",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

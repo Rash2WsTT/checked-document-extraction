@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV38525803",
+ "issue_date": "2013-12-13",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "269966 Share job although instead.",
+   "quantity": "5.00",
+   "unit_price": "97.12",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "485.60"
+  },
+  {
+   "section": null,
+   "description": "241830 Attack again only.",
+   "quantity": "4.00",
+   "unit_price": "78.09",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "312.36"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

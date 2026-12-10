@@ -1,0 +1,50 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Patel-Reid",
+ "document_number": "5661-323",
+ "issue_date": "1997-08-03",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Reach rich no.",
+   "quantity": "1.00",
+   "unit_price": "23.88",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23.88"
+  },
+  {
+   "section": null,
+   "description": "Hard fill degree response.",
+   "quantity": "5.00",
+   "unit_price": "87.84",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "439.20"
+  },
+  {
+   "section": null,
+   "description": "Thus political Republican.",
+   "quantity": "3.00",
+   "unit_price": "91.32",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "273.96"
+  }
+ ],
+ "sections": [],
+ "subtotal": "737.04",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,90 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-9738",
+ "issue_date": "2026-03-23",
+ "due_date": "2026-04-22",
+ "payment_terms": "Payment within 30 days",
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "10",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": "15",
+   "amount": "850.00"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "9",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": "0",
+   "amount": "61.20"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "10",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": "15",
+   "amount": "680.00"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "1",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": "0",
+   "amount": "4.75"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "6",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": "15",
+   "amount": "191.40"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "4",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": "0",
+   "amount": "49.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1845.35",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "15",
+   "amount": "258.21",
+   "withheld": false
+  },
+  {
+   "label": "VAT",
+   "rate": "0",
+   "amount": "0.00",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "2094.56",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

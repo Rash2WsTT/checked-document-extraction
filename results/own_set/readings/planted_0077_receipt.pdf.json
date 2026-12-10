@@ -1,0 +1,39 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Brindle & Moss Hardware",
+ "document_number": "R-89972",
+ "issue_date": "2026-03-01",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "SGD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "8",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "690.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "61.82",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "680.00",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

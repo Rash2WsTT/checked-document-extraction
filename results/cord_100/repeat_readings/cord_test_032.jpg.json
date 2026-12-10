@@ -1,0 +1,35 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "THAI ICED GREEN TEA",
+   "quantity": "1",
+   "unit_price": "24.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "24.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "24.000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "24.000",
+ "tax_included": null,
+ "amount_paid": "50.000",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred text on receipt header",
+  "blurred text at bottom of receipt"
+ ]
+}

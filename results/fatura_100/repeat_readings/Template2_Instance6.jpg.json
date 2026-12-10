@@ -1,0 +1,66 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Barnes, Garcia and Martin",
+ "document_number": "INV92485199",
+ "issue_date": "1999-07-08",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Thing example here.",
+   "quantity": "5.00",
+   "unit_price": "86.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "List couple.",
+   "quantity": "6.00",
+   "unit_price": "66.63",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Court best century dinner.",
+   "quantity": "2.00",
+   "unit_price": "93.87",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Then edge level hand.",
+   "quantity": "5.00",
+   "unit_price": "90.97",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "1475.37",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "7",
+   "amount": "103.28",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1502.92",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

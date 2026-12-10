@@ -1,0 +1,39 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Oakline Electrical",
+ "document_number": "INV-2269",
+ "issue_date": "2026-08-25",
+ "due_date": "2026-09-08",
+ "payment_terms": "14 days",
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "10",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "273.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "273.00",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "15",
+   "amount": "40.95",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "313.95",
+ "tax_included": null,
+ "amount_paid": "94.19",
+ "balance_due": "219.76",
+ "outside_this_version": []
+}

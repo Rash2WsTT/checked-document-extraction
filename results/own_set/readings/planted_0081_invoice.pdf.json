@@ -1,0 +1,86 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "INV-6698",
+ "issue_date": "2026-03-29",
+ "due_date": "2026-04-12",
+ "payment_terms": "Payment within 14 days",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": "Office",
+   "description": "Business cards, 500",
+   "quantity": "6",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "330.00"
+  },
+  {
+   "section": "Office",
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "10",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "273.00"
+  },
+  {
+   "section": "Workshop",
+   "description": "Printer service call",
+   "quantity": "7",
+   "unit_price": "85.00",
+   "discount": "59.50",
+   "tax_rate": null,
+   "amount": "535.50"
+  },
+  {
+   "section": "Workshop",
+   "description": "Hand soap refill, 5 L",
+   "quantity": "4",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.00"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Office",
+   "subtotal": "603.00"
+  },
+  {
+   "name": "Workshop",
+   "subtotal": "584.50"
+  }
+ ],
+ "subtotal": "1287.50",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "9.50"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "59.85",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "83.79",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1340.64",
+ "tax_included": null,
+ "amount_paid": "402.19",
+ "balance_due": "938.45",
+ "outside_this_version": []
+}

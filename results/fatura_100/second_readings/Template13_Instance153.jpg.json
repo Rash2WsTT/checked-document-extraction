@@ -1,0 +1,68 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Fernandez PLC",
+ "document_number": null,
+ "issue_date": "1996-10-20",
+ "due_date": "2009-10-05",
+ "payment_terms": "Please send payment within 8 days of receiving this invoice.",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Administration think.",
+   "quantity": "2.00",
+   "unit_price": "37.64",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "75.28"
+  },
+  {
+   "section": null,
+   "description": "Arrive kind exactly.",
+   "quantity": "3.00",
+   "unit_price": "90.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "272.40"
+  },
+  {
+   "section": null,
+   "description": "Scientist heavy into.",
+   "quantity": "3.00",
+   "unit_price": "7.70",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23.10"
+  },
+  {
+   "section": null,
+   "description": "Expect best social.",
+   "quantity": "3.00",
+   "unit_price": "38.65",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "115.95"
+  },
+  {
+   "section": null,
+   "description": "Family network.",
+   "quantity": "6.00",
+   "unit_price": "5.19",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "31.14"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "522.86",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "6004-484",
+ "issue_date": "1996-06-23",
+ "due_date": "2002-06-02",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Film thought rest.",
+   "quantity": "5.00",
+   "unit_price": "30.69",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "153.45"
+  },
+  {
+   "section": null,
+   "description": "Lawyer Congress.",
+   "quantity": "4.00",
+   "unit_price": "87.71",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "350.84"
+  },
+  {
+   "section": null,
+   "description": "Performance week explain.",
+   "quantity": "4.00",
+   "unit_price": "64.51",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "258.04"
+  },
+  {
+   "section": null,
+   "description": "Scene rest old.",
+   "quantity": "6.00",
+   "unit_price": "65.94",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "395.64"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1157.97",
+ "discounts": [
+  {
+   "label": "DISCOUNT(4.5%)",
+   "amount": "52.11"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "6.06",
+   "amount": "70.20",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1210.80",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

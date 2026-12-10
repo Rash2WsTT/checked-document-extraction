@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Woods-Gibbs",
+ "document_number": "4201-850",
+ "issue_date": "2016-06-04",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Natural science.",
+   "quantity": "5.00",
+   "unit_price": "53.99",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "269.95"
+  },
+  {
+   "section": null,
+   "description": "Expert interview.",
+   "quantity": "6.00",
+   "unit_price": "16.42",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "98.52"
+  }
+ ],
+ "sections": [],
+ "subtotal": "368.47",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "368.78",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

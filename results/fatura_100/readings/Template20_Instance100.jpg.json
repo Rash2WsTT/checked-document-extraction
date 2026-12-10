@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Foster, Wells and Martin",
+ "document_number": "2Y4M9d-441",
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "843505 Raise camera expect.",
+   "quantity": "2.00",
+   "unit_price": "85.08",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "170.16"
+  },
+  {
+   "section": null,
+   "description": "788698 Attack she.",
+   "quantity": "1.00",
+   "unit_price": "36.42",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "36.42"
+  }
+ ],
+ "sections": [],
+ "subtotal": "206.58",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "215.26",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "215.26",
+ "outside_this_version": []
+}

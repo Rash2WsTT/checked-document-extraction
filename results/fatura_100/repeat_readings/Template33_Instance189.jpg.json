@@ -1,0 +1,66 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Duran, Morgan and Lopez",
+ "document_number": "INV84959282",
+ "issue_date": "2003-07-13",
+ "due_date": "2015-10-02",
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Score improve.",
+   "quantity": "3.00",
+   "unit_price": "48.02",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "The.",
+   "quantity": "6.00",
+   "unit_price": "67.31",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Product.",
+   "quantity": "1.00",
+   "unit_price": "89.54",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Year good trial.",
+   "quantity": "3.00",
+   "unit_price": "30.17",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "727.97",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "18",
+   "amount": "131.03",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "755.36",
+ "outside_this_version": []
+}

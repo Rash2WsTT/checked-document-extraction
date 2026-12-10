@@ -1,0 +1,57 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "3Y2M7d-244",
+ "issue_date": "2005-08-26",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Center fine glass career.",
+   "quantity": "1.00",
+   "unit_price": "47.38",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "47.38"
+  },
+  {
+   "section": null,
+   "description": "Responsibility beat.",
+   "quantity": "1.00",
+   "unit_price": "94.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "94.90"
+  },
+  {
+   "section": null,
+   "description": "Four sure just.",
+   "quantity": "3.00",
+   "unit_price": "30.43",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "91.29"
+  }
+ ],
+ "sections": [],
+ "subtotal": "233.57",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "6.49",
+   "amount": "15.15",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "237.77",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

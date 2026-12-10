@@ -1,0 +1,55 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Huff-Bryan",
+ "document_number": null,
+ "issue_date": "2022-07-23",
+ "due_date": "2007-03-22",
+ "payment_terms": "Total payment due in 14 days.",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Exactly garden.",
+   "quantity": "4.00",
+   "unit_price": "51.13",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "204.52"
+  },
+  {
+   "section": null,
+   "description": "Around player discover.",
+   "quantity": "6.00",
+   "unit_price": "80.68",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "484.08"
+  },
+  {
+   "section": null,
+   "description": "Modern moment.",
+   "quantity": "3.00",
+   "unit_price": "10.16",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "30.48"
+  }
+ ],
+ "sections": [],
+ "subtotal": "719.08",
+ "discounts": [
+  {
+   "label": "DISCOUNT(1.11%)",
+   "amount": "7.98"
+  }
+ ],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "720.84",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

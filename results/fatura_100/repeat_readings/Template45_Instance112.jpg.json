@@ -1,0 +1,68 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Patton, Ortiz and Moore",
+ "document_number": "INV/45-86/863",
+ "issue_date": "2017-10-21",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Thing car loss.",
+   "quantity": "4.00",
+   "unit_price": "4.11",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "16.44"
+  },
+  {
+   "section": null,
+   "description": "Discover set who knowledge.",
+   "quantity": "6.00",
+   "unit_price": "15.56",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "93.36"
+  },
+  {
+   "section": null,
+   "description": "Record population.",
+   "quantity": "6.00",
+   "unit_price": "88.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "530.40"
+  },
+  {
+   "section": null,
+   "description": "Race wrong.",
+   "quantity": "6.00",
+   "unit_price": "16.55",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "99.30"
+  },
+  {
+   "section": null,
+   "description": "Speak culture myself.",
+   "quantity": "4.00",
+   "unit_price": "20.73",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "82.92"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "841.11",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

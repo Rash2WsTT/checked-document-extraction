@@ -1,0 +1,39 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Oakline Electrical",
+ "document_number": "INV-1864",
+ "issue_date": "2026-02-03",
+ "due_date": "2026-02-17",
+ "payment_terms": "Net 14",
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "2",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "49.00",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Sales tax",
+   "rate": "8",
+   "amount": "3.92",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "52.92",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

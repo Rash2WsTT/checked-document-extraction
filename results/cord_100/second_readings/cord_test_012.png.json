@@ -1,0 +1,45 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "0571-1854 BLUS WANITA",
+   "quantity": "1",
+   "unit_price": "120000",
+   "discount": "0",
+   "tax_rate": null,
+   "amount": "120000"
+  },
+  {
+   "section": null,
+   "description": "1002-0060 SHOPPING BAG",
+   "quantity": "1",
+   "unit_price": "880",
+   "discount": "100",
+   "tax_rate": null,
+   "amount": "0"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "120000",
+ "tax_included": null,
+ "amount_paid": "120000",
+ "balance_due": null,
+ "outside_this_version": [
+  "handwritten number 27 on the right",
+  "blurred supplier details at the top",
+  "blurred footer details"
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "HWIGH",
+ "document_number": null,
+ "issue_date": "2007-03-22",
+ "due_date": "2016-02-15",
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Data area sort.",
+   "quantity": "4.00",
+   "unit_price": "89.28",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Prepare.",
+   "quantity": "1.00",
+   "unit_price": "77.49",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Marriage lawyer why.",
+   "quantity": "1.00",
+   "unit_price": "85.23",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Consumer accept open.",
+   "quantity": "5.00",
+   "unit_price": "29.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Size allow.",
+   "quantity": "4.00",
+   "unit_price": "88.71",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "1023.68",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "4.89",
+   "amount": "50.03",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1049.45",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "PO Number :05",
+  "Prices listed with $ symbol but totals in EUR"
+ ]
+}

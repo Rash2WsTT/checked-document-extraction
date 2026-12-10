@@ -1,0 +1,81 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "INV-7360",
+ "issue_date": "2026-09-15",
+ "due_date": "2026-10-15",
+ "payment_terms": "Payment within 30 days",
+ "currency": "SGD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "1",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": "20",
+   "amount": "27.30"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "1",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": "0",
+   "amount": "7.60"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "9",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": "20",
+   "amount": "89.55"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "8",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": "0",
+   "amount": "98.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "7",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": "20",
+   "amount": "294.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "616.45",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "82.17",
+   "withheld": false
+  },
+  {
+   "label": "VAT",
+   "rate": "0",
+   "amount": "0.00",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "598.62",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

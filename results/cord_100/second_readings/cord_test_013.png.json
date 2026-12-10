@@ -1,0 +1,51 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "A FUNG",
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "BASO KUAH",
+   "quantity": "1",
+   "unit_price": "43.636",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "43.636"
+  },
+  {
+   "section": null,
+   "description": "A.MINERAL GELAS",
+   "quantity": "1",
+   "unit_price": "3.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "3.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "46.636",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "TAX",
+   "rate": "10.00",
+   "amount": "4.664",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "51.300",
+ "tax_included": null,
+ "amount_paid": "52.000",
+ "balance_due": null,
+ "outside_this_version": [
+  "DFP 46.636",
+  "KEMBALI 700"
+ ]
+}

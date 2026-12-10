@@ -1,0 +1,73 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "TAHU GORENG",
+   "quantity": "1",
+   "unit_price": "28000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "28000"
+  },
+  {
+   "section": null,
+   "description": "CAKWE",
+   "quantity": "1",
+   "unit_price": "17000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "17000"
+  },
+  {
+   "section": null,
+   "description": "PHO TAI CHIN ( R )",
+   "quantity": "1",
+   "unit_price": "63000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "63000"
+  },
+  {
+   "section": null,
+   "description": "TEA",
+   "quantity": "1",
+   "unit_price": "11000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "11000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "119000",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Serv. 7.0%",
+   "amount": "8330"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "PB1",
+   "rate": "10.0",
+   "amount": "12733",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "140063",
+ "tax_included": null,
+ "amount_paid": "140063",
+ "balance_due": null,
+ "outside_this_version": [
+  "Blurred personal information and blurred store name"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "R-92160",
+ "issue_date": "2026-01-29",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "1",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "6.80"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "11",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "134.75"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "7",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "33.25"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "9",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "245.70"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "5",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "300.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "720.50",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service charge 10%",
+   "amount": "72.05"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "Sales tax",
+   "rate": "8",
+   "amount": "63.37",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "792.55",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

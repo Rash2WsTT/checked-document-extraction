@@ -1,0 +1,48 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "Rp",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Kroket",
+   "quantity": "1",
+   "unit_price": "12.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "12.000"
+  },
+  {
+   "section": null,
+   "description": "Arem Arem",
+   "quantity": "2",
+   "unit_price": "12.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "24.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "36.000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Tax",
+   "rate": "10.0",
+   "amount": "3.600",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "39.600",
+ "tax_included": null,
+ "amount_paid": "39.600",
+ "balance_due": null,
+ "outside_this_version": []
+}

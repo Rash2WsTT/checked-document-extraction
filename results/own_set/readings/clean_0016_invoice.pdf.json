@@ -1,0 +1,113 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Saltmarsh Packaging",
+ "document_number": "INV-7176",
+ "issue_date": "2026-09-22",
+ "due_date": "2026-10-06",
+ "payment_terms": "Net 14",
+ "currency": "CAD",
+ "line_items": [
+  {
+   "section": "Goods",
+   "description": "Black toner cartridge",
+   "quantity": "9",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "612.00"
+  },
+  {
+   "section": "Goods",
+   "description": "Hand soap refill, 5 L",
+   "quantity": "9",
+   "unit_price": "12.25",
+   "discount": "11.03",
+   "tax_rate": null,
+   "amount": "99.22"
+  },
+  {
+   "section": "Goods",
+   "description": "Potting compost, 50 L",
+   "quantity": "3",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "29.85"
+  },
+  {
+   "section": "Goods",
+   "description": "Business cards, 500",
+   "quantity": "11",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "605.00"
+  },
+  {
+   "section": "Goods",
+   "description": "Safety gloves, pair",
+   "quantity": "10",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.00"
+  },
+  {
+   "section": "Goods",
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "8",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "480.00"
+  },
+  {
+   "section": "Services",
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "2",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "54.60"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Goods",
+   "subtotal": "1894.07"
+  },
+  {
+   "name": "Services",
+   "subtotal": "54.60"
+  }
+ ],
+ "subtotal": "1948.67",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "97.43"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "92.56",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "129.59",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "2073.39",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

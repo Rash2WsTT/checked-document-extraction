@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-6206",
+ "issue_date": "2026-03-19",
+ "due_date": "2026-05-03",
+ "payment_terms": "Payment within 45 days",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "8",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "680.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "11",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "83.60"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "8",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "440.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "1",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "12",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "504.00"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "10",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "47.50"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1823.10",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "1823.10",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

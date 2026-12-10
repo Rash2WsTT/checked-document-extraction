@@ -1,0 +1,68 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Buchanan and Sons",
+ "document_number": "INV80683377",
+ "issue_date": "2013-03-25",
+ "due_date": null,
+ "payment_terms": "Please send payment within 8 days of receiving this invoice.",
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "It issue.",
+   "quantity": "1.00",
+   "unit_price": "88.51",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "88.51"
+  },
+  {
+   "section": null,
+   "description": "Sign along.",
+   "quantity": "2.00",
+   "unit_price": "53.14",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "106.28"
+  },
+  {
+   "section": null,
+   "description": "Machine want industry.",
+   "quantity": "2.00",
+   "unit_price": "64.11",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "128.22"
+  },
+  {
+   "section": null,
+   "description": "Prove.",
+   "quantity": "6.00",
+   "unit_price": "61.98",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "371.88"
+  },
+  {
+   "section": null,
+   "description": "Across mother lot.",
+   "quantity": "6.00",
+   "unit_price": "68.98",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "413.88"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1108.77",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "1093.34",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

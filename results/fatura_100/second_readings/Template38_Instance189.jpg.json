@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV71085624",
+ "issue_date": "2007-06-14",
+ "due_date": "2012-06-08",
+ "payment_terms": "14 days",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Investment general.",
+   "quantity": "4.00",
+   "unit_price": "43.13",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "172.52"
+  },
+  {
+   "section": null,
+   "description": "Other face.",
+   "quantity": "3.00",
+   "unit_price": "20.64",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "61.92"
+  },
+  {
+   "section": null,
+   "description": "Congress.",
+   "quantity": "6.00",
+   "unit_price": "67.69",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "406.14"
+  },
+  {
+   "section": null,
+   "description": "Threat theory option.",
+   "quantity": "6.00",
+   "unit_price": "18.16",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "108.96"
+  }
+ ],
+ "sections": [],
+ "subtotal": "749.54",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "754.08",
+ "outside_this_version": []
+}

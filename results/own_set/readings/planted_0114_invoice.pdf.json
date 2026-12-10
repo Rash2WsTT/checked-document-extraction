@@ -1,0 +1,48 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Brindle & Moss Hardware",
+ "document_number": "INV-4466",
+ "issue_date": "2026-08-27",
+ "due_date": "2026-09-10",
+ "payment_terms": "Payment within 14 days",
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "10",
+   "unit_price": "85.00",
+   "discount": "85.00",
+   "tax_rate": null,
+   "amount": "765.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "6",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "252.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1018.00",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "50.85",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1067.85",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

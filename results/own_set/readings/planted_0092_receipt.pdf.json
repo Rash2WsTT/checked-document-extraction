@@ -1,0 +1,39 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "R-17482",
+ "issue_date": "2026-01-23",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "CAD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "3",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "64.60"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "9.10",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "54.60",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

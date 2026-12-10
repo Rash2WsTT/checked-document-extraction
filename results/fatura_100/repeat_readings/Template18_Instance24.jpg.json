@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "SIMPDEHV",
+ "document_number": "5Y7M9d-503",
+ "issue_date": "2008-10-22",
+ "due_date": "1997-09-01",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Class year.",
+   "quantity": "3.00",
+   "unit_price": "75.59",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Suggest good then own.",
+   "quantity": "4.00",
+   "unit_price": "96.21",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "611.61",
+ "discounts": [
+  {
+   "label": "DISCOUNT(1.86%)",
+   "amount": "11.38"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "5.54",
+   "amount": "33.91",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "615.73",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "615.73",
+ "outside_this_version": []
+}

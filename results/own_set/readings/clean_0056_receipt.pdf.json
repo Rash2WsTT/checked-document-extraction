@@ -1,0 +1,48 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "R-51017",
+ "issue_date": "2026-03-24",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "1",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "9.95"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "8",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "196.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "34.33",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "205.95",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

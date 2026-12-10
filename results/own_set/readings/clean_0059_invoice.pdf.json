@@ -1,0 +1,45 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "INV-8823",
+ "issue_date": "2026-07-18",
+ "due_date": "2026-08-17",
+ "payment_terms": "30 days",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "6",
+   "unit_price": "68.00",
+   "discount": "40.80",
+   "tax_rate": null,
+   "amount": "367.20"
+  }
+ ],
+ "sections": [],
+ "subtotal": "367.20",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "18.36",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "25.70",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "411.26",
+ "tax_included": null,
+ "amount_paid": "123.38",
+ "balance_due": "287.88",
+ "outside_this_version": []
+}

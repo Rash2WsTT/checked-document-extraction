@@ -1,0 +1,107 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Saltmarsh Packaging",
+ "document_number": "INV-4408",
+ "issue_date": "2026-02-07",
+ "due_date": "2026-02-21",
+ "payment_terms": "Payment within 14 days",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": "Materials",
+   "description": "Coffee beans, 1 kg",
+   "quantity": "2",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "32.80"
+  },
+  {
+   "section": "Materials",
+   "description": "Desk lamp, LED",
+   "quantity": "7",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "223.30"
+  },
+  {
+   "section": "Materials",
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "10",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "76.00"
+  },
+  {
+   "section": "Materials",
+   "description": "Business cards, 500",
+   "quantity": "5",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "275.00"
+  },
+  {
+   "section": "Materials",
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "6",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "147.00"
+  },
+  {
+   "section": "Materials",
+   "description": "Black toner cartridge",
+   "quantity": "5",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "340.00"
+  },
+  {
+   "section": "Labour",
+   "description": "Cable ties, pack of 100",
+   "quantity": "3",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "14.25"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Materials",
+   "subtotal": "1094.10"
+  },
+  {
+   "name": "Labour",
+   "subtotal": "14.25"
+  }
+ ],
+ "subtotal": "1108.35",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "55.42"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "210.59",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1263.52",
+ "tax_included": null,
+ "amount_paid": "379.06",
+ "balance_due": "1334.46",
+ "outside_this_version": []
+}

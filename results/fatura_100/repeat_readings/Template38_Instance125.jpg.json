@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV07704905",
+ "issue_date": "2016-11-29",
+ "due_date": "1995-11-13",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Themselves financial position.",
+   "quantity": "5.00",
+   "unit_price": "21.43",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "107.15"
+  },
+  {
+   "section": null,
+   "description": "Population staff language.",
+   "quantity": "6.00",
+   "unit_price": "89.18",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "535.08"
+  },
+  {
+   "section": null,
+   "description": "Reason sea pretty.",
+   "quantity": "5.00",
+   "unit_price": "10.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "51.00"
+  },
+  {
+   "section": null,
+   "description": "Successful that.",
+   "quantity": "2.00",
+   "unit_price": "2.48",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "4.96"
+  }
+ ],
+ "sections": [],
+ "subtotal": "698.19",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "722.80",
+ "outside_this_version": []
+}

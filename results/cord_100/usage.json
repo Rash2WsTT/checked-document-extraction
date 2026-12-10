@@ -1,0 +1,2397 @@
+[
+ {
+  "file": "cord_test_085.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1871,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1064
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1871,
+   "total_output_tokens": 1009,
+   "total_thought_tokens": 0,
+   "total_tokens": 2880,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_085.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 390
+    },
+    {
+     "modality": "image",
+     "tokens": 515
+    }
+   ],
+   "initial_input_tokens": 1871,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1064
+    }
+   ],
+   "total_cached_tokens": 905,
+   "total_input_tokens": 1871,
+   "total_output_tokens": 1009,
+   "total_thought_tokens": 0,
+   "total_tokens": 2880,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_085.png",
+  "model": "gemini-3.1-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1871,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1064
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1871,
+   "total_output_tokens": 1043,
+   "total_thought_tokens": 0,
+   "total_tokens": 2914,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_058.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1100
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 402,
+   "total_thought_tokens": 0,
+   "total_tokens": 2309,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_058.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 387
+    },
+    {
+     "modality": "image",
+     "tokens": 528
+    }
+   ],
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1100
+    }
+   ],
+   "total_cached_tokens": 915,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 379,
+   "total_thought_tokens": 0,
+   "total_tokens": 2286,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_059.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1871,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1064
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1871,
+   "total_output_tokens": 888,
+   "total_thought_tokens": 0,
+   "total_tokens": 2759,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_059.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 390
+    },
+    {
+     "modality": "image",
+     "tokens": 515
+    }
+   ],
+   "initial_input_tokens": 1871,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1064
+    }
+   ],
+   "total_cached_tokens": 905,
+   "total_input_tokens": 1871,
+   "total_output_tokens": 902,
+   "total_thought_tokens": 0,
+   "total_tokens": 2773,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_060.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1100
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 388,
+   "total_thought_tokens": 0,
+   "total_tokens": 2295,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_060.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 387
+    },
+    {
+     "modality": "image",
+     "tokens": 528
+    }
+   ],
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1100
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 915,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 376,
+   "total_thought_tokens": 0,
+   "total_tokens": 2283,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_061.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 661,
+   "total_thought_tokens": 0,
+   "total_tokens": 2548,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_061.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 651,
+   "total_thought_tokens": 0,
+   "total_tokens": 2538,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_062.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 359,
+   "total_thought_tokens": 0,
+   "total_tokens": 2246,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_062.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 357,
+   "total_thought_tokens": 0,
+   "total_tokens": 2244,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_063.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1899,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1092
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1899,
+   "total_output_tokens": 445,
+   "total_thought_tokens": 0,
+   "total_tokens": 2344,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_063.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 388
+    },
+    {
+     "modality": "image",
+     "tokens": 525
+    }
+   ],
+   "initial_input_tokens": 1899,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1092
+    }
+   ],
+   "total_cached_tokens": 913,
+   "total_input_tokens": 1899,
+   "total_output_tokens": 367,
+   "total_thought_tokens": 0,
+   "total_tokens": 2266,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_064.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 273,
+   "total_thought_tokens": 0,
+   "total_tokens": 2160,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_064.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 275,
+   "total_thought_tokens": 0,
+   "total_tokens": 2162,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_065.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1100
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 332,
+   "total_thought_tokens": 0,
+   "total_tokens": 2239,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_065.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 387
+    },
+    {
+     "modality": "image",
+     "tokens": 528
+    }
+   ],
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1100
+    }
+   ],
+   "total_cached_tokens": 915,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 326,
+   "total_thought_tokens": 0,
+   "total_tokens": 2233,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_066.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 383,
+   "total_thought_tokens": 0,
+   "total_tokens": 2270,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_066.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 383,
+   "total_thought_tokens": 0,
+   "total_tokens": 2270,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_067.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 291,
+   "total_thought_tokens": 0,
+   "total_tokens": 2178,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_067.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 283,
+   "total_thought_tokens": 0,
+   "total_tokens": 2170,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_068.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 260,
+   "total_thought_tokens": 0,
+   "total_tokens": 2147,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_068.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 271,
+   "total_thought_tokens": 0,
+   "total_tokens": 2158,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_069.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 387
+    },
+    {
+     "modality": "image",
+     "tokens": 528
+    }
+   ],
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1100
+    }
+   ],
+   "total_cached_tokens": 915,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 432,
+   "total_thought_tokens": 0,
+   "total_tokens": 2339,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_069.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 387
+    },
+    {
+     "modality": "image",
+     "tokens": 528
+    }
+   ],
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1100
+    }
+   ],
+   "total_cached_tokens": 915,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 436,
+   "total_thought_tokens": 0,
+   "total_tokens": 2343,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_070.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 390
+    },
+    {
+     "modality": "image",
+     "tokens": 515
+    }
+   ],
+   "initial_input_tokens": 1871,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1064
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 905,
+   "total_input_tokens": 1871,
+   "total_output_tokens": 1030,
+   "total_thought_tokens": 0,
+   "total_tokens": 2901,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_070.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 390
+    },
+    {
+     "modality": "image",
+     "tokens": 515
+    }
+   ],
+   "initial_input_tokens": 1871,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1064
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 905,
+   "total_input_tokens": 1871,
+   "total_output_tokens": 974,
+   "total_thought_tokens": 0,
+   "total_tokens": 2845,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_071.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 267,
+   "total_thought_tokens": 0,
+   "total_tokens": 2154,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_071.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 261,
+   "total_thought_tokens": 0,
+   "total_tokens": 2148,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_072.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 319,
+   "total_thought_tokens": 0,
+   "total_tokens": 2206,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_072.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 319,
+   "total_thought_tokens": 0,
+   "total_tokens": 2206,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_073.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 353,
+   "total_thought_tokens": 0,
+   "total_tokens": 2240,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_073.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 359,
+   "total_thought_tokens": 0,
+   "total_tokens": 2246,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_074.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1100
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 762,
+   "total_thought_tokens": 0,
+   "total_tokens": 2669,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_074.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 387
+    },
+    {
+     "modality": "image",
+     "tokens": 528
+    }
+   ],
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1100
+    }
+   ],
+   "total_cached_tokens": 915,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 656,
+   "total_thought_tokens": 0,
+   "total_tokens": 2563,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_075.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 664,
+   "total_thought_tokens": 0,
+   "total_tokens": 2551,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_075.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 673,
+   "total_thought_tokens": 0,
+   "total_tokens": 2560,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_076.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 461,
+   "total_thought_tokens": 0,
+   "total_tokens": 2348,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_076.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 461,
+   "total_thought_tokens": 0,
+   "total_tokens": 2348,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_077.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1100
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 288,
+   "total_thought_tokens": 0,
+   "total_tokens": 2195,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_077.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1100
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 295,
+   "total_thought_tokens": 0,
+   "total_tokens": 2202,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_078.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1100
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 365,
+   "total_thought_tokens": 0,
+   "total_tokens": 2272,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_078.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 387
+    },
+    {
+     "modality": "image",
+     "tokens": 528
+    }
+   ],
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1100
+    }
+   ],
+   "total_cached_tokens": 915,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 353,
+   "total_thought_tokens": 0,
+   "total_tokens": 2260,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_079.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 352,
+   "total_thought_tokens": 0,
+   "total_tokens": 2239,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_079.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 360,
+   "total_thought_tokens": 0,
+   "total_tokens": 2247,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_080.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 262,
+   "total_thought_tokens": 0,
+   "total_tokens": 2149,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_080.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 287,
+   "total_thought_tokens": 0,
+   "total_tokens": 2174,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_081.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1100
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 422,
+   "total_thought_tokens": 0,
+   "total_tokens": 2329,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_081.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 387
+    },
+    {
+     "modality": "image",
+     "tokens": 528
+    }
+   ],
+   "initial_input_tokens": 1907,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1100
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 915,
+   "total_input_tokens": 1907,
+   "total_output_tokens": 422,
+   "total_thought_tokens": 0,
+   "total_tokens": 2329,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_082.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 442,
+   "total_thought_tokens": 0,
+   "total_tokens": 2329,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_082.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 445,
+   "total_thought_tokens": 0,
+   "total_tokens": 2332,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_083.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 318,
+   "total_thought_tokens": 0,
+   "total_tokens": 2205,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_083.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 336,
+   "total_thought_tokens": 0,
+   "total_tokens": 2223,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_084.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1911,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1104
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1911,
+   "total_output_tokens": 403,
+   "total_thought_tokens": 0,
+   "total_tokens": 2314,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_084.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 387
+    },
+    {
+     "modality": "image",
+     "tokens": 529
+    }
+   ],
+   "initial_input_tokens": 1911,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1104
+    }
+   ],
+   "total_cached_tokens": 916,
+   "total_input_tokens": 1911,
+   "total_output_tokens": 388,
+   "total_thought_tokens": 0,
+   "total_tokens": 2299,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_086.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 326,
+   "total_thought_tokens": 0,
+   "total_tokens": 2213,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_086.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 326,
+   "total_thought_tokens": 0,
+   "total_tokens": 2213,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_087.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 325,
+   "total_thought_tokens": 0,
+   "total_tokens": 2212,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_087.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 309,
+   "total_thought_tokens": 0,
+   "total_tokens": 2196,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_088.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 349,
+   "total_thought_tokens": 0,
+   "total_tokens": 2236,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_088.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 349,
+   "total_thought_tokens": 0,
+   "total_tokens": 2236,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_089.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 342,
+   "total_thought_tokens": 0,
+   "total_tokens": 2229,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_089.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 318,
+   "total_thought_tokens": 0,
+   "total_tokens": 2205,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_090.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1871,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1064
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1871,
+   "total_output_tokens": 305,
+   "total_thought_tokens": 0,
+   "total_tokens": 2176,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_090.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 390
+    },
+    {
+     "modality": "image",
+     "tokens": 515
+    }
+   ],
+   "initial_input_tokens": 1871,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1064
+    }
+   ],
+   "total_cached_tokens": 905,
+   "total_input_tokens": 1871,
+   "total_output_tokens": 305,
+   "total_thought_tokens": 0,
+   "total_tokens": 2176,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_091.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 363,
+   "total_thought_tokens": 0,
+   "total_tokens": 2250,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_091.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 363,
+   "total_thought_tokens": 0,
+   "total_tokens": 2250,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_092.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 288,
+   "total_thought_tokens": 0,
+   "total_tokens": 2175,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_092.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 290,
+   "total_thought_tokens": 0,
+   "total_tokens": 2177,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_093.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 329,
+   "total_thought_tokens": 0,
+   "total_tokens": 2216,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_093.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 338,
+   "total_thought_tokens": 0,
+   "total_tokens": 2225,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_094.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 595,
+   "total_thought_tokens": 0,
+   "total_tokens": 2482,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_094.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 591,
+   "total_thought_tokens": 0,
+   "total_tokens": 2478,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_095.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 412,
+   "total_thought_tokens": 0,
+   "total_tokens": 2299,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_095.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 393,
+   "total_thought_tokens": 0,
+   "total_tokens": 2280,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_096.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 346,
+   "total_thought_tokens": 0,
+   "total_tokens": 2233,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_096.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1080
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 346,
+   "total_thought_tokens": 0,
+   "total_tokens": 2233,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_097.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1909,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1102
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1909,
+   "total_output_tokens": 411,
+   "total_thought_tokens": 0,
+   "total_tokens": 2320,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_097.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 387
+    },
+    {
+     "modality": "image",
+     "tokens": 529
+    }
+   ],
+   "initial_input_tokens": 1909,
+   "input_tokens_by_modality": [
+    {
+     "modality": "image",
+     "tokens": 1102
+    },
+    {
+     "modality": "text",
+     "tokens": 807
+    }
+   ],
+   "total_cached_tokens": 916,
+   "total_input_tokens": 1909,
+   "total_output_tokens": 418,
+   "total_thought_tokens": 0,
+   "total_tokens": 2327,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_098.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1896,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1089
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1896,
+   "total_output_tokens": 505,
+   "total_thought_tokens": 0,
+   "total_tokens": 2401,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_098.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 388
+    },
+    {
+     "modality": "image",
+     "tokens": 524
+    }
+   ],
+   "initial_input_tokens": 1896,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1089
+    }
+   ],
+   "total_cached_tokens": 912,
+   "total_input_tokens": 1896,
+   "total_output_tokens": 500,
+   "total_thought_tokens": 0,
+   "total_tokens": 2396,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_099.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 0,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 845,
+   "total_thought_tokens": 0,
+   "total_tokens": 2732,
+   "total_tool_use_tokens": 0
+  }
+ },
+ {
+  "file": "cord_test_099.png",
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+   "cached_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 389
+    },
+    {
+     "modality": "image",
+     "tokens": 521
+    }
+   ],
+   "initial_input_tokens": 1887,
+   "input_tokens_by_modality": [
+    {
+     "modality": "text",
+     "tokens": 807
+    },
+    {
+     "modality": "image",
+     "tokens": 1080
+    }
+   ],
+   "total_cached_tokens": 910,
+   "total_input_tokens": 1887,
+   "total_output_tokens": 869,
+   "total_thought_tokens": 0,
+   "total_tokens": 2756,
+   "total_tool_use_tokens": 0
+  }
+ }
+]

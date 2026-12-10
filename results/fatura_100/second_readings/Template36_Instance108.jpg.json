@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV/84-28/216",
+ "issue_date": "2007-09-15",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Purpose attention condition.",
+   "quantity": "4.00",
+   "unit_price": "64.03",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "256.12"
+  },
+  {
+   "section": null,
+   "description": "Nature military edge expert.",
+   "quantity": "2.00",
+   "unit_price": "13.12",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "26.24"
+  }
+ ],
+ "sections": [],
+ "subtotal": "282.36",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "291.73",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "291.73",
+ "outside_this_version": []
+}

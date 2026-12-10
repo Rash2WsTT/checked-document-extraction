@@ -1,0 +1,65 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "BLACK PEPPER MEATBALL PAS",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "79000"
+  },
+  {
+   "section": null,
+   "description": "TRUFFLE CREAM",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "77000"
+  },
+  {
+   "section": null,
+   "description": "EARL GREY MILK TEA",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "59000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "215000",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service Charge",
+   "amount": "12900"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "TAX",
+   "rate": "10",
+   "amount": "22790",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "250690",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred header and footer information",
+  "partially covered by a metal clip"
+ ]
+}

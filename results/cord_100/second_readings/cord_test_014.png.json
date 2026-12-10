@@ -1,0 +1,96 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "RedVelvet Cheese Slc",
+   "quantity": "1",
+   "unit_price": "38000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "38000"
+  },
+  {
+   "section": null,
+   "description": "Chicken Baked Rice",
+   "quantity": "1",
+   "unit_price": "55000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "55000"
+  },
+  {
+   "section": null,
+   "description": "Fish n Chips",
+   "quantity": "1",
+   "unit_price": "65000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "65000"
+  },
+  {
+   "section": null,
+   "description": "Mushroom Soup",
+   "quantity": "1",
+   "unit_price": "35000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "35000"
+  },
+  {
+   "section": null,
+   "description": "Chamomile",
+   "quantity": "1",
+   "unit_price": "25000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "25000"
+  },
+  {
+   "section": null,
+   "description": "Iced Tea",
+   "quantity": "1",
+   "unit_price": "20000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "20000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "238000",
+ "discounts": [
+  {
+   "label": "Coupon",
+   "amount": "100000"
+  }
+ ],
+ "charges": [
+  {
+   "label": "Service",
+   "amount": "17850"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "PB1",
+   "rate": null,
+   "amount": "25585",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "281435",
+ "tax_included": null,
+ "amount_paid": "200000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Change amount 18,565"
+ ]
+}

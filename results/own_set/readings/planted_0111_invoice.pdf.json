@@ -1,0 +1,111 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-4170",
+ "issue_date": "2026-10-16",
+ "due_date": "2026-11-30",
+ "payment_terms": "Payment within 45 days",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": "Office",
+   "description": "Wall paint, 10 L",
+   "quantity": "5",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "210.00"
+  },
+  {
+   "section": "Office",
+   "description": "Safety gloves, pair",
+   "quantity": "10",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.00"
+  },
+  {
+   "section": "Office",
+   "description": "Desk lamp, LED",
+   "quantity": "8",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "255.20"
+  },
+  {
+   "section": "Office",
+   "description": "Coffee beans, 1 kg",
+   "quantity": "4",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "65.60"
+  },
+  {
+   "section": "Office",
+   "description": "Potting compost, 50 L",
+   "quantity": "2",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "19.90"
+  },
+  {
+   "section": "Workshop",
+   "description": "Printer service call",
+   "quantity": "1",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "85.00"
+  },
+  {
+   "section": "Workshop",
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "9",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.40"
+  },
+  {
+   "section": "Workshop",
+   "description": "Cable ties, pack of 100",
+   "quantity": "6",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "28.50"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Office",
+   "subtotal": "618.70"
+  },
+  {
+   "name": "Workshop",
+   "subtotal": "181.90"
+  }
+ ],
+ "subtotal": "800.70",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "160.12",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "960.72",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

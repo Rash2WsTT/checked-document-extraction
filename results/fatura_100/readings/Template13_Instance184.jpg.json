@@ -1,0 +1,50 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Fernandez PLC",
+ "document_number": null,
+ "issue_date": "2014-11-26",
+ "due_date": "2005-10-19",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Task card what.",
+   "quantity": "1.00",
+   "unit_price": "26.98",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "26.98"
+  },
+  {
+   "section": null,
+   "description": "Material not civil.",
+   "quantity": "4.00",
+   "unit_price": "53.89",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "215.56"
+  },
+  {
+   "section": null,
+   "description": "Test determine fight political.",
+   "quantity": "6.00",
+   "unit_price": "85.35",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "512.10"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "763.61",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

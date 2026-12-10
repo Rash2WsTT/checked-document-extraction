@@ -1,0 +1,57 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Bailey Group",
+ "document_number": "1Y1M9d-452",
+ "issue_date": "1998-01-12",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "270869 Paper time.",
+   "quantity": "6.00",
+   "unit_price": "90.53",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "543.18"
+  },
+  {
+   "section": null,
+   "description": "237688 Player beautiful her.",
+   "quantity": "4.00",
+   "unit_price": "16.96",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "67.84"
+  },
+  {
+   "section": null,
+   "description": "052645 Media different.",
+   "quantity": "2.00",
+   "unit_price": "34.01",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.02"
+  }
+ ],
+ "sections": [],
+ "subtotal": "679.04",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "5.32",
+   "amount": "36.13",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "706.95",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "706.95",
+ "outside_this_version": []
+}

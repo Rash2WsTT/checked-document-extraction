@@ -1,0 +1,86 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "INV-4314",
+ "issue_date": "2026-01-10",
+ "due_date": "2026-01-24",
+ "payment_terms": "14 days",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "10",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "5",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "340.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "10",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "550.00"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "5",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "425.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "5",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.75"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1432.75",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "24.00"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "71.64",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "100.29",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1628.68",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

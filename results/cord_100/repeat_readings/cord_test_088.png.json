@@ -1,0 +1,41 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Auntie Anne's",
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "STIX ECLAIRS",
+   "quantity": "1",
+   "unit_price": "19000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "19000"
+  },
+  {
+   "section": null,
+   "description": "ALMOND CREAM CHEESE",
+   "quantity": "1",
+   "unit_price": "28000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "28000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "47000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "47000",
+ "tax_included": null,
+ "amount_paid": "47000",
+ "balance_due": null,
+ "outside_this_version": []
+}

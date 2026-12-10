@@ -1,0 +1,122 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "UDANG RE 216,000 =*LARGE*==",
+   "quantity": "2",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "432000"
+  },
+  {
+   "section": null,
+   "description": "AYM GR JUN NJAN 108,000 =*MEDIUM*=",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "108000"
+  },
+  {
+   "section": null,
+   "description": "SAPO TH SEAFOOD 172,000 =*LARGE*==",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "172000"
+  },
+  {
+   "section": null,
+   "description": "POCAI 3 111,000 =*MEDIUM*=",
+   "quantity": "2",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "222000"
+  },
+  {
+   "section": null,
+   "description": "GURAME FILLET M 163,000 ASAM MANIS",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "163000"
+  },
+  {
+   "section": null,
+   "description": "BIHUN GORENG JJ 116,000 =*LARGE*==",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "116000"
+  },
+  {
+   "section": null,
+   "description": "ICED TEA",
+   "quantity": "5",
+   "unit_price": "12000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "60000"
+  },
+  {
+   "section": null,
+   "description": "NASI PUTIH",
+   "quantity": "7",
+   "unit_price": "10000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "70000"
+  }
+ ],
+ "sections": [
+  {
+   "name": "FOOD",
+   "subtotal": "1213000"
+  },
+  {
+   "name": "BEVERAGES",
+   "subtotal": "60000"
+  },
+  {
+   "name": "OTHERS",
+   "subtotal": "70000"
+  }
+ ],
+ "subtotal": "1343000",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "SERVICE CHARGE",
+   "amount": "80580"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "Tax",
+   "rate": "10",
+   "amount": "142358",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1565938",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier header is blurred out"
+ ]
+}

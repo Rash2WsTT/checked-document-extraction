@@ -1,0 +1,99 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Brindle & Moss Hardware",
+ "document_number": "INV-3341",
+ "issue_date": "2026-04-28",
+ "due_date": "2026-05-28",
+ "payment_terms": "Net 30",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "11",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "605.00"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "11",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": "5",
+   "amount": "935.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "9",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "68.40"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "11",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": "5",
+   "amount": "180.40"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "4",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "27.20"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "10",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": "5",
+   "amount": "99.50"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "1",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": "10",
+   "amount": "27.30"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1942.80",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "10",
+   "amount": "81.79",
+   "withheld": false
+  },
+  {
+   "label": "VAT",
+   "rate": "5",
+   "amount": "60.75",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "2076.34",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

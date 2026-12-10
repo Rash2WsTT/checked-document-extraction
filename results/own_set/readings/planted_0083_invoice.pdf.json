@@ -1,0 +1,39 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": true,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "CN-7831",
+ "issue_date": "2026-10-21",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "8",
+   "unit_price": "-27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "-218.30"
+  }
+ ],
+ "sections": [],
+ "subtotal": "-218.40",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "-43.68",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "-262.08",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

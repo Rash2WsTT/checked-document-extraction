@@ -1,0 +1,49 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "CGV CINEMAS",
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "-TICKET CP",
+   "quantity": "2",
+   "unit_price": "60.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "60.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "60.000",
+ "discounts": [
+  {
+   "label": "TOTAL DISC $",
+   "amount": "60.000"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "TAX",
+   "rate": null,
+   "amount": "5.455",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "60.000",
+ "tax_included": null,
+ "amount_paid": "60.000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Blurred text in header",
+  "Blurred text in line item quantity",
+  "Blurred text in total line",
+  "Blurred text in payment line"
+ ]
+}

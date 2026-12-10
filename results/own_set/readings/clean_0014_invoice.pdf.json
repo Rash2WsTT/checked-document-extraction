@@ -1,0 +1,99 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Saltmarsh Packaging",
+ "document_number": "INV-5572",
+ "issue_date": "2026-09-14",
+ "due_date": "2026-09-28",
+ "payment_terms": "14 days",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "3",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "54.60"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "12",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "816.00"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "1",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "27.30"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "1",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "4.75"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "6",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "252.00"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "8",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "54.40"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "7",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "69.65"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1278.70",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "63.94",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "89.51",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1432.15",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

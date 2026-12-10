@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "27",
+ "issue_date": "2006-01-03",
+ "due_date": "1997-08-12",
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Eye find member.",
+   "quantity": "1.00",
+   "unit_price": "10.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "10.25"
+  },
+  {
+   "section": null,
+   "description": "Sure happy though.",
+   "quantity": "4.00",
+   "unit_price": "80.94",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "323.76"
+  },
+  {
+   "section": null,
+   "description": "Why would media.",
+   "quantity": "1.00",
+   "unit_price": "67.04",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "67.04"
+  },
+  {
+   "section": null,
+   "description": "Its body.",
+   "quantity": "3.00",
+   "unit_price": "3.85",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "11.55"
+  }
+ ],
+ "sections": [],
+ "subtotal": "412.60",
+ "discounts": [
+  {
+   "label": "DISCOUNT(4.76%)",
+   "amount": "19.64"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "6.92",
+   "amount": "28.54",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "431.11",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

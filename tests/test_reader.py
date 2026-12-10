@@ -195,3 +195,117 @@ def test_report_counts_documents_marked_ok_although_a_value_is_wrong(tmp_path):
     text = report(results, tmp_path / "truth.json")
     assert "(silent mistakes): 1 of 4 marked OK" in text
     assert "Marked OK although a value was read wrongly (1):\n  " + samples[0].file_name in text
+
+
+def test_a_request_has_a_time_limit_and_a_lost_connection_does_not_stop_the_run(samples, tmp_path):
+    from checked_extraction import reader as reader_module
+
+    folder, truths, made = samples
+    asked = {}
+
+    class Interactions:
+        def create(self, **request):
+            asked.update(request)
+            raise TimeoutError("timed out")
+
+    class Client:
+        interactions = Interactions()
+
+    slept = []
+    real = reader_module.GeminiReader(api_key="not-a-real-key", sleep=slept.append, clock=lambda: 0.0)
+    real._client = Client()
+    with pytest.raises(ReadingFailed, match="could not be reached"):
+        real.read(folder / made[0].file_name)
+    assert asked["timeout"] == reader_module.REQUEST_TIMEOUT == 180
+    assert real.requests_made == 3                           # tried three times, then given up for this run
+
+    first = sorted(truths)[0]
+    lost = FakeReader(truths, fail=[TimeoutError("timed out")] * 3)
+    results, waiting = run(folder, tmp_path / "out", lost)
+    by = {r.file_name: r for r in results}
+    assert not waiting and [f.code for f in by[first].flags] == ["not_read"]
+    assert not (tmp_path / "out" / "readings" / (first + ".json")).exists()     # nothing saved for it
+    again = FakeReader(truths)
+    results, _ = run(folder, tmp_path / "out", again)
+    assert again.requests_made == 1                          # the next run reads only the one that was lost
+    assert "not_read" not in [f.code for r in results for f in r.flags]
+
+
+def stand_in_server(answer):
+    """A server on this computer that stands where Google's would. Returns (address, stop)."""
+    import http.server
+    import threading
+
+    class Handler(http.server.BaseHTTPRequestHandler):
+        def do_POST(self):
+            self.rfile.read(int(self.headers.get("content-length", 0)))
+            answer(self)
+
+        def log_message(self, *args):
+            pass
+
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    server.daemon_threads = True
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    return f"http://127.0.0.1:{server.server_address[1]}", server.shutdown
+
+
+def real_reader(address, monkeypatch, slept):
+    from checked_extraction.reader import GeminiReader
+
+    for name in ("HTTPS_PROXY", "HTTP_PROXY", "ALL_PROXY", "https_proxy", "http_proxy", "all_proxy"):
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setenv("NO_PROXY", "127.0.0.1,localhost")
+    reader = GeminiReader(api_key="not-a-real-key", pause=0, sleep=slept.append)
+    reader.http_options = {"base_url": address}
+    return reader
+
+
+def test_a_refusal_from_google_stops_the_run_at_once_instead_of_waiting_in_silence(samples, monkeypatch):
+    """9 and 10 Dec 2026: Google answered 429 with Retry-After, and Google's library slept on it for over half an hour."""
+    pytest.importorskip("google.genai")
+    import time
+
+    folder, truths, made = samples
+
+    def refuse(handler):
+        body = b'{"error":{"code":429,"message":"Quota exceeded for this model.","status":"RESOURCE_EXHAUSTED"}}'
+        handler.send_response(429)
+        handler.send_header("Content-Type", "application/json")
+        handler.send_header("Retry-After", "3600")                     # "come back in an hour"
+        handler.send_header("Content-Length", str(len(body)))
+        handler.end_headers()
+        handler.wfile.write(body)
+
+    address, stop = stand_in_server(refuse)
+    slept = []
+    try:
+        reader = real_reader(address, monkeypatch, slept)
+        started = time.monotonic()
+        with pytest.raises(DailyLimitReached, match="Google's own words") as caught:
+            reader.read(folder / made[0].file_name)
+        assert time.monotonic() - started < 30                             # not an hour
+        assert reader.requests_made == 3 and slept == [65, 65]            # the tool's own two waits, then a clean stop
+        assert "not-a-real-key" not in str(caught.value)
+    finally:
+        stop()
+
+
+def test_a_server_that_never_answers_is_given_up_after_the_time_limit(samples, monkeypatch):
+    pytest.importorskip("google.genai")
+    import time
+
+    from checked_extraction import reader as reader_module
+
+    folder, truths, made = samples
+    address, stop = stand_in_server(lambda handler: time.sleep(20))
+    monkeypatch.setattr(reader_module, "REQUEST_TIMEOUT", 2)
+    slept = []
+    try:
+        reader = real_reader(address, monkeypatch, slept)
+        started = time.monotonic()
+        with pytest.raises(ReadingFailed, match="could not be reached"):
+            reader.read(folder / made[0].file_name)
+        assert time.monotonic() - started < 15 and reader.requests_made == 3 and slept == [10, 10]
+    finally:
+        stop()

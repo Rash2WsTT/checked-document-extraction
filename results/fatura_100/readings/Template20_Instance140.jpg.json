@@ -1,0 +1,68 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Foster, Wells and Martin",
+ "document_number": "2Y2M1d-619",
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Hotel every.",
+   "quantity": "2.00",
+   "unit_price": "74.06",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "148.12"
+  },
+  {
+   "section": null,
+   "description": "Relationship natural.",
+   "quantity": "6.00",
+   "unit_price": "73.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "439.80"
+  },
+  {
+   "section": null,
+   "description": "Usually ability.",
+   "quantity": "3.00",
+   "unit_price": "54.22",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "162.66"
+  },
+  {
+   "section": null,
+   "description": "Board beat different financial.",
+   "quantity": "4.00",
+   "unit_price": "25.99",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "103.96"
+  },
+  {
+   "section": null,
+   "description": "Region tough.",
+   "quantity": "5.00",
+   "unit_price": "43.91",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "219.55"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1074.09",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "1114.99",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "1114.99",
+ "outside_this_version": []
+}

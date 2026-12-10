@@ -1,0 +1,62 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV80363237",
+ "issue_date": "2004-02-11",
+ "due_date": "2012-11-22",
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "215093 Cell form.",
+   "quantity": "6.00",
+   "unit_price": "59.17",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "355.02"
+  },
+  {
+   "section": null,
+   "description": "886719 Maybe.",
+   "quantity": "5.00",
+   "unit_price": "58.08",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "290.40"
+  },
+  {
+   "section": null,
+   "description": "669745 At surface.",
+   "quantity": "4.00",
+   "unit_price": "4.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "17.20"
+  }
+ ],
+ "sections": [],
+ "subtotal": "662.62",
+ "discounts": [
+  {
+   "label": "DISCOUNT(3.97%)",
+   "amount": "26.31"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "6.14",
+   "amount": "40.71",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "684.51",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

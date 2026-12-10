@@ -1,0 +1,44 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "JASMINE MT ( L )",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "24.000"
+  },
+  {
+   "section": null,
+   "description": "COCONUT JELLY ( L )",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "4.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "28.000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "28.000",
+ "tax_included": null,
+ "amount_paid": "100.000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier name and details are blurred out",
+  "Date and time are blurred out"
+ ]
+}

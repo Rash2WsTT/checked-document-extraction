@@ -1,0 +1,62 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Saltmarsh Packaging",
+ "document_number": "INV-4859",
+ "issue_date": "2026-03-22",
+ "due_date": "2026-05-06",
+ "payment_terms": "45 days",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "4",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "220.00"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "4",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "72.80"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "2",
+   "unit_price": "85.00",
+   "discount": "17.00",
+   "tax_rate": null,
+   "amount": "253.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "445.80",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "9.50"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "22.29",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "477.59",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

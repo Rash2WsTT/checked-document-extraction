@@ -1,0 +1,120 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Chicken Maryland",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "47619.00"
+  },
+  {
+   "section": null,
+   "description": "Cappucino (Hot/Iced)",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "30303.00"
+  },
+  {
+   "section": null,
+   "description": "Naga Lychee Juice",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "34632.00"
+  },
+  {
+   "section": null,
+   "description": "Cafe Latte",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "30303.00"
+  },
+  {
+   "section": null,
+   "description": "Hot Chocolate Marshmallo",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "30303.00"
+  },
+  {
+   "section": null,
+   "description": "Chicken Cesar Salad",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "43290.00"
+  },
+  {
+   "section": null,
+   "description": "Mineral Water",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "12987.00"
+  },
+  {
+   "section": null,
+   "description": "Mineral Water",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "12987.00"
+  },
+  {
+   "section": null,
+   "description": "Lychee/Peach/Lemon/Mango",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "25974.00"
+  },
+  {
+   "section": null,
+   "description": "Chicken Maryland",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "47619.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "316017.00",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service Charge 5% +",
+   "amount": "48982.68"
+  }
+ ],
+ "taxes": [],
+ "rounding": null,
+ "total": "365000.00",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred text at the top and bottom of the receipt"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "2Y7M4d-449",
+ "issue_date": "2013-12-23",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Other.",
+   "quantity": "1.00",
+   "unit_price": "47.53",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "47.53"
+  },
+  {
+   "section": null,
+   "description": "Hope kind.",
+   "quantity": "4.00",
+   "unit_price": "71.70",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "286.80"
+  },
+  {
+   "section": null,
+   "description": "Assume usually.",
+   "quantity": "3.00",
+   "unit_price": "99.92",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "299.76"
+  }
+ ],
+ "sections": [],
+ "subtotal": "634.09",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "6.03",
+   "amount": "38.24",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "649.76",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

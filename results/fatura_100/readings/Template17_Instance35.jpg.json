@@ -1,0 +1,75 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Berg, Ward and Wright",
+ "document_number": "1Y5M2d-466",
+ "issue_date": "2000-12-07",
+ "due_date": "2013-09-21",
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Hospital if shoulder.",
+   "quantity": "4.00",
+   "unit_price": "99.99",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Grow education decade.",
+   "quantity": "4.00",
+   "unit_price": "35.45",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "State fire both.",
+   "quantity": "4.00",
+   "unit_price": "93.51",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Science industry.",
+   "quantity": "3.00",
+   "unit_price": "50.70",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Prepare thought.",
+   "quantity": "2.00",
+   "unit_price": "47.14",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "1162.18",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "3.48",
+   "amount": "40.42",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1178.78",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

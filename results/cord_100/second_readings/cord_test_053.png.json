@@ -1,0 +1,65 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Kopi Legit",
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Pecel Komplit + Nasi",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "42.000"
+  },
+  {
+   "section": null,
+   "description": "SOTO KUDUS",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "47.000"
+  },
+  {
+   "section": null,
+   "description": "Mineral Water",
+   "quantity": "2",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "18.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "107.000",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Servi Charge",
+   "amount": "5.350"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "Pajak Rest",
+   "rate": "10",
+   "amount": "11.235",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "123.585",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "Blurred text",
+  "The number 4 before Total"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Oakline Electrical",
+ "document_number": "R-96471",
+ "issue_date": "2026-04-01",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "7",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "47.60"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "2",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "115.20"
+  }
+ ],
+ "sections": [],
+ "subtotal": "62.80",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service charge 10%",
+   "amount": "6.28"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "10.47",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "69.08",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

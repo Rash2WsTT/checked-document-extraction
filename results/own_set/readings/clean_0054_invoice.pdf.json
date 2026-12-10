@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-3833",
+ "issue_date": "2026-05-14",
+ "due_date": "2026-06-13",
+ "payment_terms": "Payment within 30 days",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "3",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "54.60"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "10",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "600.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "654.60",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "15.00"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "32.73",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "45.82",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "748.15",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

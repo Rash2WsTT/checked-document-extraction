@@ -1,0 +1,35 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "BANABERRY FRESH CREAM CAK",
+   "quantity": "1",
+   "unit_price": "230000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "230000"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "230000",
+ "tax_included": null,
+ "amount_paid": "230000",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred supplier name and address",
+  "blurred date and time"
+ ]
+}

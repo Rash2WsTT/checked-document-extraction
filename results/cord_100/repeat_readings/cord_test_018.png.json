@@ -1,0 +1,32 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "Rp.",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Propolis Cair",
+   "quantity": "1",
+   "unit_price": "156000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "156000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "156000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "156000",
+ "tax_included": null,
+ "amount_paid": "156000",
+ "balance_due": null,
+ "outside_this_version": []
+}

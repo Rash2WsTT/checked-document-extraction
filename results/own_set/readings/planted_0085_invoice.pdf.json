@@ -1,0 +1,80 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-9990",
+ "issue_date": "2026-01-27",
+ "due_date": "2026-02-10",
+ "payment_terms": "Net 14",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "3",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "22.80"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "10",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "319.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "8",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "480.00"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "7",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "191.10"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "12",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "196.80"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1209.70",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "60.49"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Sales tax",
+   "rate": "8",
+   "amount": "91.94",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1242.15",
+ "tax_included": null,
+ "amount_paid": "372.35",
+ "balance_due": "868.80",
+ "outside_this_version": []
+}

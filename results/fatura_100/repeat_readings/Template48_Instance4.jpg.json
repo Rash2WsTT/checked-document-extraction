@@ -1,0 +1,75 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Brooks LLC",
+ "document_number": "4Y7M4d-038",
+ "issue_date": "1996-04-14",
+ "due_date": "1994-06-07",
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Somebody ask his.",
+   "quantity": "5.00",
+   "unit_price": "35.88",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "179.40"
+  },
+  {
+   "section": null,
+   "description": "Of role.",
+   "quantity": "3.00",
+   "unit_price": "94.36",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "283.08"
+  },
+  {
+   "section": null,
+   "description": "Red push.",
+   "quantity": "6.00",
+   "unit_price": "83.13",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "498.78"
+  },
+  {
+   "section": null,
+   "description": "Note.",
+   "quantity": "3.00",
+   "unit_price": "65.71",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "197.13"
+  },
+  {
+   "section": null,
+   "description": "A still another.",
+   "quantity": "5.00",
+   "unit_price": "79.28",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "396.40"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1554.79",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "9",
+   "amount": "139.93",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "1544.36",
+ "outside_this_version": []
+}

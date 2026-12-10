@@ -61,6 +61,7 @@ def test_the_count_line_says_needs_for_one_picture_and_need_for_more(tmp_path):
     assert demo.summary(results).endswith("1 needs a better picture.")
     assert demo.summary(results[:5]).endswith("0 need a better picture.")
     assert demo.summary(results + [results[5]]).endswith("2 need a better picture.")
+    assert demo.summary(results[:1]) == "1 document: 1 OK, 0 to check, 0 need a better picture."
 
 
 def test_the_page_limits_name_the_daily_allowance():

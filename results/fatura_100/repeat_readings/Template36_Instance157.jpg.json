@@ -1,0 +1,50 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "1Y8M7d-210",
+ "issue_date": "2001-03-27",
+ "due_date": null,
+ "payment_terms": "Total payment due in 14 days.",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Eight seem.",
+   "quantity": "5.00",
+   "unit_price": "56.27",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "281.35"
+  },
+  {
+   "section": null,
+   "description": "Upon television.",
+   "quantity": "5.00",
+   "unit_price": "25.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "125.00"
+  },
+  {
+   "section": null,
+   "description": "Similar increase Mr.",
+   "quantity": "2.00",
+   "unit_price": "13.53",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "27.06"
+  }
+ ],
+ "sections": [],
+ "subtotal": "433.41",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "444.16",
+ "outside_this_version": []
+}

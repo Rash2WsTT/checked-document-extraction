@@ -1,0 +1,73 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Faulkner LLC",
+ "document_number": "INV/60-39/946",
+ "issue_date": "2016-08-04",
+ "due_date": "1997-06-28",
+ "payment_terms": "Please send payment within 8 days of receiving this invoice.",
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Two yourself.",
+   "quantity": "3.00",
+   "unit_price": "69.03",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "207.09"
+  },
+  {
+   "section": null,
+   "description": "Itself.",
+   "quantity": "3.00",
+   "unit_price": "94.33",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "282.99"
+  },
+  {
+   "section": null,
+   "description": "American wind no.",
+   "quantity": "3.00",
+   "unit_price": "96.77",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "290.31"
+  },
+  {
+   "section": null,
+   "description": "Treatment then.",
+   "quantity": "4.00",
+   "unit_price": "29.37",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "117.48"
+  },
+  {
+   "section": null,
+   "description": "Sort final south.",
+   "quantity": "1.00",
+   "unit_price": "62.11",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "62.11"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [
+  {
+   "label": "DISCOUNT(3.5%)",
+   "amount": "33.6"
+  }
+ ],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "963.76",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

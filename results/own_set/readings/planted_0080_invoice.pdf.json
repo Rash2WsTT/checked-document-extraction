@@ -1,0 +1,66 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Larkfield Office Supplies",
+ "document_number": "INV-8240",
+ "issue_date": "2026-01-30",
+ "due_date": "2026-03-16",
+ "payment_terms": "45 days",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "3",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "22.80"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "4",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "65.60"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "9",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "670.50"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "5",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "91.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "399.90",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "20.00",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "419.90",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

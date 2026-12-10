@@ -1,0 +1,80 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Stein-Fernandez",
+ "document_number": null,
+ "issue_date": "2014-05-20",
+ "due_date": "2019-07-25",
+ "payment_terms": "8 days",
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Lot toward house.",
+   "quantity": "3.00",
+   "unit_price": "56.85",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "170.55"
+  },
+  {
+   "section": null,
+   "description": "Action vote.",
+   "quantity": "3.00",
+   "unit_price": "40.39",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "121.17"
+  },
+  {
+   "section": null,
+   "description": "Grow there foreign physical.",
+   "quantity": "6.00",
+   "unit_price": "86.96",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "521.76"
+  },
+  {
+   "section": null,
+   "description": "As speak.",
+   "quantity": "6.00",
+   "unit_price": "20.71",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "124.26"
+  },
+  {
+   "section": null,
+   "description": "Dream data rather.",
+   "quantity": "6.00",
+   "unit_price": "27.57",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "165.42"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1103.16",
+ "discounts": [
+  {
+   "label": "DISCOUNT(4.1%)",
+   "amount": "45.23"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "5.79",
+   "amount": "63.86",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1125.87",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

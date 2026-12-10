@@ -1,0 +1,43 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Robinson-Carson",
+ "document_number": "5Y2M3d-620",
+ "issue_date": "2014-09-21",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Question.",
+   "quantity": "4.00",
+   "unit_price": "70.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "281.60"
+  },
+  {
+   "section": null,
+   "description": "Player try through.",
+   "quantity": "2.00",
+   "unit_price": "83.63",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "167.26"
+  }
+ ],
+ "sections": [],
+ "subtotal": "448.86",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "467.37",
+ "outside_this_version": [
+  "The document lists amounts in $ but the subtotal and balance due are in EUR"
+ ]
+}

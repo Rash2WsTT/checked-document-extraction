@@ -1,0 +1,107 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "INV-5637",
+ "issue_date": "2026-06-23",
+ "due_date": "2026-08-07",
+ "payment_terms": "Net 45",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "5",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "61.25"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "12",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "81.60"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "4",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "168.00"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "2",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "170.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "11",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "660.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "12",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "119.40"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "6",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "191.40"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "5",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "91.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1542.65",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "77.13"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "146.55",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1613.07",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Robinson-Carson",
+ "document_number": "5Y6M1d-209",
+ "issue_date": "2004-06-25",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Plant heart.",
+   "quantity": "4.00",
+   "unit_price": "19.68",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "78.72"
+  },
+  {
+   "section": null,
+   "description": "Both true.",
+   "quantity": "1.00",
+   "unit_price": "11.44",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "11.44"
+  }
+ ],
+ "sections": [],
+ "subtotal": "90.16",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "94.07",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "94.07",
+ "outside_this_version": []
+}

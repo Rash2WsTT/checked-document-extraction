@@ -1,0 +1,113 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Tahu Isi",
+   "quantity": "2",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "78000"
+  },
+  {
+   "section": null,
+   "description": "Tea",
+   "quantity": "5",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "30000"
+  },
+  {
+   "section": null,
+   "description": "Kepiting 7-8.4ons - Chilly 0.7",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "297490"
+  },
+  {
+   "section": null,
+   "description": "Udang Telur Asin - Regular",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "47500"
+  },
+  {
+   "section": null,
+   "description": "Kailan 2 Rasa",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "45000"
+  },
+  {
+   "section": null,
+   "description": "Mantau - 2 pcs",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "25000"
+  },
+  {
+   "section": null,
+   "description": "Sweet Tea",
+   "quantity": "2",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "16000"
+  },
+  {
+   "section": null,
+   "description": "Nasi Putih",
+   "quantity": "7",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "42000"
+  },
+  {
+   "section": null,
+   "description": "Mantau - 3 pcs",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "37500"
+  }
+ ],
+ "sections": [],
+ "subtotal": "618490",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Tax",
+   "rate": null,
+   "amount": "61849",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "680500",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier details blurred at top"
+ ]
+}

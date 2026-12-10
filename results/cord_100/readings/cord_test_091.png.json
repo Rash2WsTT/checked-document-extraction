@@ -1,0 +1,44 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": "2019-04-06",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "BAKSO BNGKS",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "15.000"
+  },
+  {
+   "section": null,
+   "description": "GORENGAN",
+   "quantity": "6",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "6.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "21000",
+ "tax_included": null,
+ "amount_paid": "30.000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier name is partially blurred and unreadable",
+  "Time is printed as 21:07"
+ ]
+}

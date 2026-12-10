@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Parker, Phillips and Thomas",
+ "document_number": "INV/19-62/218",
+ "issue_date": "1997-08-26",
+ "due_date": "2014-11-01",
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Option determine environment.",
+   "quantity": "4.00",
+   "unit_price": "37.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "149.60"
+  },
+  {
+   "section": null,
+   "description": "Like state woman.",
+   "quantity": "5.00",
+   "unit_price": "75.10",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "375.50"
+  }
+ ],
+ "sections": [],
+ "subtotal": "525.10",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "523.34",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

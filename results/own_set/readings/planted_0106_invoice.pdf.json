@@ -1,0 +1,84 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Oakline Electrical",
+ "document_number": "INV-7286",
+ "issue_date": "2026-07-19",
+ "due_date": "2026-08-02",
+ "payment_terms": "Net 14",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "6",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "510.00"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "5",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23.75"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "5",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "82.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "12",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "816.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "10",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "76.00"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "9",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "110.25"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1618.00",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Sales tax",
+   "rate": "8",
+   "amount": "579.44",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1747.44",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

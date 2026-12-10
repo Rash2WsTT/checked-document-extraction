@@ -1,0 +1,68 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Brindle & Moss Hardware",
+ "document_number": "INV-5354",
+ "issue_date": "2026-05-21",
+ "due_date": "2026-07-05",
+ "payment_terms": "Payment within 45 days",
+ "currency": "CAD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "5",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "275.00"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "7",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "595.00"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "5",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23.75"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "6",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "163.80"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "11",
+   "unit_price": "16.40",
+   "discount": "18.04",
+   "tax_rate": null,
+   "amount": "162.36"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1219.91",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "1219.91",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

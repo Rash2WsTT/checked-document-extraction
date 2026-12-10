@@ -1,0 +1,89 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "R-87635",
+ "issue_date": "2026-01-01",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "5",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "275.00"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "2",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "13.60"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "6",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "408.00"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "11",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "935.00"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "12",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "147.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "8",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "336.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "2114.60",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service charge 10%",
+   "amount": "211.46"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "15",
+   "amount": "275.82",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "2326.06",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

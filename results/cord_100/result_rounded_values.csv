@@ -1,0 +1,6 @@
+﻿File,Sheet,Which value,As printed (the checks use this),Shown as
+cord_test_000.png,Documents,Tax total (all taxes),5.455,5.46
+cord_test_000.png,Taxes and charges,Tax: TAX,5.455,5.46
+cord_test_053.png,Documents,Tax total (all taxes),11.235,11.24
+cord_test_053.png,Documents,Total (final amount of the document),123.585,123.59
+cord_test_053.png,Taxes and charges,Tax: PajaK Rest,11.235,11.24

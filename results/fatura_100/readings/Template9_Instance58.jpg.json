@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Navarro, Ford and Bryan",
+ "document_number": "INV/76-73/797",
+ "issue_date": "2021-10-29",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Third wind everything.",
+   "quantity": "5.00",
+   "unit_price": "54.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "274.75"
+  },
+  {
+   "section": null,
+   "description": "Southern series.",
+   "quantity": "3.00",
+   "unit_price": "9.67",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "29.01"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "305.17",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

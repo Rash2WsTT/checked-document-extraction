@@ -1,0 +1,372 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "INV-2010",
+ "issue_date": "2026-07-06",
+ "due_date": "2026-07-20",
+ "payment_terms": "Net 14",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "10",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "2",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "5",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "210.00"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "11",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "350.90"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "10",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "680.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "3",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "29.85"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "2",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "11",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "269.50"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "11",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "462.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "9",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.40"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "6",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "408.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "4",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "220.00"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "7",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "85.75"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "7",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "127.40"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "2",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "120.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "12",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "720.00"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "10",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "319.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "11",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "748.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "7",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "53.20"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "5",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "210.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "1",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "7.60"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "3",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "54.60"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "3",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "22.80"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "2",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.00"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "1",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "31.90"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "8",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "218.40"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "11",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "134.75"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "6",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "163.80"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "9",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "220.50"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "3",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "36.75"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "1",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "18.20"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "5",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "122.50"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "2",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "136.00"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "1",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "12.25"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "11",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "462.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "1",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "9.95"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "4",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "168.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "4",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "98.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "7215.00",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "1443.00",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "8658.00",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

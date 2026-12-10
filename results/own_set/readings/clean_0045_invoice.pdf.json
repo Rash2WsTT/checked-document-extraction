@@ -1,0 +1,93 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "INV-1975",
+ "issue_date": "2026-03-25",
+ "due_date": "2026-05-09",
+ "payment_terms": "Payment within 45 days",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": "Office",
+   "description": "Wall paint, 10 L",
+   "quantity": "12",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "504.00"
+  },
+  {
+   "section": "Office",
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "1",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "27.30"
+  },
+  {
+   "section": "Office",
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "2",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.00"
+  },
+  {
+   "section": "Office",
+   "description": "Potting compost, 50 L",
+   "quantity": "7",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "69.65"
+  },
+  {
+   "section": "Office",
+   "description": "Black toner cartridge",
+   "quantity": "9",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "612.00"
+  },
+  {
+   "section": "Workshop",
+   "description": "Hand soap refill, 5 L",
+   "quantity": "3",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "36.75"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Office",
+   "subtotal": "1261.95"
+  },
+  {
+   "name": "Workshop",
+   "subtotal": "36.75"
+  }
+ ],
+ "subtotal": "1298.70",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "259.74",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1558.44",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

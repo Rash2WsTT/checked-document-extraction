@@ -1,0 +1,1819 @@
+{
+ "collection": "CORD",
+ "credit": "CORD: S. Park and others, NAVER CLOVA. huggingface.co/datasets/naver-clova-ix/cord-v2. Licence CC BY 4.0.",
+ "picked": "the whole test part of the collection, in its own order",
+ "documents": {
+  "cord_test_000.png": {
+   "total": "60.000",
+   "subtotal": "60.000",
+   "tax": "5.455",
+   "lines": [
+    {
+     "price": "60.000",
+     "name": "-TICKET CP",
+     "quantity": "2"
+    }
+   ]
+  },
+  "cord_test_001.png": {
+   "total": "91000",
+   "lines": [
+    {
+     "price": "17500",
+     "name": "J.STB PROMO"
+    },
+    {
+     "price": "46000",
+     "name": "Y.B.BAT"
+    },
+    {
+     "price": "27500",
+     "name": "Y.BASO PROM"
+    }
+   ]
+  },
+  "cord_test_002.png": {
+   "total": "28,000",
+   "subtotal": "28,000",
+   "lines": [
+    {
+     "price": "24,000",
+     "name": "JASMINE MT ( L )",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_003.png": {
+   "total": "11,000",
+   "subtotal": "11,000",
+   "lines": [
+    {
+     "price": "11,000",
+     "name": "DONAT GULA",
+     "quantity": "1X"
+    }
+   ]
+  },
+  "cord_test_004.png": {
+   "total": "174,600",
+   "subtotal": "194,000",
+   "lines": [
+    {
+     "price": "82,000",
+     "name": "ICE BLACKCOFFE",
+     "quantity": "2"
+    },
+    {
+     "price": "61,000",
+     "name": "AVOCADO COFFEE",
+     "quantity": "1"
+    },
+    {
+     "price": "51,000",
+     "name": "CHIKEN KATSU FF",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_005.jpg": {
+   "total": "31.000",
+   "subtotal": "28.182",
+   "tax": "2.818",
+   "lines": [
+    {
+     "price": "28.182",
+     "name": "TRAD KY TOAST CARTE"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_006.png": {
+   "total": "46,000",
+   "lines": [
+    {
+     "price": "13,000",
+     "name": "EGG TART",
+     "quantity": "1"
+    },
+    {
+     "price": "24,000",
+     "name": "CHOCO CUS ARD PASTRY",
+     "quantity": "2"
+    },
+    {
+     "price": "9,000",
+     "name": "REDBEAN BREAD",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_007.png": {
+   "total": "111,000",
+   "subtotal": "100,909",
+   "tax": "10,091",
+   "lines": [
+    {
+     "price": "100,000",
+     "name": "Kupon 15"
+    }
+   ]
+  },
+  "cord_test_008.png": {
+   "total": "50,000",
+   "subtotal": "45,455",
+   "tax": "4,545",
+   "lines": [
+    {
+     "price": "45,455",
+     "name": "[REG] BLACK SAKURA",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_009.png": {
+   "subtotal": "36000",
+   "lines": [
+    {
+     "price": "36000",
+     "name": "Bumbu Kaldu Ayam 1"
+    }
+   ]
+  },
+  "cord_test_010.png": {
+   "total": "17,000",
+   "subtotal": "17,000",
+   "lines": [
+    {
+     "price": "17,000",
+     "name": "CINNAMON SUGAR",
+     "quantity": "1 x"
+    }
+   ]
+  },
+  "cord_test_011.png": {
+   "total": "230,000",
+   "lines": [
+    {
+     "price": "230,000",
+     "name": "BANABERRY FRESH CREAM CAK",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_012.png": {
+   "total": "120,000"
+  },
+  "cord_test_013.png": {
+   "total": "51.300",
+   "subtotal": "46.636",
+   "tax": "4.664",
+   "lines": [
+    {
+     "price": "43.636",
+     "name": "BASO KUAH",
+     "quantity": "1"
+    },
+    {
+     "price": "3,000",
+     "name": "A.MINERAL GELAS",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_014.png": {
+   "total": "281,435",
+   "subtotal": "238,000",
+   "tax": "25,585",
+   "lines": [
+    {
+     "price": "38,000",
+     "name": "RedVelvet Cheese Slc",
+     "quantity": "1"
+    },
+    {
+     "price": "55,000",
+     "name": "Chicken Baked Rice",
+     "quantity": "1"
+    },
+    {
+     "price": "65,000",
+     "name": "Fish n Chips",
+     "quantity": "1"
+    },
+    {
+     "price": "35,000",
+     "name": "Mushroom Soup",
+     "quantity": "1"
+    },
+    {
+     "price": "25,000",
+     "name": "Chamomile",
+     "quantity": "1"
+    },
+    {
+     "price": "20,000",
+     "name": "Iced Tea",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_015.png": {
+   "total": "63.000",
+   "lines": [
+    {
+     "price": "25.000",
+     "name": "Lemon Tea (L)",
+     "quantity": "1"
+    },
+    {
+     "price": "38.000",
+     "name": "Caramel Small",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_016.png": {
+   "total": "70,000",
+   "subtotal": "63,636",
+   "tax": "6,364",
+   "lines": [
+    {
+     "price": "59,091",
+     "name": "[LG] BLACK SAKURA",
+     "quantity": "1"
+    },
+    {
+     "price": "4,545",
+     "name": "IVINERAL WATER (bundling) 5k",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_017.png": {
+   "total": "Rp. 91,000",
+   "subtotal": "91,000",
+   "lines": [
+    {
+     "price": "25,000",
+     "name": "Goblin's Mace",
+     "quantity": "1"
+    },
+    {
+     "price": "38,000",
+     "name": "Mozarella Hot Dog",
+     "quantity": "2"
+    },
+    {
+     "price": "14,000",
+     "name": "Chili Pepper Croquette",
+     "quantity": "1"
+    },
+    {
+     "price": "14,000",
+     "name": "Cheese Croquette",
+     "quantity": "1"
+    },
+    {
+     "price": "0",
+     "name": "Plastik Amook",
+     "quantity": "1"
+    },
+    {
+     "price": "0",
+     "name": "Plastik Putih Take Away",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_018.png": {
+   "total": "156000",
+   "lines": [
+    {
+     "price": "156000",
+     "name": "Propolis Cair",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_019.png": {
+   "total": "176000",
+   "subtotal": "160000",
+   "tax": "16000",
+   "lines": [
+    {
+     "price": "60000",
+     "name": "AMBUSH DBL CHS",
+     "quantity": "4"
+    },
+    {
+     "price": "100000",
+     "name": "AMBUSH CHS BUR",
+     "quantity": "10"
+    }
+   ]
+  },
+  "cord_test_020.png": {
+   "total": "377,859",
+   "subtotal": "325,600",
+   "tax": "34,351",
+   "lines": [
+    {
+     "price": "64,500",
+     "name": "cashew nuts chkn",
+     "quantity": "1"
+    },
+    {
+     "price": "79,500",
+     "name": "garlic pepper beef",
+     "quantity": "1"
+    },
+    {
+     "price": "69,500",
+     "name": "red curry beef",
+     "quantity": "1"
+    },
+    {
+     "price": "64,500",
+     "name": "phad thai",
+     "quantity": "1"
+    },
+    {
+     "price": "47,600",
+     "name": "steamed rice",
+     "quantity": "4"
+    }
+   ]
+  },
+  "cord_test_021.png": {
+   "total": "Rp 38.000",
+   "lines": [
+    {
+     "price": "Rp 35.000",
+     "name": "NASI GOR SFD TLR",
+     "quantity": "1"
+    },
+    {
+     "price": "Rp 3.000",
+     "name": "ES TEH TAWAR",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_022.png": {
+   "total": "40,000",
+   "lines": [
+    {
+     "price": "20,000",
+     "name": "[MD] SOFT STEAMED CHEESEC",
+     "quantity": "2"
+    },
+    {
+     "price": "20,000",
+     "name": "[MD] SOFT STEAMED CHOCOCA",
+     "quantity": "2"
+    }
+   ]
+  },
+  "cord_test_023.png": {
+   "total": "63,000",
+   "lines": [
+    {
+     "price": "54,000",
+     "name": "TWIST DONUT",
+     "quantity": "6"
+    },
+    {
+     "price": "9,000",
+     "name": "REDBEAN BREAD",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_024.png": {
+   "total": "Rp.118.000",
+   "lines": [
+    {
+     "price": "Rp.56.000",
+     "name": "5001-Corn Flakes Cookies",
+     "quantity": "x1"
+    },
+    {
+     "price": "Rp.62.000",
+     "name": "5003-Chokoreto Cookies",
+     "quantity": "x1"
+    },
+    {
+     "price": "Rp.0",
+     "name": "6002-Plastic Bag Medium",
+     "quantity": "x1"
+    }
+   ]
+  },
+  "cord_test_025.png": {
+   "total": "43,000",
+   "lines": [
+    {
+     "price": "10,000",
+     "name": "TWIST STRAWBERRY DONUT",
+     "quantity": "1"
+    },
+    {
+     "price": "17,000",
+     "name": "TLJ CROQUETTE",
+     "quantity": "1"
+    },
+    {
+     "price": "16,000",
+     "name": "POTATO PEPPER BAGEL",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_026.png": {
+   "total": "Rp 138.000",
+   "subtotal": "Rp 138.000",
+   "lines": [
+    {
+     "price": "65.000",
+     "name": "Nasi Cap Cay Porsi B esar",
+     "quantity": "1"
+    },
+    {
+     "price": "65.000",
+     "name": "Fu Yung Hai",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_027.png": {
+   "total": "61,600",
+   "subtotal": "56,000",
+   "tax": "5,600",
+   "lines": [
+    {
+     "price": "33,000",
+     "name": "PKT AYAM"
+    },
+    {
+     "price": "23,000",
+     "name": "GULAI OTAK"
+    }
+   ]
+  },
+  "cord_test_028.png": {
+   "total": "426,195",
+   "subtotal": "369,000",
+   "tax": "38,745",
+   "lines": [
+    {
+     "price": "194,000",
+     "name": "SAMGYOPSAL",
+     "quantity": "2"
+    },
+    {
+     "price": "75,000",
+     "name": "SUL LUNG TANG",
+     "quantity": "1"
+    },
+    {
+     "price": "100,000",
+     "name": "MAKOLI",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_029.png": {
+   "total": "145,900",
+   "subtotal": "132,636",
+   "tax": "13,264",
+   "lines": [
+    {
+     "price": "10,909",
+     "name": "COLD OCHA",
+     "quantity": "1"
+    },
+    {
+     "price": "54,455",
+     "name": "BCA PROMO",
+     "quantity": "1"
+    },
+    {
+     "price": "12,727",
+     "name": "SKEWERED SHUMAI",
+     "quantity": "1"
+    },
+    {
+     "price": "12,727",
+     "name": "SKEWERED TOFU ROLL",
+     "quantity": "1"
+    },
+    {
+     "price": "13,636",
+     "name": "EBI TEMPURA",
+     "quantity": "1"
+    },
+    {
+     "price": "28,182",
+     "name": "KITSUNE UDON (KIDS)",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_030.png": {
+   "total": "31,500",
+   "subtotal": "28,636",
+   "tax": "2,864",
+   "lines": [
+    {
+     "price": "28,636",
+     "name": "Kupon 3"
+    }
+   ]
+  },
+  "cord_test_031.jpg": {
+   "total": "113,886",
+   "subtotal": "85,500",
+   "tax": "18,126",
+   "lines": [
+    {
+     "price": "85,500",
+     "name": "SALMON PESTO",
+     "quantity": "1"
+    },
+    {
+     "price": "85,500",
+     "name": "SALMON PESTO",
+     "quantity": "1"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_032.jpg": {
+   "total": "24.000",
+   "subtotal": "24.000",
+   "lines": [
+    {
+     "price": "24.000",
+     "name": "THAI ICED GREEN TEA",
+     "quantity": "1"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_033.png": {
+   "total": "148,127",
+   "subtotal": "117,500",
+   "tax": "19,557",
+   "lines": [
+    {
+     "price": "50,500",
+     "name": "GRILLED BABY POTATO (R",
+     "quantity": "1"
+    },
+    {
+     "price": "67,000",
+     "name": "HOT TUNA",
+     "quantity": "1"
+    },
+    {
+     "price": "67,000",
+     "name": "HOT TUNA",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_034.png": {
+   "total": "93.500",
+   "subtotal": "85.000",
+   "tax": "8.500",
+   "lines": [
+    {
+     "price": "75.000",
+     "name": "Ash Chick Sambal Matah",
+     "quantity": "5"
+    },
+    {
+     "price": "10.000",
+     "name": "Jamur Goreng",
+     "quantity": "2"
+    }
+   ]
+  },
+  "cord_test_035.png": {
+   "total": "54,000",
+   "lines": [
+    {
+     "price": "18,000",
+     "name": "TWIST DONUT",
+     "quantity": "2"
+    },
+    {
+     "price": "11,000",
+     "name": "BANANA DONUT",
+     "quantity": "1"
+    },
+    {
+     "price": "13,000",
+     "name": "CREAMCHEESE BREAD",
+     "quantity": "1"
+    },
+    {
+     "price": "12,000",
+     "name": "FRANKFRUT SAUSAGE ROLL",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_036.jpg": {
+   "total": "40,000",
+   "subtotal": "40,000",
+   "lines": [
+    {
+     "price": "40,000",
+     "name": "XXL Crispy Chicken",
+     "quantity": "1"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_037.png": {
+   "lines": [
+    {
+     "price": "20.000",
+     "name": "Popcorn Salt (S)",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_038.jpg": {
+   "total": "664,329",
+   "subtotal": "561,800",
+   "tax": "60,394",
+   "lines": [
+    {
+     "price": "78,000",
+     "name": "XLB Org Pork 10x",
+     "quantity": "1"
+    },
+    {
+     "price": "65,000",
+     "name": "Sicito Babi",
+     "quantity": "1"
+    },
+    {
+     "price": "58,000",
+     "name": "Hotplate Tahu",
+     "quantity": "1"
+    },
+    {
+     "price": "108,000",
+     "name": "DF Fish Fillet Garlc",
+     "quantity": "1"
+    },
+    {
+     "price": "88,000",
+     "name": "LM Pork Belly",
+     "quantity": "1"
+    },
+    {
+     "price": "38,800",
+     "name": "Siew Mai",
+     "quantity": "1"
+    },
+    {
+     "price": "50,000",
+     "name": "Kwan Yin Cup",
+     "quantity": "5"
+    },
+    {
+     "price": "38,000",
+     "name": "Herbal Jelly",
+     "quantity": "1"
+    },
+    {
+     "price": "38,000",
+     "name": "Onde-Onde",
+     "quantity": "1"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_039.png": {
+   "lines": [
+    {
+     "price": "1,944,000",
+     "name": "LUNCH BOX 3P SET W/RED BAG & SP00 N.",
+     "quantity": "8"
+    },
+    {
+     "price": "975,000",
+     "name": "RICE CASE 7L W/CUP",
+     "quantity": "5"
+    },
+    {
+     "price": "972,000",
+     "name": "LUNCH BOX 3P SET W/BLACK BAG & SP OON",
+     "quantity": "4"
+    }
+   ]
+  },
+  "cord_test_040.png": {
+   "total": "68,000",
+   "lines": [
+    {
+     "price": "54,000",
+     "name": "Snack Lestari All",
+     "quantity": "2"
+    },
+    {
+     "price": "14,000",
+     "name": "Bakery Aneka Sisir Banana,Pizza,yoko,Mar mer,Daging,abon,keju,cokelat,dll",
+     "quantity": "2"
+    }
+   ]
+  },
+  "cord_test_041.png": {
+   "total": "365000.00",
+   "subtotal": "316017.00",
+   "lines": [
+    {
+     "price": "47619.00",
+     "name": "Chicken Maryland"
+    },
+    {
+     "price": "30303.00",
+     "name": "Cappucino (Hot/Iced)"
+    },
+    {
+     "price": "34632.00",
+     "name": "Naga Lychee Juice"
+    },
+    {
+     "price": "30303.00",
+     "name": "Cafe Latte"
+    },
+    {
+     "price": "30303.00",
+     "name": "Hot Chocolate Marshmallo"
+    },
+    {
+     "price": "43290.00",
+     "name": "Chicken Cesar Salad"
+    },
+    {
+     "price": "12987.00",
+     "name": "Mineral Water"
+    },
+    {
+     "price": "12987.00",
+     "name": "Mineral Water"
+    },
+    {
+     "price": "25974.00",
+     "name": "Lychee/Peach/Lemon/Mango"
+    },
+    {
+     "price": "47619.00",
+     "name": "Chicken Maryland"
+    }
+   ]
+  },
+  "cord_test_042.jpg": {
+   "total": "16,500",
+   "subtotal": "15,000",
+   "tax": "1,500",
+   "lines": [
+    {
+     "price": "15.000",
+     "name": "Chicken HCC. 1Pcs",
+     "quantity": "1"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_043.jpg": {
+   "total": "Rp 165000.00",
+   "subtotal": "Rp 165000.00",
+   "tax": "Rp 15000.00",
+   "lines": [
+    {
+     "price": "165000.00",
+     "name": "Cheese Tart",
+     "quantity": "6"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_044.png": {
+   "total": "30.000",
+   "lines": [
+    {
+     "price": "30.000",
+     "name": "Combo 1",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_045.png": {
+   "total": "88,000",
+   "lines": [
+    {
+     "price": "25.000",
+     "name": "Lemon Tea (L).",
+     "quantity": "1"
+    },
+    {
+     "price": "28.000",
+     "name": "Mike & Ike Original",
+     "quantity": "1"
+    },
+    {
+     "price": "28.000",
+     "name": "Mike & Berry",
+     "quantity": "1"
+    },
+    {
+     "price": "7.000",
+     "name": "Roti Keju Manis.",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_046.png": {
+   "total": "40,000",
+   "lines": [
+    {
+     "price": "20,000",
+     "name": "S-Bubble Milk Tea",
+     "quantity": "1X"
+    },
+    {
+     "price": "20,000",
+     "name": "S-Caramel Milk Tea",
+     "quantity": "1X"
+    }
+   ]
+  },
+  "cord_test_047.png": {
+   "total": "63,000.00",
+   "lines": [
+    {
+     "price": "45,000.00",
+     "name": "COPIA 1 /GB",
+     "quantity": "1"
+    },
+    {
+     "price": "0.00",
+     "name": "PLASTIC BAG RED CENTRAL SI",
+     "quantity": "1"
+    },
+    {
+     "price": "18,000.00",
+     "name": "COPIA 1 /GB",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_048.png": {
+   "total": "25,000",
+   "subtotal": "22,728",
+   "tax": "2,272",
+   "lines": [
+    {
+     "price": "25,000",
+     "name": "S-Hazelnut KOI Cafe",
+     "quantity": "1X"
+    }
+   ]
+  },
+  "cord_test_049.png": {
+   "total": "23,000",
+   "subtotal": "23,000",
+   "lines": [
+    {
+     "price": "12,000",
+     "name": "Ptgs Eggtart",
+     "quantity": "1"
+    },
+    {
+     "price": "11,000",
+     "name": "Choco Melt",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_050.png": {
+   "total": "19,500",
+   "subtotal": "17,727",
+   "tax": "1,773",
+   "lines": [
+    {
+     "price": "17,727",
+     "name": "Superice Cauburry",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_051.png": {
+   "total": "334,000",
+   "subtotal": "303,646",
+   "tax": "30,365",
+   "lines": [
+    {
+     "price": "165,460",
+     "name": "(TA) NASI GRG TERI MEDAN",
+     "quantity": "4"
+    },
+    {
+     "price": "40,456",
+     "name": "(TA) BIHUN GORENG SEAFOOD",
+     "quantity": "1"
+    },
+    {
+     "price": "42,274",
+     "name": "(TA) KWETIAW SEAFOOD SIRAM",
+     "quantity": "1"
+    },
+    {
+     "price": "55,456",
+     "name": "(TA) NASI GORENG",
+     "quantity": "2"
+    }
+   ]
+  },
+  "cord_test_052.png": {
+   "total": "40.000",
+   "subtotal": "40.000",
+   "lines": [
+    {
+     "price": "20.000",
+     "name": "THAI ICED TEA",
+     "quantity": "1"
+    },
+    {
+     "price": "20.000",
+     "name": "THAI ICED TEA",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_053.png": {
+   "total": "123.585",
+   "subtotal": "107.000",
+   "tax": "11.235",
+   "lines": [
+    {
+     "price": "42.000",
+     "name": "Pecel Komplit + Nasi",
+     "quantity": "1"
+    },
+    {
+     "price": "47.000",
+     "name": "SOTO KUDUS",
+     "quantity": "1"
+    },
+    {
+     "price": "18.000",
+     "name": "Mineral Water",
+     "quantity": "2"
+    }
+   ]
+  },
+  "cord_test_054.png": {
+   "total": "10,000",
+   "subtotal": "10,000",
+   "lines": [
+    {
+     "price": "10,000",
+     "name": "KACANG MERAH"
+    }
+   ]
+  },
+  "cord_test_055.png": {
+   "total": "54,000",
+   "lines": [
+    {
+     "price": "22,000",
+     "name": "APPLE CINNAMON PASTRY",
+     "quantity": "1"
+    },
+    {
+     "price": "32,000",
+     "name": "ROYAL CHEESE TART",
+     "quantity": "2"
+    }
+   ]
+  },
+  "cord_test_056.png": {
+   "total": "8,999",
+   "subtotal": "8,181",
+   "tax": "818",
+   "lines": [
+    {
+     "price": "8,181",
+     "name": "AIR MINERAL"
+    }
+   ]
+  },
+  "cord_test_057.png": {
+   "lines": [
+    {
+     "price": "20,000",
+     "name": "ICED TT"
+    },
+    {
+     "price": "22,000",
+     "name": "ICED GT"
+    }
+   ]
+  },
+  "cord_test_058.png": {
+   "total": "60,500",
+   "subtotal": "55,000",
+   "tax": "5,500",
+   "lines": [
+    {
+     "price": "55,000",
+     "name": "PHO BO TAI",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_059.jpg": {
+   "total": "680,500",
+   "subtotal": "618,490",
+   "tax": "61,849",
+   "lines": [
+    {
+     "price": "78,000",
+     "name": "Tahu Isi",
+     "quantity": "2"
+    },
+    {
+     "price": "30,000",
+     "name": "Tea",
+     "quantity": "5"
+    },
+    {
+     "price": "297,490",
+     "name": "Kepiting 7-8.4ons - Chilly 0.7 1",
+     "quantity": "1"
+    },
+    {
+     "price": "47,500",
+     "name": "Udang Telur Asin - Regular",
+     "quantity": "1"
+    },
+    {
+     "price": "45,000",
+     "name": "Kailan 2 Rasa",
+     "quantity": "1"
+    },
+    {
+     "price": "25,000",
+     "name": "Mantau - 2 pcs",
+     "quantity": "1"
+    },
+    {
+     "price": "16,000",
+     "name": "Sweet Tea",
+     "quantity": "2"
+    },
+    {
+     "price": "42,000",
+     "name": "Nasi Putih",
+     "quantity": "7"
+    },
+    {
+     "price": "37,500",
+     "name": "Mantau - 3 pcs",
+     "quantity": "1"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_060.png": {
+   "total": "26.250",
+   "subtotal": "26.250",
+   "lines": [
+    {
+     "price": "1.250",
+     "name": "Topping Milo Sparkle (untuk 1 Po rsi)",
+     "quantity": "1x"
+    },
+    {
+     "price": "25.000",
+     "name": "Bola Ubi Mini Original (14 Pcs )",
+     "quantity": "2x"
+    }
+   ]
+  },
+  "cord_test_061.png": {
+   "total": "24,500",
+   "subtotal": "24,500",
+   "lines": [
+    {
+     "price": "6,500",
+     "name": "TALAM UNGU",
+     "quantity": "1x"
+    },
+    {
+     "price": "8,000",
+     "name": "AREM - AREM",
+     "quantity": "1X"
+    },
+    {
+     "price": "18,000",
+     "name": "LEMPER",
+     "quantity": "2X"
+    },
+    {
+     "price": "0",
+     "name": "MIKA SEDANG",
+     "quantity": "1X"
+    },
+    {
+     "price": "0",
+     "name": "PLASTIK KECIL",
+     "quantity": "1X"
+    },
+    {
+     "price": "5,000",
+     "name": "TEH KOTAK",
+     "quantity": "1X"
+    }
+   ]
+  },
+  "cord_test_062.png": {
+   "total": "48.000",
+   "lines": [
+    {
+     "price": "18.000",
+     "name": "XXI Java Tea (M)",
+     "quantity": "1"
+    },
+    {
+     "price": "30.000",
+     "name": "Combo 2",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_063.png": {
+   "total": "57.000",
+   "subtotal": "57.000",
+   "lines": [
+    {
+     "price": "19.000",
+     "name": "Kopi Susu Kampung.",
+     "quantity": "x1"
+    },
+    {
+     "price": "38.000",
+     "name": "Kopi Susu Kampung.",
+     "quantity": "x2"
+    }
+   ]
+  },
+  "cord_test_064.png": {
+   "total": "16.000",
+   "lines": [
+    {
+     "price": "16.000",
+     "name": "SINGLE SCOOP"
+    }
+   ]
+  },
+  "cord_test_065.png": {
+   "total": "13.000",
+   "subtotal": "13.000",
+   "lines": [
+    {
+     "price": "13.000",
+     "name": "Bubur Polos + Telur",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_066.png": {
+   "total": "40,000",
+   "subtotal": "36,364",
+   "tax": "3,636",
+   "lines": [
+    {
+     "price": "36,364",
+     "name": "PILLOW DURIA"
+    },
+    {
+     "price": "0",
+     "name": "PLASTIK 25"
+    }
+   ]
+  },
+  "cord_test_067.png": {
+   "total": "9.500,00",
+   "lines": [
+    {
+     "price": "9.500,00",
+     "name": "CHEESE JOHN",
+     "quantity": "x1"
+    }
+   ]
+  },
+  "cord_test_068.png": {
+   "total": "20,000",
+   "lines": [
+    {
+     "price": "20,000",
+     "name": "ICED TT"
+    }
+   ]
+  },
+  "cord_test_069.jpg": {
+   "total": "74,000",
+   "lines": [
+    {
+     "price": "18,000",
+     "name": "[MD] SOFT MORNING ROLL",
+     "quantity": "1"
+    },
+    {
+     "price": "20,000",
+     "name": "REAL HONEY PANCAKE BREAD",
+     "quantity": "2"
+    },
+    {
+     "price": "36,000",
+     "name": "CUSTARD BRIOCHE",
+     "quantity": "4"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_070.png": {
+   "total": "1,565,938",
+   "subtotal": "1,343,000",
+   "tax": "142,358",
+   "lines": [
+    {
+     "price": "432,000",
+     "name": "UDANG RE",
+     "quantity": "2"
+    },
+    {
+     "price": "108,000",
+     "name": "AYM GR JUN NJAN",
+     "quantity": "1"
+    },
+    {
+     "price": "172,000",
+     "name": "SAPO TH SEAFOOD",
+     "quantity": "1"
+    },
+    {
+     "price": "222.000",
+     "name": "POCAI 3",
+     "quantity": "2"
+    },
+    {
+     "price": "163,000",
+     "name": "GURAME FILLET M",
+     "quantity": "1"
+    },
+    {
+     "price": "116,000",
+     "name": "BIHUN GORENG JJ",
+     "quantity": "1"
+    },
+    {
+     "price": "60,000",
+     "name": "ICED TEA",
+     "quantity": "5"
+    },
+    {
+     "price": "70,000",
+     "name": "NASI PUTIH",
+     "quantity": "7"
+    }
+   ]
+  },
+  "cord_test_071.png": {
+   "total": "198000",
+   "lines": [
+    {
+     "price": "198000",
+     "name": "Cuka Apel Tetes",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_072.png": {
+   "total": "17,500",
+   "subtotal": "15,909",
+   "tax": "1,591",
+   "lines": [
+    {
+     "price": "15,909",
+     "name": "Choco Devil",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_073.png": {
+   "total": "22.000",
+   "lines": [
+    {
+     "price": "22.000",
+     "name": "1001-Choco Bun",
+     "quantity": "x1"
+    },
+    {
+     "price": "0",
+     "name": "6001-Plastic Bag Small",
+     "quantity": "x1"
+    }
+   ]
+  },
+  "cord_test_074.jpg": {
+   "total": "330,264",
+   "subtotal": "278,000",
+   "tax": "30,024",
+   "lines": [
+    {
+     "price": "32,000",
+     "name": "BLACKCURRANT",
+     "quantity": "1"
+    },
+    {
+     "price": "32,000",
+     "name": "SPRITE",
+     "quantity": "1"
+    },
+    {
+     "price": "85,000",
+     "name": "GRILLED CALAMARI",
+     "quantity": "1"
+    },
+    {
+     "price": "129,000",
+     "name": "DINE FOR 2",
+     "quantity": "1"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_075.png": {
+   "total": "282,000",
+   "subtotal": "256,363",
+   "tax": "25,637",
+   "lines": [
+    {
+     "price": "29,091",
+     "name": "CHOCO PUFF",
+     "quantity": "1"
+    },
+    {
+     "price": "42,727",
+     "name": "CREAMY BEEF CLS FTC",
+     "quantity": "1"
+    },
+    {
+     "price": "34,545",
+     "name": "NEW ORIENTAL CHK RICE",
+     "quantity": "1"
+    },
+    {
+     "price": "54,545",
+     "name": "LIPTON PITCHER",
+     "quantity": "1"
+    },
+    {
+     "price": "47,273",
+     "name": "SC/P SUPER SUPREME",
+     "quantity": "1"
+    },
+    {
+     "price": "48,182",
+     "name": "CB/P BLACK PEPP BEEF",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_076.png": {
+   "lines": [
+    {
+     "price": "*46000",
+     "name": "BASO TAHU"
+    },
+    {
+     "price": "*6000",
+     "name": "NASI PUTIH"
+    },
+    {
+     "price": "*46000",
+     "name": "BASO TAHU"
+    },
+    {
+     "price": "*12000",
+     "name": "NASI PUTIH",
+     "quantity": "2x"
+    }
+   ]
+  },
+  "cord_test_077.jpg": {
+   "total": "17,000",
+   "subtotal": "17,000",
+   "lines": [
+    {
+     "price": "17,000",
+     "name": "TRIPPLE CHEESE",
+     "quantity": "1 x"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_078.jpg": {
+   "total": "30.000",
+   "lines": [
+    {
+     "price": "25.000",
+     "name": "Lemon Tea (L)",
+     "quantity": "1"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_079.png": {
+   "total": "22.000",
+   "lines": [
+    {
+     "price": "22.000",
+     "name": "1001-Choco Bun",
+     "quantity": "x1"
+    },
+    {
+     "price": "0",
+     "name": "6001-Plastic Bag Small",
+     "quantity": "x1"
+    }
+   ]
+  },
+  "cord_test_080.png": {
+   "total": "25.000",
+   "subtotal": "25.000",
+   "lines": [
+    {
+     "price": "25,000",
+     "name": "Viet Milk Coffee",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_081.jpg": {
+   "total": "50.000",
+   "lines": [
+    {
+     "price": "28.000",
+     "name": "3002-Kyoto Choco Mochi",
+     "quantity": "x2"
+    },
+    {
+     "price": "22.000",
+     "name": "1001-Choco Bun",
+     "quantity": "x1"
+    },
+    {
+     "price": "0",
+     "name": "6001-Plastic Bag Small",
+     "quantity": "x1"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_082.png": {
+   "total": "385,000",
+   "subtotal": "385,000",
+   "lines": [
+    {
+     "price": "115,000",
+     "name": "Chocolate Log Cake",
+     "quantity": "1x"
+    },
+    {
+     "price": "60,000",
+     "name": "Snowman Cake Chocolate",
+     "quantity": "1x"
+    },
+    {
+     "price": "210,000",
+     "name": "Strawberry Log Cake",
+     "quantity": "2x"
+    }
+   ]
+  },
+  "cord_test_083.png": {
+   "total": "23,000",
+   "subtotal": "20,909",
+   "tax": "2,091",
+   "lines": [
+    {
+     "price": "20,909",
+     "name": "COOKIES AND CREAM",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_084.png": {
+   "total": "Rp 39.600",
+   "subtotal": "Rp 36.000",
+   "tax": "Rp 3.600",
+   "lines": [
+    {
+     "price": "12.000",
+     "name": "Kroket",
+     "quantity": "1x"
+    },
+    {
+     "price": "24.000",
+     "name": "Arem Arem",
+     "quantity": "2x"
+    }
+   ]
+  },
+  "cord_test_085.png": {
+   "total": "197.450",
+   "subtotal": "179.500",
+   "tax": "17.950",
+   "lines": [
+    {
+     "price": "30.000",
+     "name": "Nasi Putih",
+     "quantity": "3"
+    },
+    {
+     "price": "7.000",
+     "name": "Nasi Tambah",
+     "quantity": "1"
+    },
+    {
+     "price": "40.000",
+     "name": "Ayam Pop",
+     "quantity": "2"
+    },
+    {
+     "price": "11.000",
+     "name": "Samabal SP",
+     "quantity": "1"
+    },
+    {
+     "price": "18.000",
+     "name": "Sambal Gabus Asin Cb",
+     "quantity": "1"
+    },
+    {
+     "price": "15.000",
+     "name": "Kerupuk Kuah",
+     "quantity": "1"
+    },
+    {
+     "price": "28.500",
+     "name": "Ikan Bawal Besa",
+     "quantity": "1"
+    },
+    {
+     "price": "10.000",
+     "name": "Telur Dadar",
+     "quantity": "1"
+    },
+    {
+     "price": "7.000",
+     "name": "Teh Es",
+     "quantity": "1"
+    },
+    {
+     "price": "9.000",
+     "name": "Teh Manis",
+     "quantity": "1"
+    },
+    {
+     "price": "4.000",
+     "name": "Es Batu",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_086.png": {
+   "total": "22,000",
+   "subtotal": "22,000",
+   "lines": [
+    {
+     "price": "9,500",
+     "name": "Cheezemania",
+     "quantity": "1"
+    },
+    {
+     "price": "12,500",
+     "name": "Mamamia",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_087.png": {
+   "total": "40,150",
+   "subtotal": "36,500",
+   "tax": "3,650",
+   "lines": [
+    {
+     "price": "36,500",
+     "name": "PHOTAI CHIN",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_088.png": {
+   "total": "47,000",
+   "subtotal": "47,000",
+   "lines": [
+    {
+     "price": "19,000",
+     "name": "STIX ECLAIRS",
+     "quantity": "1 x"
+    },
+    {
+     "price": "28,000",
+     "name": "ALMOND CREAM CHEESE",
+     "quantity": "1 x"
+    }
+   ]
+  },
+  "cord_test_089.png": {
+   "total": "40,000",
+   "subtotal": "40,000",
+   "lines": [
+    {
+     "price": "40,000",
+     "name": "XXL Crispy Chicken",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_090.png": {
+   "total": "29,500",
+   "subtotal": "26,818",
+   "tax": "2,681",
+   "lines": [
+    {
+     "price": "26,818",
+     "name": "CIRENG PANDAWA",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_091.png": {
+   "total": "21.000",
+   "lines": [
+    {
+     "price": "15.000",
+     "name": "BAKSO BNGKS",
+     "quantity": "1"
+    },
+    {
+     "price": "6.000",
+     "name": "GORENGAN",
+     "quantity": "6"
+    }
+   ]
+  },
+  "cord_test_092.png": {
+   "total": "240.000",
+   "lines": [
+    {
+     "price": "240,000",
+     "name": "- TICKET CP",
+     "quantity": "4"
+    }
+   ]
+  },
+  "cord_test_093.png": {
+   "total": "17,999",
+   "subtotal": "16,363",
+   "tax": "1,636",
+   "lines": [
+    {
+     "price": "16,363",
+     "name": "THAI ICED TEA (L)",
+     "quantity": "1 X"
+    }
+   ]
+  },
+  "cord_test_094.png": {
+   "total": "140,063",
+   "subtotal": "119,000",
+   "tax": "12,733",
+   "lines": [
+    {
+     "price": "28,000",
+     "name": "TAHU GORENG",
+     "quantity": "1"
+    },
+    {
+     "price": "17,000",
+     "name": "CAKWE",
+     "quantity": "1"
+    },
+    {
+     "price": "63,000",
+     "name": "PHO TAI CHIN(R)",
+     "quantity": "1"
+    },
+    {
+     "price": "11,000",
+     "name": "TEA",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_095.png": {
+   "total": "61,799",
+   "subtotal": "56,181",
+   "tax": "5,618",
+   "lines": [
+    {
+     "price": "43,181",
+     "name": "BASO TAHU",
+     "quantity": "1"
+    },
+    {
+     "price": "13,000",
+     "name": "ES JERUK",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_096.png": {
+   "total": "41,000",
+   "subtotal": "41,000",
+   "lines": [
+    {
+     "price": "41,000",
+     "name": "BBQ Chicken",
+     "quantity": "1"
+    }
+   ]
+  },
+  "cord_test_097.png": {
+   "total": "55.000",
+   "lines": [
+    {
+     "price": "40.000",
+     "name": "BUBUR GO",
+     "quantity": "2"
+    },
+    {
+     "price": "6.000",
+     "name": "PUYUH GO"
+    },
+    {
+     "price": "9.000",
+     "name": "SATE ATI GO",
+     "quantity": "3"
+    }
+   ]
+  },
+  "cord_test_098.jpg": {
+   "total": "250,690",
+   "subtotal": "215,000",
+   "tax": "22,790",
+   "lines": [
+    {
+     "price": "79,000",
+     "name": "BLACK PAPPER MEATBALL PAS",
+     "quantity": "1"
+    },
+    {
+     "price": "77,000",
+     "name": "TRUFFLE CREAM",
+     "quantity": "1"
+    },
+    {
+     "price": "59,000",
+     "name": "EARL GREY MILK TEA",
+     "quantity": "1"
+    }
+   ],
+   "saved_again_as_jpeg": true
+  },
+  "cord_test_099.png": {
+   "total": "75,000",
+   "subtotal": "68,180",
+   "tax": "6,818",
+   "lines": [
+    {
+     "price": "68,180",
+     "name": "FL-Xmas 30 Off",
+     "quantity": "1"
+    }
+   ]
+  }
+ }
+}

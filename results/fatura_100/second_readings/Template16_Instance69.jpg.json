@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Woods-Gibbs",
+ "document_number": "INV/02-96/757",
+ "issue_date": "2016-05-28",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Particularly.",
+   "quantity": "1.00",
+   "unit_price": "23.45",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23.45"
+  },
+  {
+   "section": null,
+   "description": "Recognize point.",
+   "quantity": "6.00",
+   "unit_price": "45.64",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "273.84"
+  },
+  {
+   "section": null,
+   "description": "Suddenly field.",
+   "quantity": "2.00",
+   "unit_price": "70.12",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "140.24"
+  },
+  {
+   "section": null,
+   "description": "Partner child value.",
+   "quantity": "5.00",
+   "unit_price": "47.10",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "235.50"
+  }
+ ],
+ "sections": [],
+ "subtotal": "673.03",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "689.84",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

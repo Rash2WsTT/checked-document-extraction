@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "1697-705",
+ "issue_date": "2015-02-14",
+ "due_date": null,
+ "payment_terms": "Total payment due in 14 days.",
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Course billion establish.",
+   "quantity": "4.00",
+   "unit_price": "80.62",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "322.48"
+  },
+  {
+   "section": null,
+   "description": "Best garden race.",
+   "quantity": "6.00",
+   "unit_price": "27.48",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "164.88"
+  },
+  {
+   "section": null,
+   "description": "Administration stay imagine give.",
+   "quantity": "3.00",
+   "unit_price": "52.26",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "156.78"
+  },
+  {
+   "section": null,
+   "description": "Man first take.",
+   "quantity": "4.00",
+   "unit_price": "57.32",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "229.28"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "874.84",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

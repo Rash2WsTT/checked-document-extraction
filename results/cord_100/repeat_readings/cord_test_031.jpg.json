@@ -1,0 +1,62 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "SALMON PESTO",
+   "quantity": "1",
+   "unit_price": "85500",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "85500"
+  },
+  {
+   "section": null,
+   "description": "SALMON PESTO",
+   "quantity": "1",
+   "unit_price": "85500",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "85500"
+  },
+  {
+   "section": null,
+   "description": "Disc -100%(ITM06)",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "-85500"
+  }
+ ],
+ "sections": [],
+ "subtotal": "85500",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "SVC CHG 6%",
+   "amount": "10260"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "PB1",
+   "rate": "10",
+   "amount": "18126",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "113886",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

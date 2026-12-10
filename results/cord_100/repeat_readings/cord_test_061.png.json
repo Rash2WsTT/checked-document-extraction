@@ -1,0 +1,80 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "TALAM UNGU",
+   "quantity": "1",
+   "unit_price": "6.500",
+   "discount": "2.600",
+   "tax_rate": null,
+   "amount": "6.500"
+  },
+  {
+   "section": null,
+   "description": "AREM - AREM",
+   "quantity": "1",
+   "unit_price": "8.000",
+   "discount": "3.200",
+   "tax_rate": null,
+   "amount": "8.000"
+  },
+  {
+   "section": null,
+   "description": "LEMPER",
+   "quantity": "2",
+   "unit_price": "9.000",
+   "discount": "7.200",
+   "tax_rate": null,
+   "amount": "18.000"
+  },
+  {
+   "section": null,
+   "description": "MIKA SEDANG",
+   "quantity": "1",
+   "unit_price": "0",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "0"
+  },
+  {
+   "section": null,
+   "description": "PLASTIK KECIL",
+   "quantity": "1",
+   "unit_price": "0",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "0"
+  },
+  {
+   "section": null,
+   "description": "TEH KOTAK",
+   "quantity": "1",
+   "unit_price": "5.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "5.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "24500",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "24500",
+ "tax_included": null,
+ "amount_paid": "24500",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred header",
+  "blurred footer"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "SAMGYOPSAL",
+   "quantity": "2",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "194000"
+  },
+  {
+   "section": null,
+   "description": "SUL LUNG TANG",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "75000"
+  },
+  {
+   "section": null,
+   "description": "MAKOLI",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "100000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "369000",
+ "discounts": [
+  {
+   "label": "Discount",
+   "amount": "0"
+  }
+ ],
+ "charges": [
+  {
+   "label": "Service",
+   "amount": "18450"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": null,
+   "amount": "38745",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "426195",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

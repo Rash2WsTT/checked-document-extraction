@@ -1,0 +1,44 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "R-39797",
+ "issue_date": "2026-02-27",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "10",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "182.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "182.00",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service charge 10%",
+   "amount": "18.20"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "30.33",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "200.20",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

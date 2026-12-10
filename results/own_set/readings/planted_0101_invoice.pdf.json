@@ -1,0 +1,93 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "INV-2421",
+ "issue_date": "2026-02-03",
+ "due_date": "2026-02-17",
+ "payment_terms": "14 days",
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": "Materials",
+   "description": "Safety gloves, pair",
+   "quantity": "3",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "20.40"
+  },
+  {
+   "section": "Labour",
+   "description": "Printer service call",
+   "quantity": "1",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "85.00"
+  },
+  {
+   "section": "Labour",
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "1",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "60.00"
+  },
+  {
+   "section": "Labour",
+   "description": "Potting compost, 50 L",
+   "quantity": "5",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.75"
+  },
+  {
+   "section": "Labour",
+   "description": "Coffee beans, 1 kg",
+   "quantity": "9",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "147.60"
+  },
+  {
+   "section": "Labour",
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "9",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "245.70"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Materials",
+   "subtotal": "20.40"
+  },
+  {
+   "name": "Labour",
+   "subtotal": "589.05"
+  }
+ ],
+ "subtotal": "608.45",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "60.85",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "669.30",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,43 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV63465141",
+ "issue_date": "2000-07-11",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Staff morning agency.",
+   "quantity": "1.00",
+   "unit_price": "24.59",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "24.59"
+  },
+  {
+   "section": null,
+   "description": "Who around.",
+   "quantity": "5.00",
+   "unit_price": "32.49",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "162.45"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "GSTIN Code T2ABCDEI24322E4"
+ ]
+}

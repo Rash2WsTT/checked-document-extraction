@@ -1,0 +1,62 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "5Y4M1d-546",
+ "issue_date": "2018-02-24",
+ "due_date": "2007-02-19",
+ "payment_terms": "Total payment due in 14 days.",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Least maybe mention still.",
+   "quantity": "4.00",
+   "unit_price": "14.03",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "56.12"
+  },
+  {
+   "section": null,
+   "description": "Discover four fast.",
+   "quantity": "2.00",
+   "unit_price": "84.44",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "168.88"
+  },
+  {
+   "section": null,
+   "description": "Move fill.",
+   "quantity": "3.00",
+   "unit_price": "83.23",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "249.69"
+  }
+ ],
+ "sections": [],
+ "subtotal": "474.69",
+ "discounts": [
+  {
+   "label": "DISCOUNT(3.19%)",
+   "amount": "15.14"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "4.90",
+   "amount": "23.24",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "485.97",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

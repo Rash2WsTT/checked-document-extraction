@@ -1,0 +1,84 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-1812",
+ "issue_date": "2026-01-20",
+ "due_date": "2026-03-06",
+ "payment_terms": "45 days",
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": "Materials",
+   "description": "Extension lead, 5 m",
+   "quantity": "8",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "145.60"
+  },
+  {
+   "section": "Labour",
+   "description": "Coffee beans, 1 kg",
+   "quantity": "7",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "114.80"
+  },
+  {
+   "section": "Labour",
+   "description": "Hand soap refill, 5 L",
+   "quantity": "10",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "122.50"
+  },
+  {
+   "section": "Labour",
+   "description": "Desk lamp, LED",
+   "quantity": "7",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "223.30"
+  },
+  {
+   "section": "Labour",
+   "description": "Black toner cartridge",
+   "quantity": "9",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "612.00"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Materials",
+   "subtotal": "145.60"
+  },
+  {
+   "name": "Labour",
+   "subtotal": "1072.60"
+  }
+ ],
+ "subtotal": "1218.20",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "121.82",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1340.02",
+ "tax_included": null,
+ "amount_paid": "402.01",
+ "balance_due": "938.01",
+ "outside_this_version": []
+}

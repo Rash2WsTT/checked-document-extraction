@@ -1,0 +1,50 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV/10-86/538",
+ "issue_date": "1993-01-21",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Enter experience ever.",
+   "quantity": "6.00",
+   "unit_price": "86.04",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "516.24"
+  },
+  {
+   "section": null,
+   "description": "Five throw report example.",
+   "quantity": "4.00",
+   "unit_price": "10.67",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "42.68"
+  },
+  {
+   "section": null,
+   "description": "Ok however store.",
+   "quantity": "2.00",
+   "unit_price": "10.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "21.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "590.04",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,316 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Copperhill Cleaning Services",
+ "document_number": "INV-2720",
+ "issue_date": "2026-08-18",
+ "due_date": "2026-09-17",
+ "payment_terms": "30 days",
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "10",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "319.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "3",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "73.50"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "1",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "7.60"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "7",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "191.10"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "1",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "24.50"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "5",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23.75"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "5",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "23.75"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "12",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "660.00"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "3",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.20"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "2",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "120.00"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "8",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "255.20"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "1",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "6.80"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "10",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "3",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "29.85"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "8",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "131.20"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "1",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "18.20"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "8",
+   "unit_price": "24.50",
+   "discount": "19.60",
+   "tax_rate": null,
+   "amount": "176.40"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "9",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "378.00"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "11",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "400.30"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "9",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "147.60"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "12",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "816.00"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "1",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "27.30"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "6",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "252.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "6",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "408.00"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "8",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "145.60"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "1",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "9.95"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "3",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "126.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "8",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "60.80"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "12",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "147.00"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "1",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "55.00"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "3",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "20.40"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "8",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "98.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "5170.00",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "258.50"
+  }
+ ],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "4911.50",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,81 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-7663",
+ "issue_date": "2026-08-03",
+ "due_date": "2026-09-02",
+ "payment_terms": "Net 30",
+ "currency": "GBP",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "12",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": "15",
+   "amount": "57.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "2",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": "0",
+   "amount": "120.00"
+  },
+  {
+   "section": null,
+   "description": "Extension lead, 5 m",
+   "quantity": "11",
+   "unit_price": "18.20",
+   "discount": null,
+   "tax_rate": "15",
+   "amount": "200.20"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "8",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": "0",
+   "amount": "218.40"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "6",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": "15",
+   "amount": "510.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1105.60",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "15",
+   "amount": "115.08",
+   "withheld": false
+  },
+  {
+   "label": "VAT",
+   "rate": "0",
+   "amount": "450.00",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1220.68",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

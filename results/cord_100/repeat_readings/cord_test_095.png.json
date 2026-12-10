@@ -1,0 +1,48 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "BASO TAHU",
+   "quantity": "1",
+   "unit_price": "43181",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "43181"
+  },
+  {
+   "section": null,
+   "description": "ES JERUK",
+   "quantity": "1",
+   "unit_price": "13000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "13000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "56181",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "TAX",
+   "rate": "10.00",
+   "amount": "5618",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "62000",
+ "tax_included": null,
+ "amount_paid": "62000",
+ "balance_due": "201",
+ "outside_this_version": []
+}

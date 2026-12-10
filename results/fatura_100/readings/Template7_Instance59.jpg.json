@@ -1,0 +1,66 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "White and Sons",
+ "document_number": "9696-199",
+ "issue_date": "2023-01-10",
+ "due_date": "2009-01-16",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Put.",
+   "quantity": "1.00",
+   "unit_price": "75.07",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "75.07"
+  },
+  {
+   "section": null,
+   "description": "But.",
+   "quantity": "3.00",
+   "unit_price": "25.53",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "76.59"
+  },
+  {
+   "section": null,
+   "description": "Peace word.",
+   "quantity": "6.00",
+   "unit_price": "44.68",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "268.08"
+  },
+  {
+   "section": null,
+   "description": "Where it mouth.",
+   "quantity": "6.00",
+   "unit_price": "40.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "241.50"
+  }
+ ],
+ "sections": [],
+ "subtotal": "661.24",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "9",
+   "amount": "59.51",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "677.84",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,62 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "7288-959",
+ "issue_date": "2012-12-04",
+ "due_date": "2015-12-27",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Anyone live same.",
+   "quantity": "4.00",
+   "unit_price": "97.99",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "391.96"
+  },
+  {
+   "section": null,
+   "description": "Condition anything easy.",
+   "quantity": "5.00",
+   "unit_price": "89.70",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "448.50"
+  },
+  {
+   "section": null,
+   "description": "Show story.",
+   "quantity": "3.00",
+   "unit_price": "2.57",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "7.71"
+  }
+ ],
+ "sections": [],
+ "subtotal": "848.17",
+ "discounts": [
+  {
+   "label": "DISCOUNT(4.01%)",
+   "amount": "34.01"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "5.29",
+   "amount": "44.83",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "851.86",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

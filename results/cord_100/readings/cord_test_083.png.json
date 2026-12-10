@@ -1,0 +1,41 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "COOKIES AND CREAM",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "20.909"
+  }
+ ],
+ "sections": [],
+ "subtotal": "20.909",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "PAJAK",
+   "rate": "10",
+   "amount": "2.091",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "23.000",
+ "tax_included": null,
+ "amount_paid": "25.000",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred supplier name and footer text"
+ ]
+}

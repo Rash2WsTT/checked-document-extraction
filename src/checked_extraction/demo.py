@@ -144,5 +144,5 @@ TABLE_NOTE = ("\"none found\": no such value on the document. "
 def summary(results: list[Result]) -> str:
     ok = sum(1 for r in results if not r.flags)
     away = sum(1 for r in results if r.turned_away)
-    return (f"{len(results)} documents: {ok} OK, {len(results) - ok - away} to check, "
+    return (f"{len(results)} document{'' if len(results) == 1 else 's'}: {ok} OK, {len(results) - ok - away} to check, "
             f"{away} {'needs' if away == 1 else 'need'} a better picture.")

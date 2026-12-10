@@ -1,0 +1,50 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Jensen Group",
+ "document_number": "INV97813901",
+ "issue_date": "1996-10-02",
+ "due_date": "2022-12-24",
+ "payment_terms": "Please send payment within 8 days of receiving this invoice.",
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "He current feeling wonder.",
+   "quantity": "1.00",
+   "unit_price": "15.86",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Student sister.",
+   "quantity": "5.00",
+   "unit_price": "53.83",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Issue nothing me perhaps.",
+   "quantity": "3.00",
+   "unit_price": "97.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,118 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-3772",
+ "issue_date": "2026-02-10",
+ "due_date": "2026-02-24",
+ "payment_terms": "Payment within 14 days",
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "1",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "7.60"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "1",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "24.50"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "10",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "68.00"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "7",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "191.10"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "11",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "935.00"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "10",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "99.50"
+  },
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "9",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "147.60"
+  },
+  {
+   "section": null,
+   "description": "Hand soap refill, 5 L",
+   "quantity": "9",
+   "unit_price": "12.25",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "110.25"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1683.55",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "79.18"
+  }
+ ],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "24.00"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "75.22",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "105.31",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1708.90",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

@@ -1,0 +1,36 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "TICKET CP",
+   "quantity": "4",
+   "unit_price": "60.000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "240.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "240.000",
+ "tax_included": null,
+ "amount_paid": "250.000",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred supplier name",
+  "blurred additional line items and details",
+  "blurred transaction date and time"
+ ]
+}

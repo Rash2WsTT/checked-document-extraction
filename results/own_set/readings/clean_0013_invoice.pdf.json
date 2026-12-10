@@ -1,0 +1,58 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-6287",
+ "issue_date": "2026-01-10",
+ "due_date": "2026-02-24",
+ "payment_terms": "Net 45",
+ "currency": "SGD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "1",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "9.95"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "7",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "171.50"
+  }
+ ],
+ "sections": [],
+ "subtotal": "181.45",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "9.07"
+  }
+ ],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "24.00"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "39.28",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "235.66",
+ "tax_included": null,
+ "amount_paid": "70.70",
+ "balance_due": "164.96",
+ "outside_this_version": []
+}

@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Graham, Carrillo and Stark",
+ "document_number": "INV00560855",
+ "issue_date": "2015-02-05",
+ "due_date": "2000-11-25",
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Theory know.",
+   "quantity": "6.00",
+   "unit_price": "89.66",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Anything quality sing.",
+   "quantity": "1.00",
+   "unit_price": "87.73",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Knowledge which.",
+   "quantity": "3.00",
+   "unit_price": "27.57",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Need.",
+   "quantity": "4.00",
+   "unit_price": "56.64",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "934.96",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "927.81",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

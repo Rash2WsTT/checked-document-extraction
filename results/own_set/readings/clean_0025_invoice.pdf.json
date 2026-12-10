@@ -1,0 +1,90 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-6721",
+ "issue_date": "2026-03-28",
+ "due_date": "2026-04-27",
+ "payment_terms": "Net 30",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "10",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": "20",
+   "amount": "76.00"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "5",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": "5",
+   "amount": "34.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "9",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": "20",
+   "amount": "378.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "5",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": "5",
+   "amount": "340.00"
+  },
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "3",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": "20",
+   "amount": "180.00"
+  },
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "3",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": "5",
+   "amount": "73.50"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1081.50",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "126.80",
+   "withheld": false
+  },
+  {
+   "label": "VAT",
+   "rate": "5",
+   "amount": "22.38",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1230.68",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

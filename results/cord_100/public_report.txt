@@ -1,0 +1,102 @@
+PUBLIC TEST SET REPORT: CORD
+CORD: S. Park and others, NAVER CLOVA. huggingface.co/datasets/naver-clova-ix/cord-v2. Licence CC BY 4.0.
+Pictures: the whole test part of the collection, in its own order.
+
+Pictures read: 100 of 100
+  given values: 39 (0 marked OK, 39 marked Check; 0 of them carry the soft-picture mark)
+  turned away (Better picture needed): 61
+  could not be read: 0
+
+MAIN FIELDS, on the pictures that were given values (a field is counted only where the collection has an answer)
+  Total: 37 of 37 (100.0%); right size too: 26
+  Subtotal: 24 of 25 (96.0%); right size too: 19
+  Tax amount: 19 of 19 (100.0%); right size too: 14
+  Line: price: 114 of 114 (100.0%); right size too: 77
+  Line: quantity: 107 of 107 (100.0%)
+  ALL MAIN FIELDS: 301 of 302 (99.6%)
+  Bar: at least 90%. MET.
+
+  The same count when an amount must also have the right SIZE as the tool shows it. Indonesian
+  receipts print sixty thousand as 60.000; this version reads English-style numbers and takes that
+  as sixty. The digits are read right, the size is a thousand times too small.
+  ALL MAIN FIELDS, right size too: 243 of 302 (80.4%). MISSED.
+
+OTHER FIELDS, same pictures
+  Line: name of the item: 106 of 114 (92.9%)
+
+FOR INFORMATION ONLY: the pictures that were turned away. Their values are not given to the user.
+  Main fields the usual reader had right on them: 346 of 360 (96.1%)
+
+Every difference on the pictures that were given values (9):  file | field | the collection's answer | read
+  cord_test_016.png | Line: name of the item | IVINERAL WATER (bundling) 5k | MINERAL WATER (bundling) 5k
+  cord_test_038.jpg | Line: name of the item | DF Fish Fillet Garlc | DF Fish Fillet Garic
+  cord_test_040.png | Line: name of the item | Bakery Aneka Sisir Banana,Pizza,yoko,Mar mer,Daging,abon,keju,cokelat,dll | Bakery Aneka Sisir banana,Pizza,yoko,Marmer,Daging,abon,keju,cokelat,dll
+  cord_test_051.png | Line: name of the item | (TA) NASI GRG TERI MEDAN | (TA) NASI GORG TERI MEDAN
+  cord_test_059.jpg | Line: name of the item | Kepiting 7-8.4ons - Chilly 0.7 1 | Kepiting 7-8.4ons - Chilly 0.7
+  cord_test_067.png | Line: name of the item | CHEESE JOHN | 2005-CHEESE JOHN
+  cord_test_087.png | Line: name of the item | PHOTAI CHIN | PHO TAI CHIN
+  cord_test_089.png | Subtotal | 40,000 | nothing
+  cord_test_098.jpg | Line: name of the item | BLACK PAPPER MEATBALL PAS | BLACK PEPPER MEATBALL PAS
+
+Turned away, and why:
+  cord_test_001.png: Picture too soft (blur 23%, limit 22%): please send a sharper scan or photo.
+  cord_test_002.png: Picture too soft (blur 23%, limit 22%): please send a sharper scan or photo.
+  cord_test_003.png: Picture too soft (blur 48%, limit 22%): please send a sharper scan or photo.
+  cord_test_004.png: Picture too soft (blur 29%, limit 22%): please send a sharper scan or photo.
+  cord_test_005.jpg: Picture not clear enough to rely on (two readers agree on only 86% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_006.png: Picture too soft (blur 39%, limit 22%): please send a sharper scan or photo.
+  cord_test_008.png: Picture too soft (blur 27%, limit 22%): please send a sharper scan or photo.
+  cord_test_009.png: Picture not clear enough to rely on (blur 31%, limit 22%; two readers agree on only 66% of it, limit 90%; read twice, the usual reader gave the same value for only 80% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_011.png: Picture not clear enough to rely on (two readers agree on only 88% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_012.png: Picture too soft (blur 32%, limit 22%): please send a sharper scan or photo.
+  cord_test_013.png: Picture not clear enough to rely on (two readers agree on only 85% of it, limit 90%; read twice, the usual reader gave the same value for only 85% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_014.png: Picture too soft (blur 51%, limit 22%): please send a sharper scan or photo.
+  cord_test_015.png: Picture too soft (blur 30%, limit 22%): please send a sharper scan or photo.
+  cord_test_018.png: Picture not clear enough to rely on (two readers agree on only 72% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_019.png: Picture too soft (blur 53%, limit 22%): please send a sharper scan or photo.
+  cord_test_022.png: Picture too soft (blur 28%, limit 22%): please send a sharper scan or photo.
+  cord_test_024.png: Picture too soft (blur 24%, limit 22%): please send a sharper scan or photo.
+  cord_test_025.png: Picture too soft (blur 39%, limit 22%): please send a sharper scan or photo.
+  cord_test_026.png: Picture not clear enough to rely on (blur 28%, limit 22%; two readers agree on only 75% of it, limit 90%; read twice, the usual reader gave the same value for only 88% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_027.png: Picture not clear enough to rely on (two readers agree on only 87% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_028.png: Picture too soft (blur 26%, limit 22%): please send a sharper scan or photo.
+  cord_test_029.png: Picture not clear enough to rely on (two readers agree on only 80% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_030.png: Picture too soft (blur 30%, limit 22%): please send a sharper scan or photo.
+  cord_test_032.jpg: Picture too soft (blur 24%, limit 22%): please send a sharper scan or photo.
+  cord_test_033.png: Picture not clear enough to rely on (two readers agree on only 72% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_035.png: Picture too soft (blur 34%, limit 22%): please send a sharper scan or photo.
+  cord_test_036.jpg: Picture not clear enough to rely on (blur 23%, limit 22%; two readers agree on only 85% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_037.png: Picture too soft (blur 28%, limit 22%): please send a sharper scan or photo.
+  cord_test_039.png: Picture too soft (blur 32%, limit 22%): please send a sharper scan or photo.
+  cord_test_041.png: Picture too soft (blur 24%, limit 22%): please send a sharper scan or photo.
+  cord_test_042.jpg: Picture not clear enough to rely on (read twice, the usual reader gave the same value for only 81% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_043.jpg: Picture not clear enough to rely on (blur 27%, limit 22%; two readers agree on only 81% of it, limit 90%; read twice, the usual reader gave the same value for only 87% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_046.png: Picture not clear enough to rely on (blur 56%, limit 22%; read twice, the usual reader gave the same value for only 85% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_047.png: Picture not clear enough to rely on (two readers agree on only 85% of it, limit 90%; read twice, the usual reader gave the same value for only 85% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_048.png: Picture not clear enough to rely on (blur 26%, limit 22%; two readers agree on only 81% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_049.png: Picture too soft (blur 23%, limit 22%): please send a sharper scan or photo.
+  cord_test_050.png: Picture too soft (blur 26%, limit 22%): please send a sharper scan or photo.
+  cord_test_052.png: Picture too soft (blur 27%, limit 22%): please send a sharper scan or photo.
+  cord_test_054.png: Picture not clear enough to rely on (read twice, the usual reader gave the same value for only 88% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_055.png: Picture too soft (blur 30%, limit 22%): please send a sharper scan or photo.
+  cord_test_060.png: Picture not clear enough to rely on (read twice, the usual reader gave the same value for only 81% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_063.png: Picture not clear enough to rely on (read twice, the usual reader gave the same value for only 41% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_064.png: Picture too soft (blur 42%, limit 22%): please send a sharper scan or photo.
+  cord_test_065.png: Picture too soft (blur 32%, limit 22%): please send a sharper scan or photo.
+  cord_test_066.png: Picture too soft (blur 25%, limit 22%): please send a sharper scan or photo.
+  cord_test_068.png: Picture too soft (blur 27%, limit 22%): please send a sharper scan or photo.
+  cord_test_070.png: Picture not clear enough to rely on (blur 39%, limit 22%; read twice, the usual reader gave the same value for only 71% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_072.png: Picture too soft (blur 98%, limit 22%): please send a sharper scan or photo.
+  cord_test_073.png: Picture too soft (blur 37%, limit 22%): please send a sharper scan or photo.
+  cord_test_074.jpg: Picture not clear enough to rely on (blur 25%, limit 22%; read twice, the usual reader gave the same value for only 79% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_078.jpg: Picture too soft (blur 57%, limit 22%): please send a sharper scan or photo.
+  cord_test_080.png: Picture not clear enough to rely on (read twice, the usual reader gave the same value for only 88% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_082.png: Picture too soft (blur 33%, limit 22%): please send a sharper scan or photo.
+  cord_test_083.png: Picture too soft (blur 29%, limit 22%): please send a sharper scan or photo.
+  cord_test_086.png: Picture too soft (blur 25%, limit 22%): please send a sharper scan or photo.
+  cord_test_090.png: Picture too soft (blur 24%, limit 22%): please send a sharper scan or photo.
+  cord_test_092.png: Picture too soft (blur 26%, limit 22%): please send a sharper scan or photo.
+  cord_test_093.png: Picture too soft (blur 34%, limit 22%): please send a sharper scan or photo.
+  cord_test_094.png: Picture too soft (blur 25%, limit 22%): please send a sharper scan or photo.
+  cord_test_096.png: Picture too soft (blur 23%, limit 22%): please send a sharper scan or photo.
+  cord_test_097.png: Picture not clear enough to rely on (read twice, the usual reader gave the same value for only 87% of it, limit 90%): please send a sharper scan or photo.

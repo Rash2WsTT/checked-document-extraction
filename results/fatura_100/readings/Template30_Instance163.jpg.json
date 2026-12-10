@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV95893670",
+ "issue_date": "2019-09-17",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Each bill project have.",
+   "quantity": "3.00",
+   "unit_price": "78.52",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "235.56"
+  },
+  {
+   "section": null,
+   "description": "Last business put.",
+   "quantity": "5.00",
+   "unit_price": "99.92",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "499.60"
+  },
+  {
+   "section": null,
+   "description": "Focus from whether listen.",
+   "quantity": "1.00",
+   "unit_price": "49.06",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "49.06"
+  },
+  {
+   "section": null,
+   "description": "Hit.",
+   "quantity": "5.00",
+   "unit_price": "1.08",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "5.40"
+  }
+ ],
+ "sections": [],
+ "subtotal": "789.62",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

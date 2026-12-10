@@ -1,0 +1,48 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "AMBUSH DBL CHS",
+   "quantity": "4",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "60000"
+  },
+  {
+   "section": null,
+   "description": "AMBUSH CHS BUR",
+   "quantity": "10",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "100000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "160000",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "TAX",
+   "rate": null,
+   "amount": "16000",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "176000",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": "176000",
+ "outside_this_version": []
+}

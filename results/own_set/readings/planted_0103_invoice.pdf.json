@@ -1,0 +1,86 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "INV-7098",
+ "issue_date": "2026-10-07",
+ "due_date": "2026-11-21",
+ "payment_terms": "Net 45",
+ "currency": "AUD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "8",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "480.00"
+  },
+  {
+   "section": null,
+   "description": "Cable ties, pack of 100",
+   "quantity": "3",
+   "unit_price": "4.75",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "14.25"
+  },
+  {
+   "section": null,
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "6",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "163.80"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "11",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "350.90"
+  },
+  {
+   "section": null,
+   "description": "Printer service call",
+   "quantity": "4",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "340.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "1348.95",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "15.00"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "5",
+   "amount": "67.45",
+   "withheld": false
+  },
+  {
+   "label": "PST",
+   "rate": "7",
+   "amount": "94.43",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "1525.93",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

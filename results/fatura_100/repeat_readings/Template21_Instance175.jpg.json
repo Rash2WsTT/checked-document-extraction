@@ -1,0 +1,75 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Murphy-Gallegos",
+ "document_number": "INV00371490",
+ "issue_date": "2005-12-11",
+ "due_date": "1995-03-31",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "If notice hear.",
+   "quantity": "1.00",
+   "unit_price": "27.87",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "27.87"
+  },
+  {
+   "section": null,
+   "description": "Though data run.",
+   "quantity": "4.00",
+   "unit_price": "60.11",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "240.44"
+  },
+  {
+   "section": null,
+   "description": "Quality first.",
+   "quantity": "6.00",
+   "unit_price": "0.99",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "5.94"
+  },
+  {
+   "section": null,
+   "description": "Interest stage.",
+   "quantity": "6.00",
+   "unit_price": "38.03",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "228.18"
+  },
+  {
+   "section": null,
+   "description": "Glass parent.",
+   "quantity": "6.00",
+   "unit_price": "49.39",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "296.34"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "6.14",
+   "amount": "49.06",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "836.89",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

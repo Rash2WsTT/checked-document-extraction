@@ -1,0 +1,50 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "Rp",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Kupon 15",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "100000"
+  },
+  {
+   "section": null,
+   "description": "ADD CHICKEN BOX",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "909"
+  }
+ ],
+ "sections": [],
+ "subtotal": "100909",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "PB1",
+   "rate": "10",
+   "amount": "10091",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "111000",
+ "tax_included": null,
+ "amount_paid": "111000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier name and header details blurred"
+ ]
+}

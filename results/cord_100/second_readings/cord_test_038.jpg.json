@@ -1,0 +1,119 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "XLB Org Pork 10x",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "78000"
+  },
+  {
+   "section": null,
+   "description": "Sicito Babi",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "65000"
+  },
+  {
+   "section": null,
+   "description": "Hotplate Tahu",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "58000"
+  },
+  {
+   "section": null,
+   "description": "DF Fish Fillet Garlc",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "108000"
+  },
+  {
+   "section": null,
+   "description": "LM Pork Belly",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "88000"
+  },
+  {
+   "section": null,
+   "description": "Siew Mai",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "38800"
+  },
+  {
+   "section": null,
+   "description": "Kwan Yin Cup",
+   "quantity": "5",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "50000"
+  },
+  {
+   "section": null,
+   "description": "Herbal Jelly",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "38000"
+  },
+  {
+   "section": null,
+   "description": "Onde-Onde",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "38000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "561800",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service charge",
+   "amount": "42135"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "PB1",
+   "rate": null,
+   "amount": "60394",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "664329",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "The supplier name and other header details are blurred out",
+  "The text at the very bottom is cut off"
+ ]
+}

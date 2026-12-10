@@ -1,0 +1,48 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Barnes, Garcia and Martin",
+ "document_number": "INV38331302",
+ "issue_date": "2008-08-29",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "More eat throughout.",
+   "quantity": "2.00",
+   "unit_price": "75.38",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Computer worry.",
+   "quantity": "3.00",
+   "unit_price": "24.93",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "225.55",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "7",
+   "amount": "15.79",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "237.40",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

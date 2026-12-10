@@ -1,0 +1,57 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Saltmarsh Packaging",
+ "document_number": "R-85015",
+ "issue_date": "2026-01-21",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "CAD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "A4 copy paper, 5 reams",
+   "quantity": "9",
+   "unit_price": "24.50",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "220.50"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "2",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "19.90"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "12",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "382.80"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "103.87",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "723.20",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

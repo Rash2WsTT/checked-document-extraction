@@ -1,0 +1,62 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Larkfield Office Supplies",
+ "document_number": "R-10883",
+ "issue_date": "2026-01-10",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "8",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "336.00"
+  },
+  {
+   "section": null,
+   "description": "Black toner cartridge",
+   "quantity": "6",
+   "unit_price": "68.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "408.00"
+  },
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "1",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "31.90"
+  }
+ ],
+ "sections": [],
+ "subtotal": "775.90",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service charge 10%",
+   "amount": "77.59"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "20",
+   "amount": "129.32",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "853.49",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

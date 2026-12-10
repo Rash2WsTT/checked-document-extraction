@@ -1,0 +1,45 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "Topping Milo Sparkle (untuk 1 Porsi)",
+   "quantity": "1",
+   "unit_price": "1.250",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "1.250"
+  },
+  {
+   "section": null,
+   "description": "Bola Ubi Mini Original (14 Pcs)",
+   "quantity": "2",
+   "unit_price": "12.500",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "25.000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "26.250",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "26.250",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier name and details blurred",
+  "Date and transaction details blurred",
+  "Paid amount blurred"
+ ]
+}

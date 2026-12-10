@@ -1,0 +1,121 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Juniper Lane Cafe",
+ "document_number": "INV-9785",
+ "issue_date": "2026-09-09",
+ "due_date": "2026-10-24",
+ "payment_terms": "Net 45",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": "Office",
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "4",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "109.20"
+  },
+  {
+   "section": "Office",
+   "description": "Coffee beans, 1 kg",
+   "quantity": "6",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "98.40"
+  },
+  {
+   "section": "Office",
+   "description": "Potting compost, 50 L",
+   "quantity": "11",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "109.45"
+  },
+  {
+   "section": "Office",
+   "description": "Wall paint, 10 L",
+   "quantity": "10",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "420.00"
+  },
+  {
+   "section": "Office",
+   "description": "Desk lamp, LED",
+   "quantity": "11",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "350.90"
+  },
+  {
+   "section": "Office",
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "5",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "300.00"
+  },
+  {
+   "section": "Workshop",
+   "description": "Printer service call",
+   "quantity": "1",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "85.00"
+  },
+  {
+   "section": "Workshop",
+   "description": "Business cards, 500",
+   "quantity": "12",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "660.00"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Office",
+   "subtotal": "1387.95"
+  },
+  {
+   "name": "Workshop",
+   "subtotal": "745.00"
+  }
+ ],
+ "subtotal": "2132.95",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "106.65"
+  }
+ ],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "15.00"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "Sales tax",
+   "rate": "8",
+   "amount": "162.10",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "2203.40",
+ "tax_included": null,
+ "amount_paid": "661.02",
+ "balance_due": "1542.38",
+ "outside_this_version": []
+}

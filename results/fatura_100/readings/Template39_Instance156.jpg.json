@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV87921002",
+ "issue_date": "2008-04-21",
+ "due_date": "2020-11-18",
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Recognize box.",
+   "quantity": "2.00",
+   "unit_price": "60.99",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "121.98"
+  },
+  {
+   "section": null,
+   "description": "North field information.",
+   "quantity": "5.00",
+   "unit_price": "93.45",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "467.25"
+  },
+  {
+   "section": null,
+   "description": "Small land less.",
+   "quantity": "2.00",
+   "unit_price": "59.42",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "118.84"
+  },
+  {
+   "section": null,
+   "description": "Down plan money.",
+   "quantity": "2.00",
+   "unit_price": "17.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "34.80"
+  }
+ ],
+ "sections": [],
+ "subtotal": "742.87",
+ "discounts": [
+  {
+   "label": "DISCOUNT(4.41%)",
+   "amount": "32.76"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "4.30",
+   "amount": "31.95",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": null,
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

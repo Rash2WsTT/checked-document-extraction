@@ -1,0 +1,80 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "42",
+ "issue_date": "2004-12-31",
+ "due_date": "2017-09-13",
+ "payment_terms": "Total payment due in 14 days.",
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Best official.",
+   "quantity": "3.00",
+   "unit_price": "70.70",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "212.10"
+  },
+  {
+   "section": null,
+   "description": "Example take.",
+   "quantity": "2.00",
+   "unit_price": "13.13",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "26.26"
+  },
+  {
+   "section": null,
+   "description": "Rock.",
+   "quantity": "1.00",
+   "unit_price": "11.29",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "11.29"
+  },
+  {
+   "section": null,
+   "description": "Situation hundred upon.",
+   "quantity": "6.00",
+   "unit_price": "89.18",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "535.08"
+  },
+  {
+   "section": null,
+   "description": "Life note.",
+   "quantity": "1.00",
+   "unit_price": "90.18",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "90.18"
+  }
+ ],
+ "sections": [],
+ "subtotal": "874.91",
+ "discounts": [
+  {
+   "label": "DISCOUNT(2.56%)",
+   "amount": "22.4"
+  }
+ ],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "6.71",
+   "amount": "58.67",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "891.06",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

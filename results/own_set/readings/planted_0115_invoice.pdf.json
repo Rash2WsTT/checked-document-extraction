@@ -1,0 +1,39 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": true,
+ "supplier_name": "Brindle & Moss Hardware",
+ "document_number": "CN-7982",
+ "issue_date": "2026-05-30",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Coffee beans, 1 kg",
+   "quantity": "2",
+   "unit_price": "-16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "-32.80"
+  }
+ ],
+ "sections": [],
+ "subtotal": "-32.80",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "-3.28",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "-26.08",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

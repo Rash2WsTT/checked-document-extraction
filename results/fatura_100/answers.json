@@ -1,0 +1,809 @@
+{
+ "collection": "FATURA",
+ "credit": "FATURA: M. Limam, M. Dhiaf, Y. Kessentini, Digital Research Center of Sfax. zenodo.org/records/10371464. Licence CC BY 4.0.",
+ "picked": "2 pictures from each of 50 layouts, picked with random seed 7127",
+ "documents": {
+  "Template1_Instance42.jpg": {
+   "issue_date": "2004-12-31",
+   "due_date": "2017-09-13",
+   "total": "891.06",
+   "subtotal": "874.91",
+   "tax": "58.67",
+   "discount": "22.4",
+   "total_printed_as": "TOTAL"
+  },
+  "Template1_Instance60.jpg": {
+   "issue_date": "2006-01-03",
+   "due_date": "1997-08-12",
+   "total": "431.11",
+   "subtotal": "412.60",
+   "tax": "28.54",
+   "discount": "19.64",
+   "total_printed_as": "TOTAL"
+  },
+  "Template2_Instance6.jpg": {
+   "number": "INV92485199",
+   "issue_date": "1999-07-08",
+   "total": "1502.92",
+   "supplier_name": "Barnes, Garcia and Martin",
+   "subtotal": "1475.37",
+   "total_printed_as": "TOTAL"
+  },
+  "Template2_Instance29.jpg": {
+   "number": "INV38331302",
+   "issue_date": "2008-08-29",
+   "total": "237.40",
+   "supplier_name": "Barnes, Garcia and Martin",
+   "subtotal": "225.55",
+   "total_printed_as": "TOTAL"
+  },
+  "Template3_Instance54.jpg": {
+   "number": "INV/14-26/810",
+   "issue_date": "2016-07-25",
+   "due_date": "2014-05-25",
+   "total": "403.96",
+   "supplier_name": "Kirk, Murphy and Daniels",
+   "tax": "17.21",
+   "total_printed_as": "TOTAL"
+  },
+  "Template3_Instance57.jpg": {
+   "number": "2106-418",
+   "issue_date": "2022-03-20",
+   "due_date": "2003-06-15",
+   "total": "677.22",
+   "supplier_name": "Kirk, Murphy and Daniels",
+   "tax": "24.30",
+   "total_printed_as": "TOTAL"
+  },
+  "Template4_Instance63.jpg": {
+   "issue_date": "2002-03-15",
+   "due_date": "1999-10-08",
+   "total": "397.49",
+   "supplier_name": "Huff-Bryan",
+   "subtotal": "388.60",
+   "discount": "12.44",
+   "total_printed_as": "TOTAL"
+  },
+  "Template4_Instance169.jpg": {
+   "issue_date": "2022-07-23",
+   "due_date": "2007-03-22",
+   "total": "720.84",
+   "supplier_name": "Huff-Bryan",
+   "subtotal": "719.08",
+   "discount": "7.98",
+   "total_printed_as": "TOTAL"
+  },
+  "Template5_Instance170.jpg": {
+   "number": "1Y1M9d-452",
+   "issue_date": "1998-01-12",
+   "total": "706.95",
+   "supplier_name": "Bailey Group",
+   "subtotal": "679.04",
+   "tax": "36.13",
+   "total_printed_as": "BALANCE DUE"
+  },
+  "Template5_Instance175.jpg": {
+   "number": "INV83522002",
+   "issue_date": "2008-01-03",
+   "total": "1203.25",
+   "supplier_name": "Bailey Group",
+   "subtotal": "1183.88",
+   "tax": "64.59",
+   "total_printed_as": "BALANCE DUE"
+  },
+  "Template6_Instance25.jpg": {
+   "number": "8Y3M9d-582",
+   "issue_date": "2012-09-29",
+   "total": "775.72",
+   "supplier_name": "Phillips, Thomas and Malone",
+   "subtotal": "745.04",
+   "tax": "38.58",
+   "total_printed_as": "TOTAL"
+  },
+  "Template6_Instance158.jpg": {
+   "number": "INV90864171",
+   "issue_date": "1996-12-26",
+   "total": "208.82",
+   "supplier_name": "Phillips, Thomas and Malone",
+   "subtotal": "205.51",
+   "tax": "13.13",
+   "total_printed_as": "TOTAL"
+  },
+  "Template7_Instance59.jpg": {
+   "number": "9696-199",
+   "issue_date": "2023-01-10",
+   "due_date": "2009-01-16",
+   "total": "677.84",
+   "supplier_name": "White and Sons",
+   "subtotal": "661.24",
+   "total_printed_as": "TOTAL"
+  },
+  "Template7_Instance168.jpg": {
+   "number": "INV/46-75/755",
+   "issue_date": "2022-01-25",
+   "due_date": "1999-01-17",
+   "total": "763.16",
+   "supplier_name": "White and Sons",
+   "subtotal": "739.01",
+   "total_printed_as": "TOTAL"
+  },
+  "Template8_Instance102.jpg": {
+   "number": "INV00560855",
+   "issue_date": "2015-02-05",
+   "due_date": "2000-11-25",
+   "total": "927.81",
+   "supplier_name": "Graham, Carrillo and Stark",
+   "subtotal": "934.96",
+   "total_printed_as": "TOTAL"
+  },
+  "Template8_Instance160.jpg": {
+   "number": "9570-880",
+   "issue_date": "2018-03-26",
+   "due_date": "2001-06-07",
+   "total": "1120.04",
+   "supplier_name": "Graham, Carrillo and Stark",
+   "subtotal": "1099.60",
+   "total_printed_as": "TOTAL"
+  },
+  "Template9_Instance58.jpg": {
+   "number": "INV/76-73/797",
+   "issue_date": "2021-10-29",
+   "total": "305.17",
+   "supplier_name": "Navarro, Ford and Bryan",
+   "total_printed_as": "TOTAL"
+  },
+  "Template9_Instance59.jpg": {
+   "number": "5Y7M7d-956",
+   "issue_date": "2014-10-07",
+   "total": "113.29",
+   "supplier_name": "Navarro, Ford and Bryan",
+   "total_printed_as": "TOTAL"
+  },
+  "Template10_Instance100.jpg": {
+   "number": "INV43749404",
+   "issue_date": "2007-09-05",
+   "due_date": "2013-12-02",
+   "total": "634.39",
+   "supplier_name": "Mclean-Cochran",
+   "discount": "21.42",
+   "total_printed_as": "TOTAL"
+  },
+  "Template10_Instance118.jpg": {
+   "number": "INV92194248",
+   "issue_date": "2016-12-15",
+   "due_date": "2010-06-26",
+   "total": "134.64",
+   "supplier_name": "Mclean-Cochran",
+   "discount": "2.1",
+   "total_printed_as": "TOTAL"
+  },
+  "Template11_Instance104.jpg": {
+   "number": "1163-405",
+   "issue_date": "2011-11-28",
+   "due_date": "2022-09-01",
+   "total": "376.94",
+   "subtotal": "367.65",
+   "tax": "22.89",
+   "discount": "13.57",
+   "total_printed_as": "TOTAL"
+  },
+  "Template11_Instance130.jpg": {
+   "number": "5Y4M1d-546",
+   "issue_date": "2018-02-24",
+   "due_date": "2007-02-19",
+   "total": "485.97",
+   "subtotal": "474.69",
+   "tax": "23.24",
+   "discount": "15.14",
+   "total_printed_as": "TOTAL"
+  },
+  "Template12_Instance4.jpg": {
+   "number": "INV36321762",
+   "issue_date": "2013-11-02",
+   "due_date": "2011-08-11",
+   "total": "859.77",
+   "supplier_name": "Richardson-Davis",
+   "subtotal": "868.98",
+   "tax": "32.85",
+   "discount": "26.59",
+   "total_printed_as": "TOTAL"
+  },
+  "Template12_Instance148.jpg": {
+   "number": "INV61624996",
+   "issue_date": "1998-11-17",
+   "due_date": "2010-07-02",
+   "total": "564.39",
+   "supplier_name": "Richardson-Davis",
+   "subtotal": "560.19",
+   "tax": "24.59",
+   "discount": "17.76",
+   "total_printed_as": "TOTAL"
+  },
+  "Template13_Instance153.jpg": {
+   "issue_date": "1996-10-20",
+   "due_date": "2009-10-05",
+   "total": "522.86",
+   "supplier_name": "Fernandez PLC",
+   "total_printed_as": "TOTAL"
+  },
+  "Template13_Instance184.jpg": {
+   "issue_date": "2014-11-26",
+   "due_date": "2005-10-19",
+   "total": "763.61",
+   "supplier_name": "Fernandez PLC",
+   "total_printed_as": "TOTAL"
+  },
+  "Template14_Instance71.jpg": {
+   "number": "INV/60-39/946",
+   "issue_date": "2016-08-04",
+   "due_date": "1997-06-28",
+   "total": "963.76",
+   "supplier_name": "Faulkner LLC",
+   "discount": "33.6",
+   "total_printed_as": "TOTAL"
+  },
+  "Template14_Instance105.jpg": {
+   "number": "5Y7M1d-943",
+   "issue_date": "2016-06-04",
+   "due_date": "2008-06-14",
+   "total": "78.16",
+   "supplier_name": "Faulkner LLC",
+   "discount": "2.13",
+   "total_printed_as": "TOTAL"
+  },
+  "Template15_Instance5.jpg": {
+   "number": "INV/88-04/354",
+   "issue_date": "2015-08-19",
+   "due_date": "2013-07-14",
+   "subtotal": "439.59",
+   "discount": "18.42"
+  },
+  "Template15_Instance18.jpg": {
+   "number": "9344-555",
+   "issue_date": "2018-06-17",
+   "due_date": "2014-12-16",
+   "subtotal": "423.37",
+   "discount": "13.46"
+  },
+  "Template16_Instance9.jpg": {
+   "number": "4201-850",
+   "issue_date": "2016-06-04",
+   "total": "368.78",
+   "supplier_name": "Woods-Gibbs",
+   "subtotal": "368.47",
+   "total_printed_as": "TOTAL"
+  },
+  "Template16_Instance69.jpg": {
+   "number": "INV/02-96/757",
+   "issue_date": "2016-05-28",
+   "total": "689.84",
+   "supplier_name": "Woods-Gibbs",
+   "subtotal": "673.03",
+   "total_printed_as": "TOTAL"
+  },
+  "Template17_Instance35.jpg": {
+   "number": "1Y5M2d-466",
+   "issue_date": "2000-12-07",
+   "due_date": "2013-09-21",
+   "total": "1178.78",
+   "supplier_name": "Berg, Ward and Wright",
+   "subtotal": "1162.18",
+   "tax": "40.42",
+   "total_printed_as": "TOTAL"
+  },
+  "Template17_Instance51.jpg": {
+   "number": "4058-985",
+   "issue_date": "2015-11-03",
+   "due_date": "2008-05-13",
+   "total": "507.90",
+   "supplier_name": "Berg, Ward and Wright",
+   "subtotal": "490.46",
+   "tax": "33.82",
+   "total_printed_as": "TOTAL"
+  },
+  "Template18_Instance19.jpg": {
+   "number": "INV09864256",
+   "issue_date": "2007-10-19",
+   "due_date": "2022-08-04",
+   "total": "519.88",
+   "supplier_name": "Montgomery, Harrison and Vaughan",
+   "subtotal": "510.12",
+   "tax": "28.63",
+   "discount": "21.94",
+   "total_printed_as": "TOTAL"
+  },
+  "Template18_Instance24.jpg": {
+   "number": "5Y7M9d-503",
+   "issue_date": "2008-10-22",
+   "due_date": "1997-09-01",
+   "total": "615.73",
+   "supplier_name": "Montgomery, Harrison and Vaughan",
+   "subtotal": "611.61",
+   "tax": "33.91",
+   "discount": "11.38",
+   "total_printed_as": "TOTAL"
+  },
+  "Template19_Instance13.jpg": {
+   "number": "2528-595",
+   "issue_date": "1993-08-13",
+   "due_date": "2003-01-09",
+   "supplier_name": "Yoder LLC"
+  },
+  "Template19_Instance127.jpg": {
+   "number": "6529-536",
+   "issue_date": "2000-08-16",
+   "due_date": "2002-12-27",
+   "supplier_name": "Yoder LLC"
+  },
+  "Template20_Instance100.jpg": {
+   "number": "2Y4M9d-441",
+   "total": "215.26",
+   "supplier_name": "Foster, Wells and Martin",
+   "subtotal": "206.58",
+   "total_printed_as": "TOTAL"
+  },
+  "Template20_Instance140.jpg": {
+   "number": "2Y2M1d-619",
+   "total": "1114.99",
+   "supplier_name": "Foster, Wells and Martin",
+   "subtotal": "1074.09",
+   "total_printed_as": "TOTAL"
+  },
+  "Template21_Instance147.jpg": {
+   "number": "INV34314204",
+   "issue_date": "2008-10-04",
+   "due_date": "2008-10-25",
+   "total": "110.97",
+   "supplier_name": "Murphy-Gallegos",
+   "tax": "4.68",
+   "total_printed_as": "TOTAL"
+  },
+  "Template21_Instance175.jpg": {
+   "number": "INV00371490",
+   "issue_date": "2005-12-11",
+   "due_date": "1995-03-31",
+   "total": "836.89",
+   "supplier_name": "Murphy-Gallegos",
+   "tax": "49.06",
+   "total_printed_as": "TOTAL"
+  },
+  "Template22_Instance5.jpg": {
+   "number": "5Y9M1d-349",
+   "issue_date": "2021-03-24",
+   "due_date": "1993-04-19",
+   "total": "418.00",
+   "tax": "15.63",
+   "discount": "11.51",
+   "total_printed_as": "TOTAL"
+  },
+  "Template22_Instance122.jpg": {
+   "number": "7288-959",
+   "issue_date": "2012-12-04",
+   "due_date": "2015-12-27",
+   "total": "851.86",
+   "tax": "44.83",
+   "discount": "34.01",
+   "total_printed_as": "TOTAL"
+  },
+  "Template23_Instance130.jpg": {
+   "number": "INV/80-04/060",
+   "issue_date": "2018-06-29",
+   "total": "450.67",
+   "supplier_name": "King, Richards and Roy",
+   "total_printed_as": "TOTAL"
+  },
+  "Template23_Instance185.jpg": {
+   "number": "INV95201403",
+   "issue_date": "2019-04-29",
+   "total": "308.51",
+   "supplier_name": "King, Richards and Roy",
+   "total_printed_as": "TOTAL"
+  },
+  "Template24_Instance72.jpg": {
+   "number": "5661-323",
+   "issue_date": "1997-08-03",
+   "supplier_name": "Patel-Reid",
+   "subtotal": "737.04"
+  },
+  "Template24_Instance139.jpg": {
+   "number": "INV33665166",
+   "issue_date": "2006-02-07",
+   "supplier_name": "Patel-Reid",
+   "subtotal": "691.46"
+  },
+  "Template25_Instance68.jpg": {
+   "number": "INV57480343",
+   "issue_date": "2003-07-20",
+   "due_date": "2016-03-14",
+   "total": "501.71",
+   "supplier_name": "Kelly-Moss",
+   "subtotal": "481.64",
+   "total_printed_as": "TOTAL"
+  },
+  "Template25_Instance81.jpg": {
+   "number": "INV/59-65/019",
+   "issue_date": "2016-02-14",
+   "due_date": "2004-04-15",
+   "total": "227.54",
+   "supplier_name": "Kelly-Moss",
+   "subtotal": "220.70",
+   "total_printed_as": "TOTAL"
+  },
+  "Template26_Instance47.jpg": {
+   "number": "INV97813901",
+   "issue_date": "1996-10-02",
+   "due_date": "2022-12-24",
+   "supplier_name": "Jensen Group"
+  },
+  "Template26_Instance144.jpg": {
+   "number": "8Y4M4d-634",
+   "issue_date": "2013-10-08",
+   "due_date": "2002-08-21",
+   "supplier_name": "Jensen Group"
+  },
+  "Template27_Instance172.jpg": {
+   "number": "INV38525803",
+   "issue_date": "2013-12-13"
+  },
+  "Template27_Instance193.jpg": {
+   "number": "INV63465141",
+   "issue_date": "2000-07-11"
+  },
+  "Template28_Instance61.jpg": {
+   "issue_date": "2014-11-10",
+   "total": "1335.70",
+   "subtotal": "1294.77",
+   "tax": "81.97",
+   "total_printed_as": "TOTAL"
+  },
+  "Template28_Instance130.jpg": {
+   "issue_date": "2014-01-18",
+   "total": "278.87",
+   "subtotal": "281.46",
+   "tax": "10.24",
+   "total_printed_as": "TOTAL"
+  },
+  "Template29_Instance70.jpg": {
+   "number": "INV35753355",
+   "issue_date": "2013-11-17",
+   "total": "720.28",
+   "subtotal": "700.46",
+   "tax": "30.75",
+   "total_printed_as": "TOTAL"
+  },
+  "Template29_Instance145.jpg": {
+   "number": "3Y8M9d-215",
+   "issue_date": "1997-09-03",
+   "total": "992.55",
+   "subtotal": "978.90",
+   "tax": "41.55",
+   "total_printed_as": "TOTAL"
+  },
+  "Template30_Instance163.jpg": {
+   "number": "INV95893670",
+   "issue_date": "2019-09-17",
+   "subtotal": "789.62"
+  },
+  "Template30_Instance199.jpg": {
+   "number": "INV/68-61/218",
+   "issue_date": "2006-05-31",
+   "subtotal": "211.44"
+  },
+  "Template31_Instance147.jpg": {
+   "number": "2Y7M4d-449",
+   "issue_date": "2013-12-23",
+   "total": "649.76",
+   "subtotal": "634.09",
+   "tax": "38.24",
+   "total_printed_as": "TOTAL"
+  },
+  "Template31_Instance199.jpg": {
+   "number": "3Y2M7d-244",
+   "issue_date": "2005-08-26",
+   "total": "237.77",
+   "subtotal": "233.57",
+   "tax": "15.15",
+   "total_printed_as": "TOTAL"
+  },
+  "Template32_Instance73.jpg": {
+   "number": "3993-757",
+   "issue_date": "2012-03-04",
+   "total": "761.52",
+   "supplier_name": "Miller Inc",
+   "subtotal": "738.80",
+   "total_printed_as": "TOTAL"
+  },
+  "Template32_Instance155.jpg": {
+   "number": "5Y8M1d-358",
+   "issue_date": "2000-11-28",
+   "total": "763.82",
+   "supplier_name": "Miller Inc",
+   "subtotal": "746.12",
+   "total_printed_as": "TOTAL"
+  },
+  "Template33_Instance143.jpg": {
+   "number": "INV/91-32/655",
+   "issue_date": "2000-12-20",
+   "due_date": "2016-01-02",
+   "total": "862.60",
+   "supplier_name": "Duran, Morgan and Lopez",
+   "subtotal": "829.82",
+   "total_printed_as": "BALANCE DUE"
+  },
+  "Template33_Instance189.jpg": {
+   "number": "INV84959282",
+   "issue_date": "2003-07-13",
+   "due_date": "2015-10-02",
+   "total": "755.36",
+   "supplier_name": "Duran, Morgan and Lopez",
+   "subtotal": "727.97",
+   "total_printed_as": "BALANCE DUE"
+  },
+  "Template34_Instance73.jpg": {
+   "number": "INV/10-86/538",
+   "issue_date": "1993-01-21",
+   "total": "590.04",
+   "total_printed_as": "TOTAL"
+  },
+  "Template34_Instance175.jpg": {
+   "number": "INV/07-31/339",
+   "issue_date": "1998-01-31",
+   "total": "1276.55",
+   "total_printed_as": "TOTAL"
+  },
+  "Template35_Instance18.jpg": {
+   "number": "0950-334",
+   "issue_date": "2002-08-25",
+   "total": "752.05",
+   "total_printed_as": "TOTAL"
+  },
+  "Template35_Instance21.jpg": {
+   "number": "1697-705",
+   "issue_date": "2015-02-14",
+   "total": "874.84",
+   "total_printed_as": "TOTAL"
+  },
+  "Template36_Instance108.jpg": {
+   "number": "INV/84-28/216",
+   "issue_date": "2007-09-15",
+   "subtotal": "282.36"
+  },
+  "Template36_Instance157.jpg": {
+   "number": "1Y8M7d-210",
+   "issue_date": "2001-03-27",
+   "subtotal": "433.41"
+  },
+  "Template37_Instance73.jpg": {
+   "issue_date": "2007-03-22",
+   "due_date": "2016-02-15",
+   "subtotal": "1023.68",
+   "tax": "50.03"
+  },
+  "Template37_Instance168.jpg": {
+   "issue_date": "2007-09-11",
+   "due_date": "2019-05-12",
+   "subtotal": "541.25",
+   "tax": "21.02"
+  },
+  "Template38_Instance125.jpg": {
+   "number": "INV07704905",
+   "issue_date": "2016-11-29",
+   "due_date": "1995-11-13",
+   "total": "722.80",
+   "subtotal": "698.19",
+   "total_printed_as": "BALANCE DUE"
+  },
+  "Template38_Instance189.jpg": {
+   "number": "INV71085624",
+   "issue_date": "2007-06-14",
+   "due_date": "2012-06-08",
+   "total": "754.08",
+   "subtotal": "749.54",
+   "total_printed_as": "BALANCE DUE"
+  },
+  "Template39_Instance78.jpg": {
+   "number": "INV/48-88/363",
+   "issue_date": "2017-06-09",
+   "due_date": "2015-03-03",
+   "subtotal": "562.71",
+   "tax": "37.80",
+   "discount": "22.11"
+  },
+  "Template39_Instance156.jpg": {
+   "number": "INV87921002",
+   "issue_date": "2008-04-21",
+   "due_date": "2020-11-18",
+   "subtotal": "742.87",
+   "tax": "31.95",
+   "discount": "32.76"
+  },
+  "Template40_Instance26.jpg": {
+   "number": "INV/19-62/218",
+   "issue_date": "1997-08-26",
+   "due_date": "2014-11-01",
+   "total": "523.34",
+   "supplier_name": "Parker, Phillips and Thomas",
+   "subtotal": "525.10",
+   "total_printed_as": "TOTAL"
+  },
+  "Template40_Instance133.jpg": {
+   "number": "INV90087059",
+   "issue_date": "2000-08-22",
+   "due_date": "2012-12-30",
+   "total": "340.78",
+   "supplier_name": "Parker, Phillips and Thomas",
+   "subtotal": "327.71",
+   "total_printed_as": "TOTAL"
+  },
+  "Template41_Instance20.jpg": {
+   "number": "6402-109",
+   "issue_date": "2019-11-21",
+   "total": "592.36",
+   "supplier_name": "Buchanan and Sons",
+   "subtotal": "573.81",
+   "total_printed_as": "TOTAL"
+  },
+  "Template41_Instance41.jpg": {
+   "number": "INV80683377",
+   "issue_date": "2013-03-25",
+   "total": "1093.34",
+   "supplier_name": "Buchanan and Sons",
+   "subtotal": "1108.77",
+   "total_printed_as": "TOTAL"
+  },
+  "Template42_Instance18.jpg": {
+   "number": "INV25802461",
+   "issue_date": "1999-12-29",
+   "due_date": "2022-06-01",
+   "supplier_name": "White-Owens"
+  },
+  "Template42_Instance123.jpg": {
+   "number": "7444-247",
+   "issue_date": "1994-07-14",
+   "due_date": "1999-02-15",
+   "supplier_name": "White-Owens"
+  },
+  "Template43_Instance118.jpg": {
+   "number": "INV80363237",
+   "issue_date": "2004-02-11",
+   "due_date": "2012-11-22",
+   "total": "684.51",
+   "subtotal": "662.62",
+   "tax": "40.71",
+   "discount": "26.31",
+   "total_printed_as": "TOTAL"
+  },
+  "Template43_Instance140.jpg": {
+   "number": "6004-484",
+   "issue_date": "1996-06-23",
+   "due_date": "2002-06-02",
+   "total": "1210.80",
+   "subtotal": "1157.97",
+   "tax": "70.20",
+   "discount": "52.11",
+   "total_printed_as": "TOTAL"
+  },
+  "Template44_Instance130.jpg": {
+   "number": "INV/26-02/304",
+   "issue_date": "1996-10-30",
+   "total": "509.94",
+   "supplier_name": "Knight, Huffman and Moore",
+   "subtotal": "514.76",
+   "tax": "18.14",
+   "total_printed_as": "TOTAL"
+  },
+  "Template44_Instance186.jpg": {
+   "number": "INV76532416",
+   "issue_date": "1996-09-22",
+   "total": "985.61",
+   "supplier_name": "Knight, Huffman and Moore",
+   "subtotal": "956.95",
+   "tax": "57.08",
+   "total_printed_as": "TOTAL"
+  },
+  "Template45_Instance112.jpg": {
+   "number": "INV/45-86/863",
+   "issue_date": "2017-10-21",
+   "total": "841.11",
+   "supplier_name": "Patton, Ortiz and Moore",
+   "total_printed_as": "TOTAL"
+  },
+  "Template45_Instance160.jpg": {
+   "number": "INV11898787",
+   "issue_date": "2022-05-16",
+   "total": "600.38",
+   "supplier_name": "Patton, Ortiz and Moore",
+   "total_printed_as": "TOTAL"
+  },
+  "Template46_Instance120.jpg": {
+   "number": "7Y7M7d-869",
+   "issue_date": "1994-02-23",
+   "due_date": "2020-01-07",
+   "total": "774.25",
+   "supplier_name": "Morton-Leach",
+   "subtotal": "768.01",
+   "tax": "25.59",
+   "total_printed_as": "TOTAL"
+  },
+  "Template46_Instance146.jpg": {
+   "number": "INV12497396",
+   "issue_date": "1994-08-27",
+   "due_date": "2011-04-16",
+   "total": "34.77",
+   "supplier_name": "Morton-Leach",
+   "subtotal": "34.84",
+   "tax": "1.44",
+   "total_printed_as": "TOTAL"
+  },
+  "Template47_Instance15.jpg": {
+   "number": "INV61629858",
+   "issue_date": "1994-10-22",
+   "due_date": "2008-01-23",
+   "total": "316.64",
+   "supplier_name": "Rogers, Olson and Sanders",
+   "total_printed_as": "TOTAL"
+  },
+  "Template47_Instance122.jpg": {
+   "number": "INV98748997",
+   "issue_date": "2011-04-02",
+   "due_date": "2006-10-18",
+   "total": "1156.71",
+   "supplier_name": "Rogers, Olson and Sanders",
+   "total_printed_as": "TOTAL"
+  },
+  "Template48_Instance4.jpg": {
+   "number": "4Y7M4d-038",
+   "issue_date": "1996-04-14",
+   "due_date": "1994-06-07",
+   "total": "1544.36",
+   "supplier_name": "Brooks LLC",
+   "subtotal": "1554.79",
+   "total_printed_as": "BALANCE DUE"
+  },
+  "Template48_Instance152.jpg": {
+   "number": "3095-195",
+   "issue_date": "2005-03-09",
+   "due_date": "2013-10-30",
+   "total": "467.07",
+   "supplier_name": "Brooks LLC",
+   "subtotal": "448.10",
+   "total_printed_as": "BALANCE DUE"
+  },
+  "Template49_Instance54.jpg": {
+   "number": "5Y6M1d-209",
+   "issue_date": "2004-06-25",
+   "total": "94.07",
+   "supplier_name": "Robinson-Carson",
+   "subtotal": "90.16",
+   "total_printed_as": "BALANCE DUE"
+  },
+  "Template49_Instance167.jpg": {
+   "number": "5Y2M3d-620",
+   "issue_date": "2014-09-21",
+   "total": "467.37",
+   "supplier_name": "Robinson-Carson",
+   "subtotal": "448.86",
+   "total_printed_as": "BALANCE DUE"
+  },
+  "Template50_Instance45.jpg": {
+   "issue_date": "2002-09-07",
+   "due_date": "1998-05-21",
+   "total": "349.25",
+   "supplier_name": "Stein-Fernandez",
+   "subtotal": "334.35",
+   "tax": "20.35",
+   "discount": "16.08",
+   "total_printed_as": "TOTAL"
+  },
+  "Template50_Instance66.jpg": {
+   "issue_date": "2014-05-20",
+   "due_date": "2019-07-25",
+   "total": "1125.87",
+   "supplier_name": "Stein-Fernandez",
+   "subtotal": "1103.16",
+   "tax": "63.86",
+   "discount": "45.23",
+   "total_printed_as": "TOTAL"
+  }
+ }
+}

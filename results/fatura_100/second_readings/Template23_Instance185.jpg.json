@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "King, Richards and Roy",
+ "document_number": "INV95201403",
+ "issue_date": "2019-04-29",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Current agreement industry same.",
+   "quantity": "2.00",
+   "unit_price": "73.34",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "146.68"
+  },
+  {
+   "section": null,
+   "description": "Life.",
+   "quantity": "3.00",
+   "unit_price": "49.65",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "148.95"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "308.51",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

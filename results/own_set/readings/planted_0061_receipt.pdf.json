@@ -1,0 +1,84 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": "Tidewater Print Co.",
+ "document_number": "R-68395",
+ "issue_date": "2026-07-03",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Desk lamp, LED",
+   "quantity": "1",
+   "unit_price": "31.90",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "31.90"
+  },
+  {
+   "section": null,
+   "description": "Business cards, 500",
+   "quantity": "2",
+   "unit_price": "55.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "110.00"
+  },
+  {
+   "section": null,
+   "description": "Whiteboard markers, set of 8",
+   "quantity": "10",
+   "unit_price": "7.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "76.00"
+  },
+  {
+   "section": null,
+   "description": "Wall paint, 10 L",
+   "quantity": "2",
+   "unit_price": "42.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "84.00"
+  },
+  {
+   "section": null,
+   "description": "Safety gloves, pair",
+   "quantity": "6",
+   "unit_price": "6.80",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "40.80"
+  },
+  {
+   "section": null,
+   "description": "Potting compost, 50 L",
+   "quantity": "6",
+   "unit_price": "9.95",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "59.70"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "GST",
+   "rate": "10",
+   "amount": "36.58",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "403.40",
+ "tax_included": true,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

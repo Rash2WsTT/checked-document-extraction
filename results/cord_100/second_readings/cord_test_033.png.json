@@ -1,0 +1,70 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "GRILLED BABY POTATO (R",
+   "quantity": "1",
+   "unit_price": "50500",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "50500"
+  },
+  {
+   "section": null,
+   "description": "HOT TUNA",
+   "quantity": "1",
+   "unit_price": "67000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "67000"
+  },
+  {
+   "section": null,
+   "description": "HOT TUNA",
+   "quantity": "1",
+   "unit_price": "67000",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "67000"
+  }
+ ],
+ "sections": [],
+ "subtotal": "117500",
+ "discounts": [
+  {
+   "label": "Disc -100%(ITM06)",
+   "amount": "67000"
+  }
+ ],
+ "charges": [
+  {
+   "label": "SVC CHG 6%",
+   "amount": "11070"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "PB1",
+   "rate": "10",
+   "amount": "19557",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "148127",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier name and details blurred",
+  "Receipt header information blurred"
+ ]
+}

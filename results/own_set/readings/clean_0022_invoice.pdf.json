@@ -1,0 +1,85 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Fernbank Garden Centre",
+ "document_number": "INV-4425",
+ "issue_date": "2026-05-28",
+ "due_date": "2026-07-12",
+ "payment_terms": "Net 45",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "section": "Goods",
+   "description": "Printer service call",
+   "quantity": "6",
+   "unit_price": "85.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "510.00"
+  },
+  {
+   "section": "Goods",
+   "description": "Cleaning visit, 2 hours",
+   "quantity": "1",
+   "unit_price": "60.00",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "60.00"
+  },
+  {
+   "section": "Goods",
+   "description": "Cardboard boxes, pack of 25",
+   "quantity": "3",
+   "unit_price": "27.30",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "81.90"
+  },
+  {
+   "section": "Services",
+   "description": "Coffee beans, 1 kg",
+   "quantity": "10",
+   "unit_price": "16.40",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "164.00"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Goods",
+   "subtotal": "651.90"
+  },
+  {
+   "name": "Services",
+   "subtotal": "164.00"
+  }
+ ],
+ "subtotal": "815.90",
+ "discounts": [
+  {
+   "label": "Less discount 5%",
+   "amount": "40.80"
+  }
+ ],
+ "charges": [
+  {
+   "label": "Delivery",
+   "amount": "9.50"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "VAT",
+   "rate": "15",
+   "amount": "116.27",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "900.87",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

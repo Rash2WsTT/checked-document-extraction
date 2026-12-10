@@ -1,0 +1,68 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": "Graham, Carrillo and Stark",
+ "document_number": "9570-880",
+ "issue_date": "2018-03-26",
+ "due_date": "2001-06-07",
+ "payment_terms": null,
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Energy large.",
+   "quantity": "4.00",
+   "unit_price": "91.19",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Visit write.",
+   "quantity": "5.00",
+   "unit_price": "26.96",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Military either.",
+   "quantity": "2.00",
+   "unit_price": "48.45",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Base first.",
+   "quantity": "5.00",
+   "unit_price": "63.64",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": null,
+   "description": "Network community.",
+   "quantity": "2.00",
+   "unit_price": "92.47",
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [],
+ "subtotal": "1099.60",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "1120.04",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

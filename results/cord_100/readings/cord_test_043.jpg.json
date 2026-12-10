@@ -1,0 +1,44 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "Rp",
+ "line_items": [
+  {
+   "section": null,
+   "description": "6 Pcs Cheese Tart Box of 6 PP Carrier",
+   "quantity": "6",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "165000.00"
+  }
+ ],
+ "sections": [],
+ "subtotal": "165000.00",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "Total Tax Included",
+   "rate": null,
+   "amount": "15000.00",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "165000.00",
+ "tax_included": null,
+ "amount_paid": "200000.00",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred supplier name",
+  "blurred address and contact details",
+  "blurred cashier and timestamp details",
+  "blurred bottom line"
+ ]
+}

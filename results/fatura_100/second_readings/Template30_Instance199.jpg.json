@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV/68-61/218",
+ "issue_date": "2006-05-31",
+ "due_date": null,
+ "payment_terms": "within 8 days of receiving this invoice",
+ "currency": "$",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Wear strong.",
+   "quantity": "1.00",
+   "unit_price": "38.70",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "38.70"
+  },
+  {
+   "section": null,
+   "description": "Eye police security.",
+   "quantity": "3.00",
+   "unit_price": "57.58",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "172.74"
+  }
+ ],
+ "sections": [],
+ "subtotal": "211.44",
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "211.44",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

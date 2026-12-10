@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": "INV/07-31/339",
+ "issue_date": "1998-01-31",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": "USD",
+ "line_items": [
+  {
+   "section": null,
+   "description": "Style send treat.",
+   "quantity": "6.00",
+   "unit_price": "32.84",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "197.04"
+  },
+  {
+   "section": null,
+   "description": "Theory address base.",
+   "quantity": "3.00",
+   "unit_price": "45.91",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "137.73"
+  },
+  {
+   "section": null,
+   "description": "Son by fill.",
+   "quantity": "5.00",
+   "unit_price": "79.60",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "398.00"
+  },
+  {
+   "section": null,
+   "description": "Degree politics.",
+   "quantity": "5.00",
+   "unit_price": "99.41",
+   "discount": null,
+   "tax_rate": null,
+   "amount": "497.05"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "1276.55",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": []
+}

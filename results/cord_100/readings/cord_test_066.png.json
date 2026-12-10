@@ -1,0 +1,50 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "PILLOW DURIA",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "36364"
+  },
+  {
+   "section": null,
+   "description": "PLASTIK 25",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "0"
+  }
+ ],
+ "sections": [],
+ "subtotal": "36364",
+ "discounts": [],
+ "charges": [],
+ "taxes": [
+  {
+   "label": "PB1",
+   "rate": "10",
+   "amount": "3636",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "40000",
+ "tax_included": null,
+ "amount_paid": "50000",
+ "balance_due": null,
+ "outside_this_version": [
+  "blurred supplier name and header info"
+ ]
+}
