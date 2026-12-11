@@ -27,6 +27,8 @@ MODEL = "gemini-3.5-flash-lite"            # free tier: 15 requests a minute, 50
 FALLBACK_MODEL = "gemini-3.1-flash-lite"   # has its own 500 a day
 SECONDS_BETWEEN_REQUESTS = 4.5             # keeps under 15 requests a minute
 REQUEST_TIMEOUT = 180                      # seconds one request may take; without a limit a lost connection waits for ever
+BUSY_WAITS = (15, 45, 90)                  # seconds to wait, in turn, when Google answers that the model is busy (a 5xx answer)
+BUSY_WAITS_AFTER_GIVING_UP = (15,)         # once a document was given up on a busy model: one short wait, until the model answers again
 KEY_NAME = "GEMINI_API_KEY"
 
 FILE_TYPES = {
@@ -234,6 +236,8 @@ class GeminiReader:
         self.api_key, self.model, self.pause = api_key, model, pause
         self.http_options: dict = {}       # only the tests put something here (the address of a stand-in server)
         self._sleep, self._clock = sleep, clock
+        self.say: Callable[[str], None] = print   # where a wait is announced; run() puts its own "say" here
+        self._gave_up_on_busy = False      # True after a document used every wait on a busy model; False again at the next answer
         self._client = None
         self._last_request: Optional[float] = None
         self.requests_made = 0
@@ -282,29 +286,40 @@ class GeminiReader:
             raise ReadingFailed(f"{path.name}: only PDF, JPG and PNG files can be read")
         kind, mime_type = FILE_TYPES[path.suffix.lower()]
         data = path.read_bytes()
-        busy = other = 0
+        refused = busy = silent = 0
+        waits = BUSY_WAITS_AFTER_GIVING_UP if self._gave_up_on_busy else BUSY_WAITS
         while True:
             self._wait_for_turn()
             self.requests_made += 1
             try:
                 answer = self.ask(data, kind, mime_type)
+                self._gave_up_on_busy = False
                 break
             except ReadingFailed:
                 raise
             except Exception as error:                     # the Google library raises its own error types
                 code = _status_code(error)
                 if code == 429:
-                    busy += 1
-                    if busy > 2:
+                    refused += 1
+                    if refused > 2:
                         raise DailyLimitReached(
                             "Google is refusing more requests for now. The free daily limit is probably used up; "
                             "it starts again in the early afternoon, Sri Lanka time. "
                             f"Google's own words: {' '.join(self._safe(error).split())[:300]}"
                         ) from error
+                    self.say(f"  {path.name}: Google asks {self.model} to slow down. Waiting 65 seconds, then trying again.")
                     self._sleep(65)                        # the per-minute limit clears within a minute
-                elif code is None or code >= 500:
-                    other += 1
-                    if other > 2:
+                elif code is not None and code >= 500:     # Google answered: the model is busy or unavailable
+                    if busy >= len(waits):
+                        self._gave_up_on_busy = True       # the next documents wait only briefly, until the model answers again
+                        raise ReadingFailed(f"{path.name}: the model could not be reached ({self._safe(error)[:300]})") from error
+                    self.say(f"  {path.name}: Google says {self.model} is busy. Waiting {waits[busy]} seconds, "
+                             f"then trying again (try {busy + 2} of {len(waits) + 1}).")
+                    self._sleep(waits[busy])
+                    busy += 1
+                elif code is None:                         # no answer at all: a lost connection, or the time limit of a request
+                    silent += 1
+                    if silent > 2:
                         raise ReadingFailed(f"{path.name}: the model could not be reached ({self._safe(error)[:300]})") from error
                     self._sleep(10)
                 else:

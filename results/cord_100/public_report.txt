@@ -3,29 +3,29 @@ CORD: S. Park and others, NAVER CLOVA. huggingface.co/datasets/naver-clova-ix/co
 Pictures: the whole test part of the collection, in its own order.
 
 Pictures read: 100 of 100
-  given values: 39 (0 marked OK, 39 marked Check; 0 of them carry the soft-picture mark)
-  turned away (Better picture needed): 61
+  given values: 38 (0 marked OK, 38 marked Check; 0 of them carry the soft-picture mark)
+  turned away (Better picture needed): 62
   could not be read: 0
 
 MAIN FIELDS, on the pictures that were given values (a field is counted only where the collection has an answer)
-  Total: 37 of 37 (100.0%); right size too: 26
-  Subtotal: 24 of 25 (96.0%); right size too: 19
-  Tax amount: 19 of 19 (100.0%); right size too: 14
-  Line: price: 114 of 114 (100.0%); right size too: 77
-  Line: quantity: 107 of 107 (100.0%)
-  ALL MAIN FIELDS: 301 of 302 (99.6%)
+  Total: 36 of 36 (100.0%); right size too: 25
+  Subtotal: 23 of 24 (95.8%); right size too: 18
+  Tax amount: 18 of 18 (100.0%); right size too: 13
+  Line: price: 113 of 113 (100.0%); right size too: 76
+  Line: quantity: 106 of 106 (100.0%)
+  ALL MAIN FIELDS: 296 of 297 (99.6%)
   Bar: at least 90%. MET.
 
   The same count when an amount must also have the right SIZE as the tool shows it. Indonesian
   receipts print sixty thousand as 60.000; this version reads English-style numbers and takes that
   as sixty. The digits are read right, the size is a thousand times too small.
-  ALL MAIN FIELDS, right size too: 243 of 302 (80.4%). MISSED.
+  ALL MAIN FIELDS, right size too: 238 of 297 (80.1%). MISSED.
 
 OTHER FIELDS, same pictures
-  Line: name of the item: 106 of 114 (92.9%)
+  Line: name of the item: 105 of 113 (92.9%)
 
 FOR INFORMATION ONLY: the pictures that were turned away. Their values are not given to the user.
-  Main fields the usual reader had right on them: 346 of 360 (96.1%)
+  Main fields the usual reader had right on them: 351 of 365 (96.1%)
 
 Every difference on the pictures that were given values (9):  file | field | the collection's answer | read
   cord_test_016.png | Line: name of the item | IVINERAL WATER (bundling) 5k | MINERAL WATER (bundling) 5k
@@ -79,8 +79,9 @@ Turned away, and why:
   cord_test_052.png: Picture too soft (blur 27%, limit 22%): please send a sharper scan or photo.
   cord_test_054.png: Picture not clear enough to rely on (read twice, the usual reader gave the same value for only 88% of it, limit 90%): please send a sharper scan or photo.
   cord_test_055.png: Picture too soft (blur 30%, limit 22%): please send a sharper scan or photo.
+  cord_test_058.png: Picture not clear enough to rely on (two readers agree on only 81% of it, limit 90%): please send a sharper scan or photo.
   cord_test_060.png: Picture not clear enough to rely on (read twice, the usual reader gave the same value for only 81% of it, limit 90%): please send a sharper scan or photo.
-  cord_test_063.png: Picture not clear enough to rely on (read twice, the usual reader gave the same value for only 41% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_063.png: Picture not clear enough to rely on (two readers agree on only 86% of it, limit 90%; read twice, the usual reader gave the same value for only 41% of it, limit 90%): please send a sharper scan or photo.
   cord_test_064.png: Picture too soft (blur 42%, limit 22%): please send a sharper scan or photo.
   cord_test_065.png: Picture too soft (blur 32%, limit 22%): please send a sharper scan or photo.
   cord_test_066.png: Picture too soft (blur 25%, limit 22%): please send a sharper scan or photo.
@@ -88,7 +89,7 @@ Turned away, and why:
   cord_test_070.png: Picture not clear enough to rely on (blur 39%, limit 22%; read twice, the usual reader gave the same value for only 71% of it, limit 90%): please send a sharper scan or photo.
   cord_test_072.png: Picture too soft (blur 98%, limit 22%): please send a sharper scan or photo.
   cord_test_073.png: Picture too soft (blur 37%, limit 22%): please send a sharper scan or photo.
-  cord_test_074.jpg: Picture not clear enough to rely on (blur 25%, limit 22%; read twice, the usual reader gave the same value for only 79% of it, limit 90%): please send a sharper scan or photo.
+  cord_test_074.jpg: Picture not clear enough to rely on (blur 25%, limit 22%; two readers agree on only 75% of it, limit 90%; read twice, the usual reader gave the same value for only 79% of it, limit 90%): please send a sharper scan or photo.
   cord_test_078.jpg: Picture too soft (blur 57%, limit 22%): please send a sharper scan or photo.
   cord_test_080.png: Picture not clear enough to rely on (read twice, the usual reader gave the same value for only 88% of it, limit 90%): please send a sharper scan or photo.
   cord_test_082.png: Picture too soft (blur 33%, limit 22%): please send a sharper scan or photo.

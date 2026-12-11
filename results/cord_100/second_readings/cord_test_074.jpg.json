@@ -1,0 +1,100 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": null,
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": "BEVERAGE",
+   "description": "BLACKCURRANT",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "32000"
+  },
+  {
+   "section": "BEVERAGE",
+   "description": "SPRITE",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "32000"
+  },
+  {
+   "section": "FOOD",
+   "description": "GRILLED CALAMARI",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "85000"
+  },
+  {
+   "section": "FOOD",
+   "description": "DINE FOR 2",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "129000"
+  },
+  {
+   "section": "FOOD",
+   "description": "DANISH FISH & CHIPS DF",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  },
+  {
+   "section": "FOOD",
+   "description": "NEW YORK FISH & CHIPS",
+   "quantity": null,
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": null
+  }
+ ],
+ "sections": [
+  {
+   "name": "BEVERAGE",
+   "subtotal": "64000"
+  },
+  {
+   "name": "FOOD",
+   "subtotal": "214000"
+  }
+ ],
+ "subtotal": "278000",
+ "discounts": [],
+ "charges": [
+  {
+   "label": "Service Charge",
+   "amount": "22240"
+  }
+ ],
+ "taxes": [
+  {
+   "label": "TAX",
+   "rate": null,
+   "amount": "30024",
+   "withheld": false
+  }
+ ],
+ "rounding": null,
+ "total": "330264",
+ "tax_included": null,
+ "amount_paid": null,
+ "balance_due": null,
+ "outside_this_version": [
+  "Supplier name, document number, and date are blurred out"
+ ]
+}

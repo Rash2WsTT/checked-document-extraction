@@ -42,6 +42,11 @@ class Busy(Exception):
     status_code = 429
 
 
+class Overloaded(Exception):
+    """What Google answered on 10 Dec 2026: 503, "the model is currently experiencing high demand"."""
+    status_code = 503
+
+
 class FakeReader(GeminiReader):
     """Answers from a list of known documents instead of calling Google."""
 

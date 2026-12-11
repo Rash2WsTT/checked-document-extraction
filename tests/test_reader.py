@@ -5,7 +5,7 @@ import pytest
 
 pytest.importorskip("reportlab")
 
-from helpers import Busy, FakeReader, as_printed_answer
+from helpers import Busy, FakeReader, Overloaded, as_printed_answer
 
 from checked_extraction.compare import report
 from checked_extraction.reader import (DailyLimitReached, Reading, ReadingFailed, load_key, to_document)
@@ -309,3 +309,73 @@ def test_a_server_that_never_answers_is_given_up_after_the_time_limit(samples, m
         assert time.monotonic() - started < 15 and reader.requests_made == 3 and slept == [10, 10]
     finally:
         stop()
+
+
+def test_a_busy_model_is_waited_for_and_the_wait_is_said_on_the_screen(samples, tmp_path):
+    """10 Dec 2026: Google's second model answered 503 "high demand"; three tries within half a minute were too few."""
+    folder, truths, made = samples
+    reader = FakeReader(truths, fail=[Overloaded("high demand")] * 3 + [None])
+    lines = []
+    reader.say = lines.append
+    doc = reader.read(folder / made[0].file_name)
+    assert doc == made[0].truth and reader.requests_made == 4
+    assert [s for s in reader.slept if s in (15, 45, 90)] == [15, 45, 90]      # about 15 seconds, then 45, then 90
+    assert len(lines) == 3 and all("is busy. Waiting" in line and made[0].file_name in line for line in lines)
+    assert "Waiting 15 seconds" in lines[0] and "try 2 of 4" in lines[0] and "try 4 of 4" in lines[2]
+
+    shown = []                                                               # run() says the wait where it says everything else
+    busy_once = FakeReader(truths, fail=[Overloaded("high demand"), None])
+    run(folder, tmp_path / "out", busy_once, limit=1, say=shown.append)
+    assert any("is busy. Waiting 15 seconds" in line for line in shown)
+
+
+def test_a_model_that_stays_busy_costs_the_long_wait_once_and_not_for_every_document(samples):
+    folder, truths, made = samples
+    first, second, third, fourth = (folder / m.file_name for m in made[:4])
+    reader = FakeReader(truths, fail=[Overloaded("high demand")] * 6 + [None, Overloaded("high demand"), None])
+    reader.say = lambda line: None
+    with pytest.raises(ReadingFailed, match="could not be reached"):
+        reader.read(first)                              # four tries with the full waits
+    assert reader.requests_made == 4 and [s for s in reader.slept if s in (15, 45, 90)] == [15, 45, 90]
+    with pytest.raises(ReadingFailed, match="could not be reached"):
+        reader.read(second)                             # still busy: two tries, one short wait
+    assert reader.requests_made == 6 and [s for s in reader.slept if s in (15, 45, 90)] == [15, 45, 90, 15]
+    assert reader.read(third) == made[2].truth          # it answers again
+    assert reader.read(fourth) == made[3].truth         # busy once more: the full patience is back
+    assert reader.requests_made == 9 and [s for s in reader.slept if s in (15, 45, 90)] == [15, 45, 90, 15, 15]
+    reader.fail = [Overloaded("high demand")] * 4
+    with pytest.raises(ReadingFailed):
+        reader.read(first)
+    assert reader.requests_made == 13                   # four tries again, because the model had answered in between
+
+
+def test_a_real_503_from_google_is_waited_for_and_not_tried_again_by_googles_own_library(samples, monkeypatch):
+    """The answer Google gave on 10 Dec 2026, replayed by a stand-in server through Google's real library."""
+    pytest.importorskip("google.genai")
+    folder, truths, made = samples
+    seen = []
+
+    def overloaded(handler):
+        seen.append(handler.path)
+        body = (b'{"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand '
+                b'are usually temporary. Please try again later.","status":"UNAVAILABLE"}}')
+        handler.send_response(503)
+        handler.send_header("Content-Type", "application/json")
+        handler.send_header("Retry-After", "3600")
+        handler.send_header("Content-Length", str(len(body)))
+        handler.end_headers()
+        handler.wfile.write(body)
+
+    address, stop = stand_in_server(overloaded)
+    slept, lines = [], []
+    try:
+        reader = real_reader(address, monkeypatch, slept)
+        reader.say = lines.append
+        with pytest.raises(ReadingFailed, match="could not be reached") as caught:
+            reader.read(folder / made[0].file_name)
+        assert slept == [15, 45, 90] and len(lines) == 3          # the tool's own three waits, each one said
+        assert reader.requests_made == 4 and len(seen) == 4       # and Google's library added no tries of its own
+        assert "high demand" in str(caught.value) and "not-a-real-key" not in str(caught.value)
+    finally:
+        stop()
+

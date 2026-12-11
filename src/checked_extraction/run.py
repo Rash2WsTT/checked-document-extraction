@@ -113,6 +113,9 @@ def run(source: Path | str, out_dir: Path | str, reader, limit: Optional[int] = 
     measured: dict[str, Optional[float]] = {}
     state = {"new": 0}
     stopped: set[int] = set()              # readers that hit their daily limit (each model has its own)
+    for which in (reader, second):
+        if hasattr(which, "say"):
+            which.say = say                # a reader that has to wait says so in the same place as everything else
 
     def reading(which, folder: Path, path: Path) -> tuple[ExtractedDocument, bool]:
         """What this reader read in this document, from the saved file if there is one. True = read just now."""
