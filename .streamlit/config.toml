@@ -5,3 +5,7 @@ gatherUsageStats = false
 [client]
 # Visitors see the page without the developer menu.
 toolbarMode = "viewer"
+
+[server]
+# The upload box says the same limit as the tool: 5 MB a file.
+maxUploadSize = 5

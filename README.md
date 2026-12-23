@@ -107,9 +107,9 @@ The public demo's host does not allow a business to put real documents with pers
 3. Double-click `install_windows.bat`. It takes a few minutes and needs the internet. At the end Notepad opens the file `.env`: put your Gemini key in it, save and close.
 4. Double-click `start_windows.bat`. The page opens in your browser, at an address that works on this computer only. To stop it, close the black window.
 
-If something does not work, the file `own_page_report.txt` says what a helper needs to know; your key is never written into it. `python own_page.py check` writes it at any time. On a Mac or on Linux the same program is run as `python own_page.py install` and `python own_page.py start`.
+If something does not work, the file `own_page_report.txt` says what a helper needs to know; your key is never written into it. The install and every start write it, and `python own_page.py check` writes it at any time. On a Mac or on Linux the same program is run as `python own_page.py install` and `python own_page.py start`.
 
-New in December 2026: tested on Linux so far, and being tried on a first Windows 11 computer.
+New in December 2026. Tested on Linux, and on one Windows 11 laptop with Python 3.14 (23 December 2026): there the install, the start and a reading of the six example documents worked as described. Other Windows computers and Macs have not been tried yet.
 
 ## Settings for your own page
 

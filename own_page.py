@@ -5,7 +5,8 @@
     python own_page.py start     Opens the page in your browser. It runs on this computer only: the address
                                  does not work from any other computer.
     python own_page.py check     Writes own_page_report.txt: what a helper needs to see when something
-                                 does not work. Your key is never written into it.
+                                 does not work. Your key is never written into it. The install and
+                                 every start write it too.
 
 Nothing here reads a document. It only prepares and starts the page (app.py).
 """
@@ -257,6 +258,7 @@ def start(here: Path = HERE, open_browser: bool = True) -> int:
     except ImportError:
         pass                                # started with a Python that lacks the packages: the page itself checks
     port = free_port()
+    (here / REPORT).write_text("\n".join(report_lines(here)) + "\n", encoding="utf-8")     # kept current: the key is in by now
     environment = {**os.environ, **settings}
     page = subprocess.Popen(page_command(python, port), cwd=here, env=environment)
     address = f"http://127.0.0.1:{port}"

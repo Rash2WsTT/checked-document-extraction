@@ -110,6 +110,24 @@ def test_start_names_a_setting_written_wrongly(folder, monkeypatch, capsys):
     assert 'PAGE_MAX_FILES is set to "many". It must be a whole number from 1 to 50.' in said and A_KEY not in said
 
 
+def test_every_start_writes_the_report_again_so_it_says_the_key_is_in(folder, monkeypatch, capsys):
+    class Page:
+        def poll(self):
+            return 1                                    # the stand-in page ends at once
+
+        def terminate(self):
+            pass
+
+    monkeypatch.setattr(own_page.subprocess, "Popen", lambda *a, **kw: Page())
+    monkeypatch.setattr(own_page, "can_reach", lambda: "yes")
+    monkeypatch.setattr(own_page, "installed_versions", lambda here: ["  (not looked at in this test)"])
+    (folder / own_page.REPORT).write_text("Google key: not filled in\n", encoding="utf-8")     # as the install left it
+    (folder / ".env").write_text(f"GEMINI_API_KEY={A_KEY}\n", encoding="utf-8")
+    assert own_page.start(folder, open_browser=False) == 1 and "The page did not start." in capsys.readouterr().out
+    report = (folder / own_page.REPORT).read_text(encoding="utf-8")
+    assert "Google key: set" in report and "not filled in" not in report and A_KEY not in report
+
+
 def test_install_refuses_a_python_that_does_not_fit(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(own_page, "python_ok", lambda version=None: False)
     assert own_page.install(tmp_path) == 1
