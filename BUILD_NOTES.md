@@ -59,3 +59,7 @@ Version one, December 2026. These notes give each decision and its reason in pla
 ## What it does not do
 
 34. The ten limits in the README are the answer to "what can it not do". They are kept in one place, so they are not repeated here.
+
+## The demo page and a client's own page
+
+35. **One page, two uses** (built on 23 December 2026). The public demo and a client's own page are the same program. Three settings, kept next to the key and never in the code, say which of the two it is, how many files may be uploaded at a time, and where the page stops for the day. So a client's page is the tested program, not a second copy that could drift from it, and it cannot show the demo's warnings by mistake: the tests open the page both ways. A setting written wrongly stops the page with one sentence that names it.

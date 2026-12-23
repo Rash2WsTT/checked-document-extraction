@@ -20,6 +20,8 @@ What it is not:
 
 ## How it works
 
+![How it works: you send invoices and receipts, AI reads them and code checks every sum, and you see which ones to check](docs/how_it_works.png)
+
 - the field list read from each document (`src/checked_extraction/schema.py`): lines, sections with their own subtotals, any number of taxes, discounts, extra charges, deposit and balance due
 - the checks, in plain code, with no AI model involved (`checks.py`): the sums; for a PDF with text inside, every number, the supplier, the document number and the dates must be written in that text; where a document prints its payment terms as a number of days ("Net 30"), the document date plus those days must give the due date (this checks the days between the two dates, not the dates themselves)
 - the Excel and CSV output (`export.py`): the first sheet starts with one line that counts the results, and pictures that were turned away are listed on a sheet of their own with one sentence each; with the rule for showing amounts (`rounding.py`): an amount is shown as printed unless it has more than two decimals; whole numbers only on request; every rounded amount is listed next to its printed value
@@ -28,7 +30,7 @@ What it is not:
 - running a whole folder (`run.py`, `python -m checked_extraction read <folder>`): each reading is saved as it is done, so a stopped run carries on where it left off
 - two readers for scans and photos (`crosscheck.py`): a picture has no text inside to check numbers against, and a model may fill in values on a page it cannot read, so every picture is read by two different models; a field where they differ is flagged with both values, and a picture on which they agree in fewer than 90% of the filled-in fields is turned away with the status "Better picture needed" and no values; the usual model also reads each picture twice, and a field on which its own two readings differ is flagged
 - a picture-quality measure in code (`picture.py`): for every scan and photo, how wide the blurred edge of a letter is as a share of the letter's height. Two models can agree on a value and both be wrong when the blur has removed the difference between a 6 and an 8; no reader can get that back, so the picture itself is measured. Above the first line (20%) the invoice or receipt number is marked on that document, with one sentence asking to compare it with the picture; above the second (22%) the picture is turned away. How the lines were set is described below
-- a demo screen (`app.py`, `demo.py`): six example documents with the readings the real models gave for them (two correct, two with a mistake on the document, one soft photo on which both models misread the receipt number, one photo nobody can read), and a place to try a few documents of your own within a daily allowance
+- a demo screen (`app.py`, `demo.py`): six example documents with the readings the real models gave for them (two correct, two with a mistake on the document, one soft photo on which both models misread the receipt number, one photo nobody can read), and a place to try a few documents of your own within a daily allowance; three settings turn the same screen into someone's own page (see Settings for your own page)
 - a report that compares what was read with the known right answers of the sample documents (`compare.py`), including how many documents were marked OK although a value was read wrongly
 - the two public test collections (`public_sets.py`): `python -m checked_extraction prepare fatura` and `prepare cord` take 100 pictures and their right answers out of the downloaded collections, and after a reading the tool counts how many of those answers it has right, field by field, with the pictures it turned away counted next to them
 - automatic tests for all of the above (`tests/`); the tests use a stand-in for the AI model, so they need no key and no internet
@@ -95,6 +97,18 @@ streamlit run app.py
 ```
 
 The Examples tab needs no key and sends nothing. The folder `examples/` holds the six documents and, in `examples/reading/`, what the two models read in them in December 2026.
+
+## Settings for your own page
+
+With nothing set, the screen is the public demo. Three settings turn the same screen into your own page, on your own Gemini key. They are kept where the key is kept: in the environment of the computer that runs the page, or in the secret settings of the service that hosts it. The numbers below are examples.
+
+| Setting | What it does | If left out |
+|---|---|---|
+| `PAGE_KIND = "own"` | Takes away the "Demo only" warning and the lines about Google's free service, and puts the upload tab first. | `"demo"` |
+| `PAGE_MAX_FILES = 20` | How many files can be uploaded in one go (1 to 50). | 5 |
+| `PAGE_DAILY_REQUESTS = 300` | Where the page stops for the day. A PDF with text inside takes one request, a scan or photo three. | 60 |
+
+The daily stop is a guard against a mistake, not a guarantee: the count starts again when the page restarts. More than five files in one go has been tested with a stand-in for the AI models only, not yet with the real ones.
 
 ## Run the tests
 

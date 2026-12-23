@@ -1,9 +1,14 @@
 """The demo screen. Run it with:  streamlit run app.py
 
 It only shows things and collects clicks; what it does is in src/checked_extraction/demo.py.
+
+With nothing set it is the public demo. Three settings, kept where the key is kept (the page's
+Secrets online, or the computer's environment), make it someone's own page:
+PAGE_KIND = "own", PAGE_MAX_FILES and PAGE_DAILY_REQUESTS.
 """
 
 import datetime
+import os
 import sys
 import tempfile
 from pathlib import Path
@@ -29,9 +34,25 @@ st.write(
 )
 
 
+def the_settings() -> demo.Settings:
+    values = {name: os.environ[name] for name in demo.SETTING_NAMES if name in os.environ}
+    try:
+        values.update({name: st.secrets[name] for name in demo.SETTING_NAMES if name in st.secrets})
+    except Exception:                    # no secrets file on this computer
+        pass
+    return demo.settings_from(values)
+
+
+try:
+    SETTINGS = the_settings()
+except demo.SettingsProblem as problem:
+    st.error(f"This page's settings need a correction. {problem}")
+    st.stop()
+
+
 @st.cache_resource
-def allowance() -> demo.Allowance:
-    return demo.Allowance()
+def allowance(limit: int) -> demo.Allowance:
+    return demo.Allowance(limit=limit)
 
 
 @st.cache_resource
@@ -66,7 +87,10 @@ def show(results, out: Path, name: str) -> None:
                           file_name="checked_documents.csv", key=name + "_csv")
 
 
-examples_tab, own_tab = st.tabs(["Examples", "Your own documents"])
+if SETTINGS.own_page:                    # on someone's own page the upload comes first
+    own_tab, examples_tab = st.tabs(["Your own documents", "Examples"])
+else:
+    examples_tab, own_tab = st.tabs(["Examples", "Your own documents"])
 
 with examples_tab:
     st.write(
@@ -83,20 +107,16 @@ with examples_tab:
             st.image(str(picture), caption=picture.name, width=420)
 
 with own_tab:
-    st.warning(
-        "Demo only. Do not upload real or confidential documents. This demo uses Google's free service, "
-        "where Google may review what is sent. Use invented or public documents."
-    )
+    (st.info if SETTINGS.own_page else st.warning)(demo.upload_notice(SETTINGS))
     today = datetime.date.today()
-    left_today = allowance().left(today)
-    st.caption(f"Up to {demo.MAX_FILES} files, {demo.MAX_MEGABYTES} MB each (PDF, JPG, PNG). "
-               f"Requests left for all visitors today: {left_today}. A scan or photo takes three.")
+    left_today = allowance(SETTINGS.daily_requests).left(today)
+    st.caption(demo.allowance_line(left_today, SETTINGS))
     uploads = st.file_uploader("Invoices or receipts", type=["pdf", "jpg", "jpeg", "png"], accept_multiple_files=True)
     if st.button("Read and check", disabled=not uploads):
         key = the_key()
-        problem = demo.refusal([(u.name, u.size) for u in uploads], left_today)
+        problem = demo.refusal([(u.name, u.size) for u in uploads], left_today, SETTINGS)
         if key is None:
-            st.error("No key is set up for this demo, so it cannot read new documents. The examples still work.")
+            st.error(demo.no_key(SETTINGS))
         elif problem:
             st.error(problem)
         else:
@@ -107,15 +127,15 @@ with own_tab:
                 results, out, waiting = demo.read_uploads([(u.name, u.getvalue()) for u in uploads], folder,
                                                           reader, second, say=progress.write)
             progress.empty()
-            allowance().spend(reader.requests_made + second.requests_made, today)
+            allowance(SETTINGS.daily_requests).spend(reader.requests_made + second.requests_made, today)
             st.session_state["own"] = (results, out, waiting)
             st.rerun()                   # draw the page again so the allowance shown is the new one
     if "own" in st.session_state:
         results, out, waiting = st.session_state["own"]
         if waiting:
-            st.info(f"{waiting} document(s) could not be read now because Google's free limit was reached.")
+            st.info(demo.waiting_line(waiting, SETTINGS))
         show(results, out, "own")
 
 with st.expander("What this tool does not do yet: the limits, said plainly"):
-    for heading, text in demo.PAGE_LIMITS:
+    for heading, text in demo.page_limits(SETTINGS):
         st.write(f"**{heading}** {text}")
