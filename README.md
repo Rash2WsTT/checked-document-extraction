@@ -30,7 +30,7 @@ What it is not:
 - running a whole folder (`run.py`, `python -m checked_extraction read <folder>`): each reading is saved as it is done, so a stopped run carries on where it left off
 - two readers for scans and photos (`crosscheck.py`): a picture has no text inside to check numbers against, and a model may fill in values on a page it cannot read, so every picture is read by two different models; a field where they differ is flagged with both values, and a picture on which they agree in fewer than 90% of the filled-in fields is turned away with the status "Better picture needed" and no values; the usual model also reads each picture twice, and a field on which its own two readings differ is flagged
 - a picture-quality measure in code (`picture.py`): for every scan and photo, how wide the blurred edge of a letter is as a share of the letter's height. Two models can agree on a value and both be wrong when the blur has removed the difference between a 6 and an 8; no reader can get that back, so the picture itself is measured. Above the first line (20%) the invoice or receipt number is marked on that document, with one sentence asking to compare it with the picture; above the second (22%) the picture is turned away. How the lines were set is described below
-- a demo screen (`app.py`, `demo.py`): six example documents with the readings the real models gave for them (two correct, two with a mistake on the document, one soft photo on which both models misread the receipt number, one photo nobody can read), and a place to try a few documents of your own within a daily allowance; three settings turn the same screen into someone's own page (see Settings for your own page)
+- a demo screen (`app.py`, `demo.py`): six example documents with the readings the real models gave for them (two correct, two with a mistake on the document, one soft photo on which both models misread the receipt number, one photo nobody can read), and a place to try a few documents of your own within a daily allowance; three settings turn the same screen into someone's own page (see Settings for your own page), and `own_page.py` with two Windows files installs and starts such a page on one's own computer
 - a report that compares what was read with the known right answers of the sample documents (`compare.py`), including how many documents were marked OK although a value was read wrongly
 - the two public test collections (`public_sets.py`): `python -m checked_extraction prepare fatura` and `prepare cord` take 100 pictures and their right answers out of the downloaded collections, and after a reading the tool counts how many of those answers it has right, field by field, with the pictures it turned away counted next to them
 - automatic tests for all of the above (`tests/`); the tests use a stand-in for the AI model, so they need no key and no internet
@@ -98,9 +98,22 @@ streamlit run app.py
 
 The Examples tab needs no key and sends nothing. The folder `examples/` holds the six documents and, in `examples/reading/`, what the two models read in them in December 2026.
 
+## Your own page, on your own Windows computer
+
+The public demo's host does not allow a business to put real documents with personal details through it. So your own page is not hosted anywhere: it runs on your own computer, and your documents go from there straight to Google's AI service, on your own Gemini key.
+
+1. Install Python 3.14 from python.org (3.12 and 3.13 fit too).
+2. Download this repository (the green Code button, then Download ZIP) and unpack it.
+3. Double-click `install_windows.bat`. It takes a few minutes and needs the internet. At the end Notepad opens the file `.env`: put your Gemini key in it, save and close.
+4. Double-click `start_windows.bat`. The page opens in your browser, at an address that works on this computer only. To stop it, close the black window.
+
+If something does not work, the file `own_page_report.txt` says what a helper needs to know; your key is never written into it. `python own_page.py check` writes it at any time. On a Mac or on Linux the same program is run as `python own_page.py install` and `python own_page.py start`.
+
+New in December 2026: tested on Linux so far, and being tried on a first Windows 11 computer.
+
 ## Settings for your own page
 
-With nothing set, the screen is the public demo. Three settings turn the same screen into your own page, on your own Gemini key. They are kept where the key is kept: in the environment of the computer that runs the page, or in the secret settings of the service that hosts it. The numbers below are examples.
+With nothing set, the screen is the public demo. Three settings turn the same screen into your own page, on your own Gemini key. They are kept where the key is kept: with the two Windows files, as lines in the file `.env`; otherwise in the environment of the computer that runs the page, or in the secret settings of the service that hosts it. The numbers below are examples.
 
 | Setting | What it does | If left out |
 |---|---|---|

@@ -178,8 +178,9 @@ def upload_notice(settings: Settings = DEMO) -> str:
     if settings.own_page:
         return ("This is your own page. It runs on your own Google key: each document you upload here is sent to "
                 "Google's AI service to be read, and any charge for the reading goes to your Google account.")
-    return ("Demo only. Do not upload real or confidential documents. This demo uses Google's free service, "
-            "where Google may review what is sent. Use invented or public documents.\n\n" + NOT_OFFERED)
+    return ("Demo only. Do not upload real or confidential documents, or anything with a real person's details. "
+            "This demo uses Google's free service, where Google may review what is sent. "
+            "Use invented or public documents.\n\n" + NOT_OFFERED)
 
 
 def allowance_line(left: int, settings: Settings = DEMO) -> str:

@@ -16,3 +16,7 @@ dist/
 data/
 # Sample documents made by the program (they can be made again at any time)
 samples_out/
+
+# Written by own_page.py on the computer that runs an own page
+own_page_report.txt
+own_page_install_log.txt

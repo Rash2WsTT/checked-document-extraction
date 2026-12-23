@@ -82,7 +82,8 @@ def test_with_nothing_set_the_page_is_the_public_demo():
     assert demo.settings_from({}) == demo.Settings(own_page=False, max_files=5, daily_requests=60) == demo.DEMO
     assert demo.settings_from({"PAGE_KIND": " Demo ", "PAGE_MAX_FILES": "", "OTHER": "x"}) == demo.DEMO
     notice = demo.upload_notice()
-    assert notice.startswith("Demo only. Do not upload real or confidential documents.")
+    assert notice.startswith("Demo only. Do not upload real or confidential documents, or anything with a real "
+                             "person's details. This demo uses Google's free service")
     assert notice.endswith("The live demo is not offered to visitors in the United Kingdom, the European Economic "
                            "Area or Switzerland; the video and the published results show the same.")
     assert demo.allowance_line(42) == ("Up to 5 files, 5 MB each (PDF, JPG, PNG). "
