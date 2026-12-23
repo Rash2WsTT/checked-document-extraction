@@ -1,0 +1,57 @@
+{
+ "doc_type": "receipt",
+ "is_credit_note": false,
+ "supplier_name": null,
+ "document_number": null,
+ "issue_date": "2017-10-23",
+ "due_date": null,
+ "payment_terms": null,
+ "currency": null,
+ "line_items": [
+  {
+   "section": null,
+   "description": "[MD] SOFT MORNING ROLL",
+   "quantity": "1",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "18000"
+  },
+  {
+   "section": null,
+   "description": "REAL HONEY PANCAKE BREAD",
+   "quantity": "2",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "20000"
+  },
+  {
+   "section": null,
+   "description": "CUSTARD BRIOCHE",
+   "quantity": "4",
+   "unit_price": null,
+   "discount": null,
+   "tax_rate": null,
+   "amount": "36000"
+  }
+ ],
+ "sections": [],
+ "subtotal": null,
+ "discounts": [],
+ "charges": [],
+ "taxes": [],
+ "rounding": null,
+ "total": "74000",
+ "tax_included": null,
+ "amount_paid": "100000",
+ "balance_due": null,
+ "outside_this_version": [
+  "Blurred supplier name and address",
+  "Blurred date",
+  "Blurred time",
+  "Blurred transaction details",
+  "Change amount 26,000",
+  "Blurred footer text"
+ ]
+}
