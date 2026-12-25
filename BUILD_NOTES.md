@@ -31,28 +31,28 @@ Version one, December 2026. These notes give each decision and its reason in pla
 ## How it was tested
 
 18. **Our own test documents are made by a program.** So every number is known to be right, or wrong in exactly one known place. That is how mistakes caught and false alarms can be counted.
-19. **Two public collections, so the proof is not only our own documents.** FATURA (invoice pictures in 50 layouts) and CORD (real receipt photos), both free to use with credit. A third, SROIE, was dropped: permission to use it could not be confirmed.
+19. **Two public collections, so the proof is not only our own documents.** FATURA (invoice pictures in 50 layouts) and CORD (real receipt photos), both open to use with credit. A third, SROIE, was dropped: permission to use it could not be confirmed.
 20. **The bars and the main fields were fixed before the runs**: main fields at least 90% right, planted mistakes caught at least 95%, correct documents marked by mistake at most 10%.
 21. **Every number is counted by the program from saved files.** The readings are in the folder results/. One command counts them again and sends nothing to Google, so anyone can check the table.
 22. **The receipt result is published with both counts**, digits and size, so that a reader sees both.
 
 ## The tools, and why these
 
-23. **Gemini 3.5 Flash-Lite reads; Gemini 3.1 Flash-Lite is the second reader.** They are the models whose free allowance (500 requests a day each) is large enough to test with and to run a public demo. The larger models allow 20 a day.
+23. **Gemini 3.5 Flash-Lite reads; Gemini 3.1 Flash-Lite is the second reader.** They are the models whose daily allowance in the Google project used here (500 requests each) is large enough to test with and to run a public demo. The larger models allow 20 a day.
 24. **No agent framework.** The tool is a fixed sequence: take in, read, check, hand back. A framework would add parts to explain and nothing a buyer sees.
-25. **The other parts, one line each.** pypdf reads the text inside a PDF; it was chosen over the better-known PyMuPDF because that one's licence would oblige anyone passing the tool on to publish their changes. openpyxl writes the Excel file. Streamlit shows the page and hosts the demo free. pytest runs 131 automatic tests, which use a stand-in for the AI model and need no key and no internet.
+25. **The other parts, one line each.** pypdf reads the text inside a PDF; it was chosen over the better-known PyMuPDF because that one's licence would oblige anyone passing the tool on to publish their changes. openpyxl writes the Excel file. Streamlit shows the page and hosts the demo. pytest runs 154 automatic tests, which use a stand-in for the AI model and need no key and no internet.
 
 ## Keys, cost and privacy: what a client asks first
 
 26. **What a key is.** A long password that lets a program use Google's AI on one Google account. It is kept in one file on the computer that runs the tool, or in the settings of the online page. It is never in the code and never on GitHub, and the program removes it from any error message.
-27. **Free or paid.** On Google's free service, Google may review what is sent and use it to improve its products. On the paid service, Google's pricing page says, it does not. So real business documents belong on a paid key, and that key is the client's own. The seller never holds a client's key.
+27. **Which Google service.** On a key without billing, Google may review what is sent and use it to improve its products. On the paid service, Google's pricing page says, it does not. So real business documents belong on a paid key, and that key is the client's own. The seller never holds a client's key.
 28. **What the paid service costs the client.** About USD 2.20 for 1,000 one-page PDFs with text inside, and about USD 4.85 for 1,000 pictures read three times: about half a US cent a picture. Worked out from our own runs. The client pays Google directly.
-29. **Google is asked not to keep the request.** A setting on every request. It is separate from the free-or-paid question.
+29. **Google is asked not to keep the request.** A setting on every request. It is separate from the question which Google service the key is on.
 
 ## When Google refuses or is busy
 
 30. **Nothing is lost when a run stops.** Each reading is saved as soon as it is done. Starting the same command again carries on and spends no request twice.
-31. **The tool keeps to Google's pace.** At most one request every 4.5 seconds, which stays under the free limit of 15 a minute.
+31. **The tool keeps to Google's pace.** At most one request every 4.5 seconds, which stays under the limit of 15 a minute that Google sets for the project used here.
 32. **A refusal ends the run cleanly.** When the day's allowance is used up, Google refuses. The tool waits 65 seconds twice, saying so, then stops with Google's own words on the screen. Until 10 December 2026 Google's own library did this waiting in silence, once for over half an hour; that is what stopped two of the test runs. The library is now given one attempt only, and the waiting is done by the tool.
 33. **A busy model is waited for** (built on 11 December 2026). When Google answers that a model is busy, the tool waits 15, 45 and 90 seconds, says each wait on the screen, and tries again each time. If the model still does not answer, that document is left for the next run. Two refinements: after one document has used all three waits, the following documents wait only once, for 15 seconds, until the model answers again, so that a model that is down for an hour does not cost two and a half minutes for every document; and the 65-second wait of the note above is now also said on the screen.
 
@@ -63,5 +63,5 @@ Version one, December 2026. These notes give each decision and its reason in pla
 ## The demo page and a client's own page
 
 35. **One page, two uses** (built on 23 December 2026). The public demo and a client's own page are the same program. Three settings, kept next to the key and never in the code, say which of the two it is, how many files may be uploaded at a time, and where the page stops for the day. So a client's page is the tested program, not a second copy that could drift from it, and it cannot show the demo's warnings by mistake: the tests open the page both ways. A setting written wrongly stops the page with one sentence that names it.
-36. **A client's page runs on the client's own computer** (decided on 23 December 2026). The free service that hosts the public demo does not allow a business to process documents with personal details there, and no financial information at all. A page on the client's own computer needs no host: the documents go from that computer straight to Google on the client's own key, nothing can be put to sleep or removed, and the seller has no access at any time. The price: it works on one computer, on Windows in version one, and Python must be installed on it. A hosted page under the client's own Google account is the next step once orders ask for it.
+36. **A client's page runs on the client's own computer** (decided on 23 December 2026). The service that hosts the public demo does not allow a business to process documents with personal details there, and no financial information at all. A page on the client's own computer needs no host: the documents go from that computer straight to Google on the client's own key, nothing can be put to sleep or removed, and the seller has no access at any time. The price: it works on one computer, on Windows in version one, and Python must be installed on it. A hosted page under the client's own Google account is the next step once orders ask for it.
 37. **Two small Windows files, one program behind them.** The files a client double-clicks only find Python and hand over. Everything else (installing, the file for the key, starting the page for that computer only, a report for when something fails) is one Python program, so it is covered by the tests. The report never contains the key.

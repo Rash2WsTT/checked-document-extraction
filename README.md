@@ -14,7 +14,7 @@ What it is not:
 - It does not pay, approve, post or send anything.
 - Version one reads typed invoices, receipts and credit notes in English. Not handwriting, not other languages, not quotes, purchase orders, bank statements or forms.
 
-**Try it:** https://checked-document-extraction.streamlit.app (six example documents; a few uploads a day on Google's free service, so invented or public documents only).
+**Try it:** https://checked-document-extraction.streamlit.app (six example documents; a few uploads a day; Google may review what is uploaded there, so invented or public documents only). The live demo is not offered to visitors in the United Kingdom, the European Economic Area or Switzerland; the results published below show the same.
 
 **Status: version one (December 2026).** What it was tested on is under Results; what it cannot do is under Known limits.
 
@@ -67,8 +67,8 @@ How to read these numbers:
 6. **Version one reads typed invoices, receipts and credit notes in English, with numbers written the English way (1,234.56).** Not handwriting, not other languages, not other kinds of document. The continental way of writing numbers is recognised when both marks are printed ("1.234,56") or a comma is followed by one or two digits ("12,50"), but this has not been tested on real documents. An amount printed with a point before three digits and nothing after it ("60.000" for sixty thousand, usual in Indonesia and common for whole amounts in continental Europe) is taken as 60. Invoices of up to two pages were tested as PDFs; invoices of several pages as scans or photos are not tested yet.
 7. **A total printed only as "Balance due" lands in the balance-due column.** On 7 of 8 such public invoices the amount was read right, but the Total cell stayed empty. Other words for the same field are covered only as far as the 50 public layouts used them.
 8. **Section headings can be taken for item lines.** On an invoice grouped under headings, the reader twice took a heading for an item line. The sums caught it both times, so the document was not marked OK.
-9. **It depends on Google's models and on Google's allowance.** When Google retires a model, the tool must be switched and tested again; the second reader, Gemini 3.1 Flash-Lite, has an earliest retirement date of 7 May 2027. On 10 and 11 December 2026 that model answered "experiencing high demand" for hours; a picture read at such a time is marked Check, with the note that the second reader could not read it. A free key allows 500 requests a day for each model, every attempt counted: about 160 pictures a day.
-10. **The demo page runs on Google's free service.** Google may review what is sent, so upload only invented or public documents. All visitors share 60 requests a day. The page goes to sleep after 12 hours without a visitor; the next visitor wakes it with one click.
+9. **It depends on Google's models and on Google's allowance.** When Google retires a model, the tool must be switched and tested again; the second reader, Gemini 3.1 Flash-Lite, has an earliest retirement date of 7 May 2027. On 10 and 11 December 2026 that model answered "experiencing high demand" for hours; a picture read at such a time is marked Check, with the note that the second reader could not read it. The Google project behind the tests and the demo allows 500 requests a day for each model, every attempt counted: about 160 pictures a day.
+10. **Google may review what is uploaded to the demo page.** So upload only invented or public documents. All visitors share 60 requests a day. The page goes to sleep after 12 hours without a visitor; the next visitor wakes it with one click.
 
 ## Other public projects
 
@@ -78,7 +78,7 @@ Why each part of the tool is built the way it is: see [BUILD_NOTES.md](BUILD_NOT
 
 ## Run it
 
-You need your own Gemini key (free at aistudio.google.com). Put one line in a file named `.env` in this folder: `GEMINI_API_KEY=your key`. The file is in `.gitignore` and never leaves your computer.
+You need your own Gemini key (from aistudio.google.com). Put one line in a file named `.env` in this folder: `GEMINI_API_KEY=your key`. The file is in `.gitignore` and never leaves your computer.
 
 ```
 pip install -e ".[dev]"
@@ -87,7 +87,7 @@ python -m checked_extraction read samples_out
 
 PDF files with text inside take one request each. Scans and photos take three: two to Gemini 3.5 Flash-Lite and one to Gemini 3.1 Flash-Lite. Add `--read-once` to make it two.
 
-On the free tier Google may review what is sent to the model, so send only documents that are not confidential.
+Unless your key is on Google's paid service, Google may review what is sent to the model, so send only documents that are not confidential.
 
 ## Run the demo on your own computer
 
@@ -117,7 +117,7 @@ With nothing set, the screen is the public demo. Three settings turn the same sc
 
 | Setting | What it does | If left out |
 |---|---|---|
-| `PAGE_KIND = "own"` | Takes away the "Demo only" warning and the lines about Google's free service, and puts the upload tab first. | `"demo"` |
+| `PAGE_KIND = "own"` | Takes away the "Demo only" warning and the lines about what Google may review, and puts the upload tab first. | `"demo"` |
 | `PAGE_MAX_FILES = 20` | How many files can be uploaded in one go (1 to 50). | 5 |
 | `PAGE_DAILY_REQUESTS = 300` | Where the page stops for the day. A PDF with text inside takes one request, a scan or photo three. | 60 |
 
